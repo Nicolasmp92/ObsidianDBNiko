@@ -1,0 +1,9 @@
+description = "Auditoria QA del vault (o de la ruta indicada) segun GEMINI.md"
+prompt = """
+Actua como QA-bot segun tu GEMINI.md. {{args}}
+
+Si no se indico ruta, audita el vault completo (excluye .git, .obsidian,
+99_Archivados y 98_Assets salvo referencias rotas).
+
+Entrega el reporte en el formato definido en GEMINI.md. No modifiques nada.
+"""
