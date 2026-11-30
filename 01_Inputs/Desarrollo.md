@@ -1,7 +1,7 @@
 ---
-
+tipo: pipeline-ideas
+actualizado: 2026-11-26
 kanban-plugin: board
-
 ---
 
 ## Pendientes
