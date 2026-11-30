@@ -127,3 +127,16 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
 - **DECISIÓN** — Kit fijado a `2025.02.01.02` como baseline; línea
   `2024.02.05.01` queda como opción conservadora para clientes que
   prioricen madurez.
+
+## 2026-11-26 — Primer contacto con cliente (IPLACEX)
+
+- **HECHO** — Paula Vega (IPLACEX) escribió por WhatsApp vía contacto de
+  Bernardo; quiere conversar una implementación de DSpace-CRIS. Correo:
+  `pvega@iplacex.cl`.
+- **HECHO** — Reunión agendada: **martes 2026-12-01, 15:00** (ella ofreció
+  martes después de 15:00 o jueves cualquier horario; quedó martes 15:00).
+- **PENDIENTE** — Enviar el enlace de la reunión a `pvega@iplacex.cl`.
+  Preferencia declarada: hacerlo desde correo de empresa, no el personal.
+- **PENDIENTE** — Preparar para la reunión: alcance (instalación vs.
+  instalación + datos + tema), dominio, servidor destino (propio/VPS/nube),
+  volumen de datos inicial — `DATOS-CLIENTE.md` está listo para enviar.

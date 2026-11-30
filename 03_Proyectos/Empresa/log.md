@@ -33,3 +33,16 @@ Bitácora append-only. Tipos: HECHO / DECISIÓN / HIPÓTESIS / RIESGO.
 - **HECHO** — Gotcha: Docker publica puertos saltándose UFW; borrar la regla UFW sola no cierra el puerto. Además, el toggle HTTPS del Server Domain se activa aparte — guardar sin él deja el panel en HTTP plano.
 - **HECHO** — Webhook URL de la GitHub App `Dokploy-2026-10-23-i5n9be` (github.com/settings/apps) actualizada por Niko a `https://dokploy.namp.cl/...` — necesario para que el auto-deploy On Push de `kaipetpoint` y `namp-ingenieria` siga funcionando tras cerrar `:3000`.
 
+
+## 2026-11-26 — Correo empresa @namp.cl (pendiente retomar 2026-11-27)
+
+- **PENDIENTE** — Montar correo empresa para `namp.cl`. Motivo: enviar el
+  enlace de reunión a cliente DSpace-CRIS (`pvega@iplacex.cl`, IPLACEX)
+  antes del martes 2026-12-01 15:00 — Niko no quiere usar el Gmail personal.
+  Opción elegida como base: **Zoho Mail plan gratis** (5 usuarios, 5 GB,
+  un dominio) con registros MX/SPF/DKIM en Cloudflare. Alternativa si se
+  quiere ecosistema Google: Workspace Starter ~US$6/user/mes.
+  Pasos: crear cuenta Zoho → verificar dominio → registros en Cloudflare →
+  crear `nicolas@namp.cl` (o `contacto@namp.cl`) → enviar correo a Paula.
+- **NOTA** — Relacionado con la decisión 2026-10-27 de no contratar
+  transaccional: esto es buzón de persona, no envío de sistema.
