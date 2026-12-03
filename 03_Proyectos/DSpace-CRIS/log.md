@@ -140,3 +140,54 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
 - **PENDIENTE** — Preparar para la reunión: alcance (instalación vs.
   instalación + datos + tema), dominio, servidor destino (propio/VPS/nube),
   volumen de datos inicial — `DATOS-CLIENTE.md` está listo para enviar.
+
+## 2026-12-03 — Reunión con Paula Vega (IPLACEX)
+
+- **HECHO** — Primera reunión con Paula Vega (SubDirectora de Biblioteca,
+  encargada del Proyecto Repositorio IPLACEX). Acordado: nosotros generamos
+  cotización formal en PDF — honorarios detallados + qué necesitamos + de
+  qué se trata el trabajo.
+- **HECHO** — Presupuesto cliente: pagan "millones" (CLP) pero Bernardo le
+  indicó a Paula que eso es poco → el alcance debe estructurarse por fases:
+  **mínimo viable para publicar YA** primero, expansión conversable después.
+- **HECHO** — Alcance inicial pedido: publicar la producción del **CIIED** —
+  partir por investigaciones y memorias/tesis. Front con imagen
+  institucional IPLACEX sobre nuestro lab DSpace-CRIS; estructura mock
+  basada en el análisis de producción (`CLIENTE-IPLACEX.md`) — removible/
+  adaptable.
+- **DECISIÓN** — Desarrollo parcial primero: levantar el lab IPLACEX y
+  mostrar el front antes de profundizar en backend/datos reales.
+- **PENDIENTE** — Entrega de cotización: para enero (2027), con calma.
+  Borrador PDF + lab levantado son los entregables de esta fase.
+- **HECHO** — Borrador de cotización generado: `02_Outputs/DSpace-CRIS/cotizacion-iplacex.pdf`
+  (+ fuente HTML editable). Fase 1 mínimo viable $4.8M, Fase 2 datos/gobierno $2.4M,
+  Fase 3 producción $1.6M, soporte opcional $350k/mes — valores de referencia a ajustar
+  antes del envío.
+
+## 2026-12-03 (tarde)
+
+- **HECHO** — Cotización reestructurada a 3 tiers según directriz: Tier 1 **MVP $3,8M**
+  (calza presupuesto base del cliente), Tier 2 datos/gobierno $2,0M, Tier 3 producción
+  $1,2M → **total $7,0M** + soporte $350k/mes. "Mínimo viable" renombrado a **MVP**.
+  Contenidos ajustados con contexto real del repo UOH (pipelines SAF/REST,
+  desambiguación ORCID/RUT, OAI-PMH, tema propio). PDF regenerado.
+- **HECHO** — Pull `repositorios-digitales-uoh`: último estado CRIS —
+  frontend UOH ya en producción + BD lab clonada a prod + auditoría neural;
+  docs nuevos de métodos de poblamiento y desambiguación por entidad.
+- **HECHO** — Repo `dspace-cris-iplacex` creado y pusheado
+  (`Nicolasmp92/dspace-cris-iplacex`, privado): compose todo-en-uno con
+  imágenes 4science publicadas, `docker-compose-cli.yml`, override
+  `docker-compose.vps.yml` (Traefik/Dokploy, `demo-iplacex` + `api-demo-iplacex`),
+  tema `iplacex` montado por volumen (logo oficial, paleta navy/naranjo,
+  header propio), `default-app-config.ts` con tema registrado,
+  `scripts/mock-estructura.sh` (REST: CIIED / memorias-tesis / producción científica).
+- **DECISIÓN** — Repo thin (sin vendor del source DSpace): tema por bind-mount
+  sobre imagen dev (live-reload) → mismo repo sirve para PC casa (Docker) y VPS.
+  `.gitattributes` LF forzado para scripts bash.
+- **PENDIENTE** — Levantar el lab: en PC casa (`docker compose up -d`, primer
+  boot ~4 min) o directo en VPS con el override Traefik (requiere DNS +
+  `TRAEFIK_NETWORK`). Este equipo no corre Docker (virtualización).
+- **PENDIENTE** — Posterior al levantamiento: admin + `initialize-entities` (×2,
+  obligatorio antes de carga con workflow) + `mock-estructura.sh`.
+- **PENDIENTE** — Envío de cotización a Paula: para enero 2027, valores aún
+  por confirmar (son referencia, ajustables).

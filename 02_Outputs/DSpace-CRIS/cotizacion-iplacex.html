@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cotización — Repositorio Institucional DSpace-CRIS para IPLACEX</title>
+<style>
+  :root { --azul:#1a3a5c; --acento:#2f7d4f; --gris:#5b6770; --borde:#d9dee3; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color:#222; font-size:11pt; line-height:1.45; padding:40px 48px; max-width:820px; margin:auto; }
+  header { display:flex; justify-content:space-between; align-items:flex-end; border-bottom:3px solid var(--azul); padding-bottom:14px; margin-bottom:22px; }
+  .marca { font-size:20pt; font-weight:700; color:var(--azul); letter-spacing:.5px; }
+  .marca small { display:block; font-size:9pt; font-weight:400; color:var(--gris); letter-spacing:0; margin-top:2px; }
+  .docmeta { text-align:right; font-size:9.5pt; color:var(--gris); }
+  h1 { font-size:15pt; color:var(--azul); margin-bottom:4px; }
+  .sub { color:var(--gris); font-size:10pt; margin-bottom:20px; }
+  h2 { font-size:11.5pt; color:var(--azul); border-bottom:1px solid var(--borde); padding-bottom:4px; margin:22px 0 10px; }
+  p { margin-bottom:8px; }
+  table { width:100%; border-collapse:collapse; margin:8px 0 12px; font-size:10pt; }
+  th { background:var(--azul); color:#fff; text-align:left; padding:7px 9px; font-weight:600; }
+  td { border:1px solid var(--borde); padding:7px 9px; vertical-align:top; }
+  tr.fase td:first-child { font-weight:700; color:var(--azul); white-space:nowrap; }
+  .precio { text-align:right; white-space:nowrap; font-weight:600; }
+  .total td { background:#eef3f8; font-weight:700; }
+  ul { margin:4px 0 10px 18px; }
+  li { margin-bottom:4px; }
+  .nota { background:#f5f8f2; border-left:3px solid var(--acento); padding:10px 12px; font-size:9.5pt; color:#333; margin-top:16px; }
+  .cond { font-size:9.5pt; color:var(--gris); }
+  footer { margin-top:28px; border-top:2px solid var(--azul); padding-top:10px; font-size:9.5pt; color:var(--gris); display:flex; justify-content:space-between; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="marca">NAMP Ingeniería<small>Desarrollo de software e infraestructura — namp.cl</small></div>
+  <div class="docmeta">
+    <strong>COTIZACIÓN N° 2026-003</strong><br>
+    Fecha: 3 de diciembre de 2026<br>
+    Válida por: 30 días
+  </div>
+</header>
+
+<h1>Implementación de Repositorio Institucional (DSpace-CRIS)</h1>
+<p class="sub">Cliente: <strong>IPLACEX</strong> — Proyecto Repositorio Institucional · Contacto: Paula Vega, SubDirectora de Biblioteca (pvega@iplacex.cl)</p>
+
+<h2>1 · Objetivo y alcance</h2>
+<p>Implementar un <strong>repositorio institucional sobre DSpace-CRIS</strong> que permita a IPLACEX publicar, organizar y hacer visible su producción académica — comenzando por la producción del <strong>CIIED</strong> (investigaciones aplicadas) y las <strong>memorias/tesis de titulación</strong>.</p>
+<p>El trabajo se estructura <strong>en tres tiers</strong>: el primero deja a la institución <strong>publicando con lo mínimo necesario</strong> (MVP); los siguientes amplían capacidades según prioridad y presupuesto, sin comprometer el total desde el inicio.</p>
+
+<h2>2 · Tiers y entregables</h2>
+<table>
+  <tr><th style="width:14%">Tier</th><th>Entregables</th></tr>
+  <tr class="fase"><td>1 · MVP</td><td>
+    Instalación y configuración de DSpace-CRIS (versión estable 2025.02.x) · Front con identidad institucional IPLACEX (logo, colores, textos) · Estructura inicial de comunidades/colecciones: CIIED investigaciones, Observatorio, memorias/tesis · Carga de demostración con estructura real removible · Usuarios y roles (biblioteca como curadora) · Capacitación de operación (2 sesiones) · Manual breve de administración de contenido.
+  </td></tr>
+  <tr class="fase"><td>2 · Datos y gobierno</td><td>
+    Carga masiva desde inventario del cliente (hasta 500 registros) mediante pipelines de importación probados · Normalización de metadatos y flujo de aprobación editorial · Autoridades de investigadores y unidades, con desambiguación por ORCID/RUT · Configuración OAI-PMH para cosecha (La Referencia / agregadores).
+  </td></tr>
+  <tr class="fase"><td>3 · Producción y continuidad</td><td>
+    Despliegue productivo en el destino elegido (servidor propio, VPS o nube) · Dominio/subdominio + HTTPS · Respaldo automático y monitoreo · Plan de soporte mensual.
+  </td></tr>
+</table>
+
+<h2>3 · Honorarios (borrador — valores a confirmar)</h2>
+<table>
+  <tr><th>Concepto</th><th style="width:22%">Monto (CLP)</th></tr>
+  <tr><td>Tier 1 · MVP (instalación + front IPLACEX + estructura + capacitación)</td><td class="precio">$ 3.800.000</td></tr>
+  <tr><td>Tier 2 · Datos y gobierno (carga, metadatos, autoridades, OAI-PMH)</td><td class="precio">$ 2.000.000</td></tr>
+  <tr><td>Tier 3 · Puesta en producción (despliegue, HTTPS, respaldo)</td><td class="precio">$ 1.200.000</td></tr>
+  <tr><td>Soporte y evolución mensual (opcional, desde producción)</td><td class="precio">$ 350.000 /mes</td></tr>
+  <tr class="total"><td>Total proyecto (tiers 1–3)</td><td class="precio">$ 7.000.000</td></tr>
+</table>
+<p class="cond">Los valores corresponden a honorarios de desarrollo e implementación. No incluyen costos de infraestructura del cliente (servidor, dominio, licencias de terceros) — DSpace-CRIS es software open source sin costo de licencia.</p>
+
+<h2>4 · Qué necesitamos de IPLACEX</h2>
+<ul>
+  <li>Inventario inicial de publicaciones a cargar (listado con metadatos básicos: título, autores, año, tipo, archivo o enlace).</li>
+  <li>Identidad gráfica oficial: logo en alta resolución y paleta/manual de marca.</li>
+  <li>Decisión de destino: servidor propio, VPS contratado o nube — con acceso de administración.</li>
+  <li>Dominio o subdominio para el repositorio (ej. <em>repositorio.iplacex.cl</em>).</li>
+  <li>Responsable de curación designado (equipo de Biblioteca) para capacitación y operación.</li>
+</ul>
+
+<h2>5 · Condiciones</h2>
+<ul>
+  <li>Forma de pago por tier: 50% al inicio, 50% contra entrega verificada.</li>
+  <li>Plazo estimado Tier 1 (MVP): 4–5 semanas desde recepción de insumos y acceso.</li>
+  <li>Inicio estimado: enero 2027, a convenir con el cliente.</li>
+  <li>La estructura inicial de colecciones es una propuesta; puede reducirse o adaptarse sin costo durante el Tier 1.</li>
+</ul>
+
+<div class="nota">
+  <strong>Nota:</strong> este documento es un <strong>borrador de cotización</strong> generado
+  para revisión interna antes de su envío formal a IPLACEX.
+</div>
+
+<footer>
+  <span>NAMP Ingeniería · Nicolás Muñoz · namp.cl</span>
+  <span>Cotización N° 2026-003 · DSpace-CRIS · IPLACEX</span>
+</footer>
+
+</body>
+</html>
