@@ -12,3 +12,4 @@ Tabla append-only. Detalle narrativo en `log.md`.
 | 2026-12-03 | Reunión con Paula Vega: encargo cotización en fases (mínimo viable CIIED primero, para enero); desarrollo parcial = front IPLACEX sobre lab | `CLIENTE-IPLACEX.md`, este log |
 | 2026-12-03 | Cotización reestructurada a 3 tiers (MVP $3,8M / datos $2,0M / producción $1,2M = $7,0M); pull repo UOH (frontend a prod + métodos poblamiento) | `cotizacion-iplacex.pdf`, repo UOH `9c054af` |
 | 2026-12-03 | Repo `dspace-cris-iplacex` publicado: compose + tema iplacex + override VPS + script estructura mock | `Nicolasmp92/dspace-cris-iplacex` |
+| 2026-12-04 | Línea formalizada como producto con instancias: expediente IPLACEX creado, cotización reubicada y flujo insumos/entregas/outputs adoptado | `clientes/IPLACEX/MOC - IPLACEX.md`, `FUENTE-UOH.md`, `02_Outputs/DSpace-CRIS/IPLACEX/2026-12-03-cotizacion/` |

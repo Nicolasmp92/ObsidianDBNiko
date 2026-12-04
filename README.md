@@ -1,6 +1,6 @@
 # 🧠 Vault de Niko — Mapa General
 
-Base de conocimiento personal en Obsidian. Organización por embudo: **capturar → procesar → proyectos → archivo**.
+Base de conocimiento personal en Obsidian. Organización por embudo: **capturar → proyectos/insumos → producción viva → entrega congelada → conocimiento → archivo**.
 
 ## 🗺️ Mapa del vault
 
@@ -16,6 +16,7 @@ Base de conocimiento personal en Obsidian. Organización por embudo: **capturar 
 - [[MOC - Sconect]] — gestión clínica particular multidisciplinaria + agenda WhatsApp/n8n
 - [[MOC - MP]] — sitio web corporativo
 - [[MOC - NAMP]] — plataforma web empresa/portafolio (servicios informáticos)
+- [[MOC - DSpace-CRIS]] — línea de producto DSpace-CRIS; IPLACEX como primera instancia/cliente
 
 Cada proyecto sigue la estructura canónica: `MOC` (ficha) + `log.md` (bitácora tipificada) + `registro_actividades.md` (tabla de sesiones) — ver [[Convenciones del Vault]].
 
@@ -27,4 +28,4 @@ Proyectos cerrados/archivados en `99_Archivados/Proyectos personales/`: GYM (app
 
 ## 📁 Convención de carpetas
 
-`00_Reglas_y_Estandares` gobernanza · `01_Inputs` inbox · `02_Outputs` entregables · `03_Proyectos` en curso · `04_Wiki` conocimiento · `98_Assets` multimedia · `99_Archivados` histórico
+`00_Reglas_y_Estandares` gobernanza · `01_Inputs` inbox temporal · `02_Outputs` entregables congelados/finales · `03_Proyectos` trabajo vivo (+ `insumos/`, `entregas/`, `clientes/` cuando hay contenido real) · `04_Wiki` conocimiento · `98_Assets` multimedia · `99_Archivados` histórico

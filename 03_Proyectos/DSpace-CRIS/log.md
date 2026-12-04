@@ -192,6 +192,14 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
 - **PENDIENTE** — Envío de cotización a Paula: para enero 2027, valores aún
   por confirmar (son referencia, ajustables).
 
+## 2026-12-04 — Línea de producto + expediente IPLACEX
+
+- **DECISIÓN** — DSpace-CRIS queda formalizado como **línea de producto**: la raíz conserva conocimiento general reusable (`METODOLOGIA`, `ESTANDARES-CL`, `INSTALACION`, `DATOS-CLIENTE`, kit) y las instancias/clientes activos viven bajo `clientes/<Cliente>/`. IPLACEX es el primer piloto.
+- **HECHO** — Expediente `clientes/IPLACEX/` creado con `MOC - IPLACEX.md`, `log.md`, `registro_actividades.md`, `CLIENTE-IPLACEX.md`, `insumos/README.md` y `entregas/cotizacion/`. La historia previa no se reescribe; queda referenciada desde el nuevo expediente.
+- **HECHO** — Cotización reubicada según flujo híbrido: fuente editable en `clientes/IPLACEX/entregas/cotizacion/cotizacion-iplacex.html`; snapshot entregable en `02_Outputs/DSpace-CRIS/IPLACEX/2026-12-03-cotizacion/`.
+- **DECISIÓN** — `repositorios-digitales-uoh/DSPACE-CRIS` queda declarado como fuente técnica estratégica para IPLACEX y `dspace-cris-kit`. Se documenta en `FUENTE-UOH.md` con frontera dura: métodos/runbooks/patrones sí; datos UOH, configuración institucional, credenciales ni tema UOH no.
+- **HECHO** — Rutas corregidas al equipo actual (`C:\Users\ferlu\...`) en el MOC; pendiente retroalimentar `dspace-cris-kit` con lo genérico una vez que IPLACEX verifique compose/scripts/tema/runbooks.
+
 ## 2026-12-06 — Lab IPLACEX mock operativo en PC casa
 
 - **HECHO** — Repo `dspace-cris-iplacex` clonado y stack completo arriba

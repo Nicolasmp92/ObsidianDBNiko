@@ -12,8 +12,8 @@ Base de conocimiento personal organizada por embudo:
 - `00_Reglas_y_Estandares/` — reglas, estándares, skills y templates canónicos.
   Lee `reglas/Convenciones del Vault.md` antes de auditar: es la fuente de verdad.
 - `01_Inputs/` — inbox. Notas nuevas caen aquí; si algo lleva mucho tiempo aquí, es un hallazgo.
-- `02_Outputs/` — entregables por proyecto, con `log.md` de registro.
-- `03_Proyectos/` — cada proyecto: `MOC - <P>.md` + `log.md` + `registro_actividades.md`.
+- `02_Outputs/` — entregables congelados/finales por proyecto, con `log.md` de registro; no edición viva.
+- `03_Proyectos/` — cada proyecto: `MOC - <P>.md` + `log.md` + `registro_actividades.md`; puede tener `insumos/`, `entregas/` y `clientes/` cuando haya contenido real.
 - `04_Wiki/` — conocimiento destilado reutilizable.
 - `98_Assets/` — multimedia centralizada (`![[nombre.png]]`).
 - `99_Archivados/` — histórico; no se audita salvo petición.

@@ -1,6 +1,6 @@
 ---
 tipo: mapa
-actualizado: 2026-11-05
+actualizado: 2026-12-04
 ---
 
 # 🗂️ Estructura del vault
@@ -26,21 +26,23 @@ ObsidianDBNiko/
 │   ├── templates/                → plantillas canónicas (MOC, log, registro)
 │   └── log.md                    → registro propio de la carpeta
 │
-├── 01_Inputs/  → INBOX: todo entra aquí primero
+├── 01_Inputs/  → INBOX temporal: todo entra aquí primero
 │   └── Desarrollo.md             → tablero kanban maestro
 │
-├── 02_Outputs/                   → entregables producidos: posts, informes,
-│   │                               propuestas — subcarpeta por proyecto
+├── 02_Outputs/                   → entregables congelados/finales: posts, informes,
+│   │                               propuestas — subcarpeta por proyecto; no edición viva
 │   └── log.md                    → registro de entregables (qué, cuándo, para qué)
 │
 ├── 03_Proyectos/                 → proyectos en curso (uno por carpeta)
 │   │                               estructura canónica por proyecto:
 │   │                               MOC - <P>.md + log.md + registro_actividades.md
+│   │                               (+ insumos/entregas/clientes solo si hay contenido real)
 │   ├── Proyectos.base            → dashboard vivo: todos los MOC por estado
-│   ├── BeanFlow/     ├── Cabid/          ├── Editora/      ├── Empresa/
-│   ├── Frunexis/     ├── ISO Manager/    ├── KaiPetPoint/  ├── Linktree/
-│   ├── MP/           ├── NAMP/           ├── Portafolio/   ├── Sconect/
-│   └── StarterCustomeKit/                └── TaskFlow/
+│   ├── BeanFlow/     ├── Cabid/          ├── DSpace-CRIS/  ├── Editora/
+│   ├── Empresa/      ├── Frunexis/       ├── ISO Manager/  ├── KaiPetPoint/
+│   ├── Linktree/     ├── MP/             ├── Myk/          ├── NAMP/
+│   ├── Portafolio/   ├── RescateDatos/   ├── Sconect/      ├── StarterCustomeKit/
+│   └── TaskFlow/
 │
 ├── 04_Wiki/                      → base de conocimiento VIVA (Laravel, PHP, JS,
 │   │                               Git, Docker, APIs, Metodologías) — lo que
@@ -60,5 +62,6 @@ ObsidianDBNiko/
 - Notas nuevas caen en `01_Inputs/` (configurado en `.obsidian/app.json` → `newFileFolderPath`).
 - Las imágenes siempre a `98_Assets/` con `![[nombre.png]]`.
 - Toda nota de proyecto cuelga de su `MOC - <Proyecto>`.
-- Lo entregado (posts, informes, propuestas) se registra en `02_Outputs/<proyecto>/` + `log.md`.
+- La producción viva queda en `03_Proyectos/<proyecto>/entregas/`; lo entregado o listo para mostrar se congela en `02_Outputs/<proyecto>/` + `log.md`.
+- Material recibido ya clasificado queda en `03_Proyectos/<proyecto>/insumos/` o en `clientes/<Cliente>/insumos/` cuando aplique.
 - Lo aprendido se destila a `04_Wiki/`; lo cerrado se archiva en `99_Archivados/`.

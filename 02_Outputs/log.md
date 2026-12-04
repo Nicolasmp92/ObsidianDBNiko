@@ -26,3 +26,8 @@ Entradas tipificadas: ENTREGADO / BORRADOR / DECISIÓN.
 
 - **ENTREGADO (v3)** — `NAMP/2026-11-06-media-kit-instagram/` resincronizado desde `namp-ingenieria/instagram/`: **contenido semilla completo** — post-02-servicios (los 3 servicios reales del sitio, espejo de las cards con índice de etapa), post-03-kpp (prueba social: POS real de demo.namp.cl en mockup de navegador, capturas renovadas en `assets/` con Playwright), 4 portadas de destacadas (`destacadas/` — servicios/proyectos/demo-kpp/contacto). Post-01 corregido: chips ahora son los 3 servicios del sitio (antes 6 incl. Cloud/UX/Ciberseguridad deslistadas). **Toolchain**: `render.sh` para Linux/macOS (antes solo render.ps1 Windows) + Inter 4.1 empaquetada en `fonts/` vía `brand/fonts.css` — renders idénticos en cualquier PC sin depender de fuente instalada.
 - **ENTREGADO (v4)** — `NAMP/2026-11-06-media-kit-instagram/` resincronizado: realineación visual al namp.cl actual (cometas del hero, eyebrow con guion dorado, ambient 3 halos, tiles dorados 44px, índices fantasma, radios 12px). 14 fuentes HTML/SVG + 11 PNG re-renderizados y revisados.
+
+## 2026-12-04
+
+- **DECISIÓN** — `02_Outputs/` queda definido como estante de entregables congelados/finales: no se edita como fuente viva; la producción editable vive en `03_Proyectos/<proyecto>/entregas/` y al entregar se copia aquí como snapshot versionado/fechado.
+- **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-03-cotizacion/`: snapshot físico de `cotizacion-iplacex.pdf` + `cotizacion-iplacex.html`. La fuente editable quedó en `03_Proyectos/DSpace-CRIS/clientes/IPLACEX/entregas/cotizacion/`. Valores aún por confirmar antes de enviar a Paula.
