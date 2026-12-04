@@ -29,12 +29,14 @@ específico del cliente: relación comercial, alcance, insumos, entregas y lab.
 - **Cliente:** IPLACEX — Paula Vega (`pvega@iplacex.cl`), SubDirectora de Biblioteca, referida por Bernardo.
 - **Estado comercial:** cotización por tiers en borrador; entrega comprometida para enero 2027.
 - **Alcance inicial:** MVP para publicar producción CIIED, investigaciones y memorias/tesis; front institucional sobre lab DSpace-CRIS.
-- **Repo instancia:** `Nicolasmp92/dspace-cris-iplacex` (privado).
+- **Repo instancia:** `Nicolasmp92/dspace-cris-iplacex` (privado); copia local con commit `762da13`, `main ahead 1` pendiente de push.
 - **Stack:** DSpace-CRIS 2025.02.01.02 sobre Docker Compose; backend :8080, Angular :4000, PostgreSQL 15, Solr.
+- **Restricción de infraestructura:** no instalar/ejecutar Docker en NIKO-NOTE; el lab corre en VPS u otro equipo validado.
 
 ## Pendientes destacados
 
-- Levantar el lab en PC casa o VPS → admin → `initialize-entities` ×2 → `scripts/mock-estructura.sh`.
+- Verificar NIKO-NOTE después del reinicio controlado: Hyper-V/WSL/VirtualMachinePlatform deben quedar deshabilitados.
+- Levantar el lab en VPS u otro equipo validado → admin → `initialize-entities` ×2 → verificar `entity_type=13` / `relationship_type=22` → `scripts/mock-estructura.sh` → revisar UI/tema.
 - Confirmar valores de cotización antes de enviar a Paula.
 - Decidir DNS/VPS: `demo-iplacex.namp.cl` + `api-demo-iplacex.namp.cl` y `TRAEFIK_NETWORK`.
 - Resolver correo empresa/SMTP transaccional.
