@@ -229,3 +229,19 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
 - **LECCIÓN** — antes de escribir tooling CRIS nuevo, revisar
   `repositorios-digitales-uoh/DSPACE-CRIS/scripts/` + `docs/carga/` —
   el know-how ya está curado ahí.
+
+## 2026-12-06 — Branding real IPLACEX aplicado al mock
+
+- **SCRAPE** — media kit extraído de iplacex.cl: paleta oficial completa
+  (navy `#060631`, índigo `#2B2964`/`#3B3974`, link `#3693E8`, naranjo CTA
+  `#FF6900`, +8 colores por escuela), Montserrat variable, logo blanco/color,
+  favicon, banner hero real → documentado en `BRANDING-IPLACEX.md`.
+- **TEMA** — assets reales en el tema `iplacex`; hero nuevo (`HomeNewsComponent`
+  themed) con banner + CTA; fix logo path `assets/iplacex/…` y separación
+  `.ds-menu-item` (defecto upstream). Verificado Playwright: header_bg
+  `rgb(6,6,49)` = navy exacto.
+- **SKILLS** — instaladas en `.devin/skills/`: `webapp-testing` +
+  `skill-creator` (desde store `00_Reglas_y_Estandares/skills/`) y
+  `frontend-design`, `brand-guidelines`, `theme-factory`, `canvas-design`
+  (desde `anthropics/skills`, Tier 2 del doc Top-Skills).
+- Repo `dspace-cris-iplacex` → `012f36c`.
