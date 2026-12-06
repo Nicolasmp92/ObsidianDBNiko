@@ -212,3 +212,20 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   desactiva; en producción se acepta una vez vía UI.
 - **TRAMPA** — `POST /core/communities` con `{"name":"X"}` crea comunidad
   SIN TÍTULO (name vacío) — hay que mandar `metadata.dc.title`.
+
+## 2026-12-06 (tarde) — Re-descubrimiento: la bitácora UOH ya tenía las soluciones
+
+- **HALLAZGO** — `DSPACE-CRIS/scripts/` del repo UOH resolvía de antemano
+  los bugs que costaron el mock IPLACEX: `crear_estructura_lab.sh` ya usa
+  login form-params + `metadata.dc.title` + `awk $3` para el Bearer;
+  `crear_relaciones_person_orgunit.py` trae la clase `Api` canónica
+  (cookies+XSRF+Bearer+uri-list, dry-run/--apply/--prod). Lo que UOH no
+  vivió: UTF-8 crudo 422 es un problema de **Windows Git Bash** (ellos
+  corrieron en Linux) y el EULA block (su lab corría .00).
+- **METODOLOGÍA** — `docs/carga/metodos-poblamiento-lab.md`: Método A =
+  SAF+SQL masivo con desambiguación offline; Método B = REST por objeto.
+  `plan-carga-unica.md` = pipeline de 10 pasos. Directamente aplicable a
+  IPLACEX Fase 2 (datos).
+- **LECCIÓN** — antes de escribir tooling CRIS nuevo, revisar
+  `repositorios-digitales-uoh/DSPACE-CRIS/scripts/` + `docs/carga/` —
+  el know-how ya está curado ahí.
