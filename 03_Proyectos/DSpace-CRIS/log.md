@@ -245,3 +245,19 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   `frontend-design`, `brand-guidelines`, `theme-factory`, `canvas-design`
   (desde `anthropics/skills`, Tier 2 del doc Top-Skills).
 - Repo `dspace-cris-iplacex` → `012f36c`.
+
+## 2026-12-06 (2) — Navbar estilo UOH con enlaces nativos CRIS
+
+- **PATRÓN** — copiada del theme UOH (`DSPACE7/theme-uoh/`): wrapper fijo,
+  transparente sobre hero en home → vidrio blanco al scroll
+  (`body.is-home-page`/`.scrolled` vía HostListener+Router), logo dual
+  color/blanco con swap por opacity, menú centrado con píldora+subrayado.
+- **ADAPTADO** — enlaces = rutas nativas CRIS (community-list,
+  explore/researchoutputs, fundings_and_projects, researcherprofiles,
+  statistics); `ds-navbar` oculto ≥lg (sus links viven en el menú), en
+  mobile sigue siendo el menú del hamburger; paleta IPLACEX.
+- **LOGO COLOR** — no existe versión color oficial en wp-content (el
+  `logo.svg` publicado es variante lavada); derivado del blanco oficial
+  `fill="white"`→`#060631`.
+- Verificado Playwright: 5 links, `ipla-active` por ruta, glass+swap logo.
+- Repo `dspace-cris-iplacex` → `52e7dc2`.

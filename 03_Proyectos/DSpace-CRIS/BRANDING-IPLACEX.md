@@ -42,7 +42,7 @@ En `frontend/src/themes/iplacex/assets/` del repo `Nicolasmp92/dspace-cris-iplac
 
 | Archivo | Origen |
 |---|---|
-| `images/iplacex-logo.svg` | `wp-content/uploads/2023/09/logo.svg` (color) |
+| `images/iplacex-logo.svg` | Derivado del blanco: `fill="white"`→`#060631` (el "color" publicado es una variante lavada; no existe logo color oficial en wp-content) |
 | `images/iplacex-logo-blanco.svg` | `uploads/2024/02/Iplacex-Logo-blanco.svg` |
 | `images/favicon.png` | `uploads/2024/08/favicon-96x96-1.png` |
 | `images/hero-banner.webp` | `uploads/2026/09/Mooc__1920x767.webp` |
