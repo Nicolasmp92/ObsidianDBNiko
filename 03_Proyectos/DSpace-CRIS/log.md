@@ -191,3 +191,24 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   obligatorio antes de carga con workflow) + `mock-estructura.sh`.
 - **PENDIENTE** — Envío de cotización a Paula: para enero 2027, valores aún
   por confirmar (son referencia, ajustables).
+
+## 2026-12-06 — Lab IPLACEX mock operativo en PC casa
+
+- **HECHO** — Repo `dspace-cris-iplacex` clonado y stack completo arriba
+  (`.01.02`, 4 contenedores). DB_PORT movido a 5433 (Postgres nativo local
+  ocupa 5432). Admin `admin@namp.cl` / `Iplacex.2026` creado,
+  `initialize-entities` ×2, estructura mock creada vía REST: ROOT + CIIED /
+  Memorias y Tesis / Producción Científica + 6 colecciones, indexado Solr.
+  Front :4000 con tema iplacex sirviendo.
+- **FIX** — `mock-estructura.sh` tenía 5 bugs que lo dejaban caer en esta
+  versión/SO (`086cbc1` pusheado):
+  Basic auth → form params (2025.02 da 401 con -u); Bearer mal extraído
+  (awk $2 agarraba la palabra "Bearer"); grep -P → sed (locale Git Bash);
+  UTF-8 crudo en -d da 422 → json.dumps escapa a \uXXXX; 'name' solo no
+  puebla dc.title → metadata explícita; search/byName no existe →
+  idempotencia por listado.
+- **DECISIÓN** — `user.agreement.enabled=false` en el compose: el EULA de
+  primer login bloquea TODAS las escrituras REST (403) — para un demo se
+  desactiva; en producción se acepta una vez vía UI.
+- **TRAMPA** — `POST /core/communities` con `{"name":"X"}` crea comunidad
+  SIN TÍTULO (name vacío) — hay que mandar `metadata.dc.title`.
