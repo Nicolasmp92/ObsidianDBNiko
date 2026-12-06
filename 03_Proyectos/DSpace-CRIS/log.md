@@ -261,3 +261,15 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   `fill="white"`→`#060631`.
 - Verificado Playwright: 5 links, `ipla-active` por ruta, glass+swap logo.
 - Repo `dspace-cris-iplacex` → `52e7dc2`.
+
+## 2026-12-06 (3) — Footer institucional replicado de iplacex.cl
+
+- **SCRAPE** — footer real: banda marca (logo+4 redes oficiales) +
+  acreditaciones CNA-2030/DEAC (SVG blancos sobre navy — NO van con
+  píldora blanca, son para fondo oscuro) + 4 columnas con URLs reales
+  (portal docentes dara.iplacex.cl, validación certificados, pagos toku,
+  egresados, sedes, tel 600 006 1200).
+- **TEMA** — `FooterComponent` themed eager: banda + columnas (Repositorio
+  con rutas nativas + enlaces institucionales + servicios + contacto) +
+  barra legal nativa conservada (cookie/privacy/EULA son funcionales).
+- Repo `dspace-cris-iplacex` → `f1c3586`.
