@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Guía de configuración de correo — Ingeniería MP</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+  :root {
+    --bg: #0a0a0b;
+    --surface: #141416;
+    --border: #2a2a2e;
+    --text: #f4f4f5;
+    --muted: #a1a1aa;
+    --emerald: #10b981;
+    --gold: #d4af37;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 42px 50px; font-size: 13px; line-height: 1.55; }
+  .header { border-bottom: 2px solid var(--emerald); padding-bottom: 16px; margin-bottom: 26px; }
+  .header h1 { color: var(--text); margin: 0 0 6px 0; font-size: 23px; font-weight: 700; letter-spacing: -0.3px; }
+  .header h1 span { color: var(--emerald); }
+  .header p { margin: 0; color: var(--muted); font-size: 13px; }
+  h2 { color: var(--emerald); font-size: 15px; font-weight: 600; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 5px; letter-spacing: 0.2px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  td, th { border: 1px solid var(--border); padding: 8px 11px; text-align: left; }
+  th { background: var(--emerald); color: #0a0a0b; font-weight: 700; font-size: 12.5px; }
+  td { background: var(--surface); }
+  td.k { color: var(--muted); font-weight: 600; width: 38%; }
+  code { background: #1e1e22; border: 1px solid var(--border); padding: 1px 6px; border-radius: 4px; font-family: Consolas, monospace; color: var(--gold); font-size: 12px; }
+  .box { background: var(--surface); border-left: 4px solid var(--gold); padding: 11px 15px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+  .box strong { color: var(--gold); }
+  .ok { background: var(--surface); border-left: 4px solid var(--emerald); padding: 11px 15px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+  .ok strong { color: var(--emerald); }
+  ol, ul { padding-left: 22px; }
+  .page-break { break-before: page; page-break-before: always; }
+  table, .box, .ok { break-inside: avoid; page-break-inside: avoid; }
+  li { break-inside: avoid; }
+  li { margin-bottom: 5px; }
+  .footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+  .footer b { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Guía de configuración de correo <span>corporativo</span></h1>
+  <p>Ingeniería MP — ingenieriamp.cl</p>
+</div>
+
+<p>Esta guía explica cómo configurar las casillas corporativas en el teléfono o computador. Las contraseñas se entregan por separado (nunca en este documento).</p>
+
+<h2>1 · Casillas disponibles</h2>
+<ul>
+  <li><code>contacto@ingenieriamp.cl</code></li>
+  <li><code>cotizaciones@ingenieriamp.cl</code></li>
+</ul>
+
+<h2>2 · Datos del servidor (iguales para ambas casillas)</h2>
+<table>
+  <tr><th colspan="2">Correo entrante — IMAP (recomendado)</th></tr>
+  <tr><td class="k">Servidor</td><td><code>mail.ingenieriamp.cl</code></td></tr>
+  <tr><td class="k">Puerto</td><td><strong>993</strong></td></tr>
+  <tr><td class="k">Seguridad</td><td>SSL/TLS</td></tr>
+  <tr><td class="k">Usuario</td><td>El correo completo (ej: <code>contacto@ingenieriamp.cl</code>)</td></tr>
+  <tr><td class="k">Contraseña</td><td>La entregada personalmente</td></tr>
+</table>
+
+<table>
+  <tr><th colspan="2">Correo saliente — SMTP</th></tr>
+  <tr><td class="k">Servidor</td><td><code>mail.ingenieriamp.cl</code></td></tr>
+  <tr><td class="k">Puerto</td><td><strong>465</strong> (SSL/TLS). Si falla, usar <strong>587</strong> (STARTTLS)</td></tr>
+  <tr><td class="k">Requiere autenticación</td><td>Sí — mismo usuario y contraseña</td></tr>
+</table>
+
+<h2 class="page-break">3 · Paso a paso en Android (Gmail / app de correo)</h2>
+<ol>
+  <li>Abre la app <strong>Gmail</strong> (o la app de correo del teléfono).</li>
+  <li>Toca tu foto o ícono de perfil (arriba a la derecha) → <strong>Agregar otra cuenta</strong>.</li>
+  <li>Selecciona <strong>Otra</strong> (no Google ni Outlook).</li>
+  <li>Escribe el correo completo, por ejemplo <code>contacto@ingenieriamp.cl</code>, y toca <strong>Siguiente</strong>.</li>
+  <li>Elige tipo de cuenta: <strong>Personal (IMAP)</strong>.</li>
+  <li>Ingresa la contraseña entregada.</li>
+  <li>En <strong>servidor entrante</strong>: escribe <code>mail.ingenieriamp.cl</code>, puerto <strong>993</strong>, seguridad <strong>SSL/TLS</strong>.</li>
+  <li>En <strong>servidor saliente</strong>: escribe <code>mail.ingenieriamp.cl</code>, puerto <strong>465</strong>, seguridad <strong>SSL/TLS</strong>.</li>
+  <li>Acepta y finaliza. Si aparece un aviso de certificado, elige <strong>Aceptar / Continuar</strong>.</li>
+</ol>
+
+<h2>4 · Paso a paso en iPhone (iOS)</h2>
+<ol>
+  <li>Ve a <strong>Ajustes → Apps → Mail → Cuentas → Añadir cuenta</strong>.</li>
+  <li>Selecciona <strong>Otra → Añadir cuenta de correo</strong>.</li>
+  <li>Completa: nombre, correo completo, contraseña y descripción (ej: "MP Contacto").</li>
+  <li>Selecciona <strong>IMAP</strong> en la parte superior.</li>
+  <li>En <strong>servidor de entrada</strong>: servidor <code>mail.ingenieriamp.cl</code>, usuario = correo completo, contraseña.</li>
+  <li>En <strong>servidor de salida</strong>: servidor <code>mail.ingenieriamp.cl</code>, usuario = correo completo, contraseña (no dejar en blanco, aunque diga "opcional").</li>
+  <li>Toca <strong>Siguiente</strong> y espera la verificación. Guarda.</li>
+</ol>
+
+<h2>5 · Paso a paso en computador (Outlook / Thunderbird)</h2>
+<ol>
+  <li>Elige <strong>Agregar cuenta</strong> y luego <strong>configuración manual</strong> o <strong>IMAP</strong>.</li>
+  <li>Usa los mismos datos de la tabla de la sección 2.</li>
+  <li>En Outlook: marca la opción <em>"Mi servidor saliente (SMTP) requiere autenticación"</em> → <em>"Utilizar la misma configuración que mi servidor de entrada"</em>.</li>
+</ol>
+
+<h2>6 · Problemas frecuentes</h2>
+<ul>
+  <li><strong>"Usuario o contraseña incorrectos":</strong> el usuario es el correo <em>completo</em> con @ingenieriamp.cl, no solo la primera parte.</li>
+  <li><strong>Error de certificado:</strong> aceptar/continuar, o verificar que la seguridad sea exactamente SSL/TLS en puerto 993 y 465.</li>
+  <li><strong>Puedo recibir pero no enviar:</strong> falta activar la autenticación del servidor saliente (SMTP) con el mismo usuario y contraseña.</li>
+  <li><strong>No conecta:</strong> probar el puerto saliente alternativo <strong>587</strong> con seguridad STARTTLS.</li>
+</ul>
+
+<div class="box">
+<strong>Importante — seguridad:</strong> las contraseñas se entregan personalmente y nunca deben compartirse por WhatsApp ni correo. Cada persona que use una casilla es responsable de los mensajes enviados desde ella.
+</div>
+
+<div class="ok">
+<strong>Recomendación:</strong> usar IMAP (no POP3) para que el correo se mantenga sincronizado en todos los dispositivos y no se pierdan mensajes.
+</div>
+
+<div class="footer">
+  Documento interno — <b>Ingeniería MP</b> · ingenieriamp.cl · Soporte: administrador del correo
+</div>
+
+</body>
+</html>

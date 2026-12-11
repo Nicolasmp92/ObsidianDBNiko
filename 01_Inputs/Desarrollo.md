@@ -6,6 +6,7 @@ kanban-plugin: board
 
 ## Pendientes
 
+- [ ] [[OPS - Auditoria y limpieza carpeta Desarrollo]] — inventario y limpieza futura de `Desktop/Desarrollo`; criterio inicial: repos existentes en GitHub = vigentes/no tocar
 - [ ] [[SCK-8 Media Management (Gestión de Archivos) (Prioridad Media)]]
 - [ ] [[SCK-9 Panel de Super Admin (Control Central) (Prioridad Media)]]
 - [ ] [[SCK-10 Instalador & DX (Developer Experience) (Prioridad Baja)]]

@@ -31,3 +31,15 @@ Entradas tipificadas: ENTREGADO / BORRADOR / DECISIÓN.
 
 - **DECISIÓN** — `02_Outputs/` queda definido como estante de entregables congelados/finales: no se edita como fuente viva; la producción editable vive en `03_Proyectos/<proyecto>/entregas/` y al entregar se copia aquí como snapshot versionado/fechado.
 - **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-03-cotizacion/`: snapshot físico de `cotizacion-iplacex.pdf` + `cotizacion-iplacex.html`. La fuente editable quedó en `03_Proyectos/DSpace-CRIS/clientes/IPLACEX/entregas/cotizacion/`. Valores aún por confirmar antes de enviar a Paula.
+
+## 2026-12-09
+
+- **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion-soporte-anual/`: nueva versión R1 de cotización IPLACEX con soporte anual incluido en presupuesto. Implementación $7.000.000 + soporte 12 meses $4.200.000 = total primer año $11.200.000. PDF verificado en 3 páginas; snapshot anterior 2026-12-03 conservado.
+- **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion-institucional/`: versión R2 de cotización IPLACEX con identidad visual NAMP aplicada desde `namp.cl` — carbón/dorado/esmeralda, Inter, isotipo orbital, iconos lineales, tiers con índices ghost y footer de contacto. Montos sin cambio: total primer año $11.200.000. PDF verificado en 3 páginas.
+- **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion-institucional-r3/`: versión R3 con soporte rebajado a $200.000/mes ($2.400.000/año); total primer año $9.400.000. Misma identidad visual NAMP de R2; PDF verificado en 3 páginas.
+- **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion-institucional-r4/`: versión R4 con precio redistribuido para no superar $7M el primer año — implementación $6.300.000 (MVP $3,8M intacto) + soporte $600.000 (6 meses incluidos + $100k/mes meses 7–12) = total $6.900.000. Terminología "Etapa" en reemplazo de "Tier". PDF verificado en 3 páginas.
+- **ENTREGABLE** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion/`: versión única de cotización IPLACEX N° 2026-003. Implementación $6.600.000 (MVP $3,8M, datos $1,8M, producción $1,0M) + soporte $1.200.000 (6 meses incluidos + $200k/mes meses 7–12) = total primer año $7.800.000. PDF verificado en 3 páginas. Los 5 snapshots de versiones preliminares (03-12 y R1–R4) fueron eliminados por instrucción del usuario para evitar acumulación.
+
+## 2026-12-11
+
+- **ENTREGABLE** — `IngenieriaMP/Guia-Configuracion-Correo-IngenieriaMP.pdf` (+ fuente `guia-correo.html`): guía interna para configurar las casillas `contacto@` y `cotizaciones@ingenieriamp.cl` en Android/iOS/computador. Datos verificados en vivo contra el servidor: IMAP `mail.ingenieriamp.cl:993` (Dovecot responde), SMTP `:465`/`:587` (Exim en cp013.servidoresph.com, AUTH PLAIN/LOGIN), certificado Let's Encrypt válido hasta feb-2027 cubriendo `mail.ingenieriamp.cl`. Identidad visual aplicada desde `namp.cl` (carbón `#0a0a0b`, esmeralda `#10b981`, dorado `#d4af37`, Inter). Contraseñas se entregan por separado, nunca en el documento.
