@@ -281,3 +281,18 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   con rutas nativas + enlaces institucionales + servicios + contacto) +
   barra legal nativa conservada (cookie/privacy/EULA son funcionales).
 - Repo `dspace-cris-iplacex` → `f1c3586`.
+
+## 2026-12-11 — Lab IPLACEX re-inicializado en PC casa
+
+- **HECHO** — Pull `dspace-cris-iplacex` (10 commits: deploy/backup VPS) y
+  stack completo arriba tras `docker compose pull` + `up -d`. Volúmenes
+  persistían (admin, estructura mock, 6 colecciones) pero faltaban las
+  entidades CRIS: `entity_type=1`, `relationship_type=0`.
+- **FIX** — `initialize-entities` x2 ejecutados (sale silencioso, exit 0,
+  sin log en `/dspace/log`); verificación receta UOH OK:
+  `entity_type=13`, `relationship_type=22`. Mock ya existía — script no
+  re-ejecutado (idempotente de todas formas).
+- **VERIFICADO** — API :8080 responde DSpace 9.2 / cris-2025.02.01.02;
+  Solr 8 cores; front :4000 "Compiled successfully" con
+  `iplacex-theme.css` sirviendo. DB publicada en :5433 (5433 no 5432 por
+  Postgres nativo local).
