@@ -130,3 +130,8 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - **HECHO** — Convertidas a webp q82 en `public/equipos/` (`retroexcavadora1`, `camionplano1-3`, `traslado-equipos`) y agregadas como 3 `CatalogItem` nuevos al **inicio** del array `catalog` de Arriendo de Equipos en `services.data.ts` (commit `6ca7fbf`). El usuario pidió "ponelas de las primeras".
 - **VERIFICADO prod** — Actions success, bundle `main-HFORUSTM.js` live; los 5 webp responden 200 y el bundle contiene los items nuevos. Tests 14/14.
 - **NOTA** — Las fotos originales quedaron solo en `dist/` (se regenera y no se versiona): el origen canónico ahora es `public/equipos/*.webp`.
+
+## 2026-12-12 (4) — Fix nombre camión + animación en separadores
+
+- **HECHO** — Renombrado item a "Camión plataforma" (no tiene pluma; la estructura "tecnopan" de la foto es carga). Commit `d8f543f`.
+- **HECHO** — Separadores de `home.ts` (4 líneas `h-1` con gradiente) ahora llevan clase `.section-divider`: pseudo-elemento `::after` con destello claro que recorre la línea izq→der cada 4.5s (`dividerSweep`, pausa al final). Color del glow por variante via `--divider-glow` (sky-200 / slate-200). Respeta `prefers-reduced-motion`. Commit `36b0611` → Actions success → `main-WWRUXMK5.js` + `styles-BFEVTLQE.css` live con keyframes verificados.
