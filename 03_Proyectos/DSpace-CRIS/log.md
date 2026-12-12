@@ -315,3 +315,29 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   critique/polish + detector mecánico de 59 reglas. PRODUCT.md creado en
   el repo. Detector: solo falso positivo Montserrat (fuente oficial).
 - Verificado Playwright: home 1440/390, interior con activo, scroll navy.
+
+## 2026-12-12 — Modelo CRIS: comunidades por unidad organizacional (Rama B)
+
+- **ANÁLISIS** — exploracion-analisis CONDENSADO, 3 ramas ToT. Evidencia:
+  patron UOH probado (`estructura-organizacional-uoh.md`), 9 escuelas +
+  Programa de Formacion General (BRANDING), CIIED = Centro de
+  Investigacion e Innovacion en Educacion a Distancia.
+- **DECISIÓN** — Rama B: mutar a comunidades por unidad organizacional +
+  comunidad transversal "Estructura Institucional" con colecciones de
+  entidades CRIS tipadas. NO adoptado: colecciones por carrera (~70,
+  exceso — escala dentro de cada escuela), eje documental puro (solo
+  colecciones por tipo + facetas), colecciones extra por escuela sin
+  volumen real.
+- **HECHO** — `mock-estructura.sh` reescrito y ejecutado (`6aaac0e`):
+  CIIED renombrado al nombre oficial; 10 subcomunidades bajo Escuelas;
+  20 colecciones, todas con `dspace.entity.type` (Publication, Person,
+  OrgUnit, Project, Funding, Journal). Comunidades obsoletas por tipo de
+  documento eliminadas con sus colecciones huerfanas.
+- **APRENDIZAJE** — PATCH de renombre de comunidad falla en silencio en
+  DSpace 9.2 REST → usar patron crear+borrar. Errores "Malformed URL" en
+  curl tras DELETE del padre son inofensivos (borrado en cascada).
+  Loops con `for ... in $(curl)` necesitan `tr -d '\r'` en Windows.
+- **VERIFICADO** — Jerarquia via REST: ROOT → CIIED, Escuelas,
+  Estructura Institucional, Postgrado (4 subcomunidades). Solr
+  reindexado (`index-discovery -b`). /community-list expande y muestra
+  las 4 comunidades nivel-2 en UI.
