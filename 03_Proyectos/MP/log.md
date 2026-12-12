@@ -123,3 +123,10 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - **VERIFICADO local** — `php -S` + curl: honeypot→ok sin correo; sin-token e inválido→ok con correo `[REVISAR]` real recibido en contacto@ (IMAP msg 14-15); log con los 3 resultados.
 - **VERIFICADO prod** — commit `cd41867` → Actions success → `main-5A3WA7IB.js` live. POST sin token a prod → ok + correo `[REVISAR] VALIDACIÓN ANTI-SPAM: sin-token` llegó a contacto@ (msg 16). Honeypot → ok sin correo. Tests 14/14.
 - **NOTA cliente** — Los correos `[REVISAR]` son los que el anti-spam no pudo validar: conviene regla de casilla para carpeta aparte, pero hay que revisarlos — pueden ser leads reales (adblock, Google caído).
+
+## 2026-12-12 (3) — Catálogo arriendo: 3 equipos nuevos al inicio
+
+- **HECHO** — El cliente dejó 5 fotos WhatsApp nuevas (zip + sueltas) en `dist/MP/browser/` en vez de `public/`. Identificadas: retroexcavadora cabina cerrada, camión plataforma tipo grúa (3 fotos, una era screenshot con barras → recortada con PIL detectando filas claras) y camioneta 4x4 con carro de arrastre trasladando miniexcavadora.
+- **HECHO** — Convertidas a webp q82 en `public/equipos/` (`retroexcavadora1`, `camionplano1-3`, `traslado-equipos`) y agregadas como 3 `CatalogItem` nuevos al **inicio** del array `catalog` de Arriendo de Equipos en `services.data.ts` (commit `6ca7fbf`). El usuario pidió "ponelas de las primeras".
+- **VERIFICADO prod** — Actions success, bundle `main-HFORUSTM.js` live; los 5 webp responden 200 y el bundle contiene los items nuevos. Tests 14/14.
+- **NOTA** — Las fotos originales quedaron solo en `dist/` (se regenera y no se versiona): el origen canónico ahora es `public/equipos/*.webp`.
