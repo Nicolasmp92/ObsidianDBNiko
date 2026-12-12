@@ -341,3 +341,37 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   Estructura Institucional, Postgrado (4 subcomunidades). Solr
   reindexado (`index-discovery -b`). /community-list expande y muestra
   las 4 comunidades nivel-2 en UI.
+
+## 2026-12-12 — Entidades CRIS de muestra + acabado IPLACEX en entidad
+
+- **HECHO** — 16 entidades importadas via metadata-import CSV
+  (`input/muestra_cris.csv` generado por `scripts/datos/gen_csv_muestra.py`):
+  Persons, OrgUnits, Projects, Publications (incl. tesis), Funding, Journal,
+  JournalVolume, JournalIssue. 19 relaciones creadas via REST
+  (`scripts/datos/paso2_relaciones.py` + `api_iplacex.py`).
+  Colecciones JournalVolume `123456789/53` y JournalIssue `123456789/54`
+  creadas (POST `name` no persiste → PATCH `dc.title`). Commit `48f4f71`.
+- **APRENDIZAJE** — Colision beans `metadata-import` (documentada UOH):
+  bean REST sin `-e` gana → `UnrecognizedOptionException`. Fix: scripts.xml
+  extraido de la imagen, beans repuntados a clases CLI
+  (`MetadataImportCliScriptConfiguration`/`MetadataExportCliScriptConfiguration`
+  — `MetadataExportCLI` NO existe), montado en docker-compose-cli.yml.
+  `byId` de relationshipType no existe → usar `byLabel?label=`.
+  Tipos: 1=isAuthorOfPublication, 4=isProjectOfPerson, 5=isOrgUnitOfPerson,
+  6=isOrgUnitOfProject, 7=isVolumeOfJournal, 8=isIssueOfJournalVolume,
+  10=isPublicationOfJournalIssue. No existe isFundingOfProject (era custom UOH).
+- **ISSUE CONOCIDO** — Panel "busqueda relacionada" en paginas de entidad
+  (ds-tabbed-related-entities-search) devuelve 0: la UI consulta
+  `configuration=default-relationships&f.isAuthorOfPublication=<uuid>` pero
+  Solr nunca indexa el campo `isAuthorOfPublication` (los `relation.*` los
+  escribe SolrServiceIndexRelationshipsPlugin con prefijo `relation.`; el
+  matching metadata→searchFilter no corre sobre metadata virtual en esta
+  version cris-2025.02). `default-relationships` tampoco existe en
+  discovery.xml (cae a defaultConfiguration). Workaround aplicado: panel
+  oculto via CSS tema; las relaciones se muestran completas en las tarjetas
+  ds-related-items. Restaurar cuando se resuelva la indexacion upstream.
+- **HECHO** — Acabado IPLACEX en paginas de entidad (`_global-styles.scss`):
+  badges de tipo indigo #2B2964 (celeste bg-info sin contraste), encabezados
+  de seccion navy + marcador naranjo (patron iplacex.cl), titulo navy.
+  Fix navbar: ds-navbar nativo expande en 768-991px con secciones pegadas →
+  gap/padding sin wrap (header fijo). Verificado con capturas en 819px.
