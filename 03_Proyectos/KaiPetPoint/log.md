@@ -296,3 +296,13 @@ Bitácora narrativa **append-only**: entradas nuevas al final. Tipos: **HECHO** 
 3. Inputs `type=number` del POS (ofertas, productos) aún sin `appMiles` si tienen montos CLP — revisar.
 4. Portfolio: footer sin linktree compilado pero sin commit ni `ng deploy` (decisión del usuario).
 5. Auditar por qué dos sesiones commitearon en paralelo sobre el mismo hilo (riesgo de pisado — guarda-edicion-concurrente).
+
+## 2026-12-11 — Auditoría uso demo + paridad prod + BD prod limpia (comercio `root`)
+
+- **AUDITORÍA** — Las ventas de diciembre en demo.namp.cl son 100% del seeder: `DemoResetService` trunca y resiembra 14 días cada noche 04:00 (confirmado en logs 9–11 dic). En la ventana de access log solo hubo 2 logins demo + 1 prod, todos desde `146.83.225.2` + bots. BD prod tenía **0 ventas** en diciembre. Nadie real usa el demo.
+- **DIVERGENCIA demo>prod** — Autodeploy Dokploy mudo desde el 08-11 (repo sin webhook activo; token `ghs_` del remote Dokploy expirado es cosmético — Dokploy mintea el suyo). Prod quedó en `af854d8` y el demo subió a `6c67e35`.
+- **HECHO** — `de2f837`: `DataSeeder` gatea el semillero de exhibición detrás de `kaipetpoint.demo.enabled` (solo bootstrap usuario root en BD vacía). Nueva regla `.devin/rules/kpp-paridad-entornos.md`: mismo commit ambos entornos, demo nunca adelante, demo-only por flag.
+- **HECHO** — Prod redeployado por webhook Dokploy (`POST /api/deploy/compose/<token>` + `{"ref":"main"}`) a `de2f837` con labels traefik restauradas. **Lección**: `git archive`+`compose up` manual en `code/` borra las labels inyectadas por Dokploy → 404 total; el deploy manual correcto es por el webhook, no por compose.
+- **HECHO** — BD producción limpia (backup `~/backups/kpp/pre-limpieza-20261211-2354.sql.gz`): TRUNCATE 19 tablas → 1 sucursal `root`, 1 usuario `nikolasmp92@gmail.com` (root), 0 productos/ventas/clientes. El seeder gateado no recreó nada.
+- **HECHO** — Demo redeployado a `de2f837`; paridad verificada (mismo bundle `main-FXWZG4R5.js`, `/api/demo/config` true/false correctos). Webhook push GitHub recreado (id 723939558) → autodeploy verificado end-to-end con el push `5c11600`.
+- Detalle completo: bitácora técnica del repo (`log.md`, entrada 2026-12-11).
