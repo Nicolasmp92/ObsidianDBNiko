@@ -306,3 +306,13 @@ Bitácora narrativa **append-only**: entradas nuevas al final. Tipos: **HECHO** 
 - **HECHO** — BD producción limpia (backup `~/backups/kpp/pre-limpieza-20261211-2354.sql.gz`): TRUNCATE 19 tablas → 1 sucursal `root`, 1 usuario `nikolasmp92@gmail.com` (root), 0 productos/ventas/clientes. El seeder gateado no recreó nada.
 - **HECHO** — Demo redeployado a `de2f837`; paridad verificada (mismo bundle `main-FXWZG4R5.js`, `/api/demo/config` true/false correctos). Webhook push GitHub recreado (id 723939558) → autodeploy verificado end-to-end con el push `5c11600`.
 - Detalle completo: bitácora técnica del repo (`log.md`, entrada 2026-12-11).
+
+## 2026-12-12 — Clave prod realineada + rename demo.namp.cl → demo-kpp.namp.cl (convención)
+
+- **FIX** — Login prod no respondía con la clave local: el reseed post-limpieza usó la `KAIPETPOINT_SEED_CLAVE` **antigua del env de Dokploy**. Fix: login con clave Dokploy + `PUT /api/perfil/clave` a la del `.env` local → relogin 200. **PENDIENTE MANUAL**: actualizar `KAIPETPOINT_SEED_CLAVE` en Dokploy UI (env se regenera cifrado por deploy; un reseed futuro volvería a la clave vieja).
+- **HECHO** — Dev local inicializado en el PC: back :8084 + front :4204 + postgres **nativo** :5432 (existía una instancia Windows v18 que ganaba el puerto al contenedor que levanté — eliminado). Clave real del usuario PG era `kaipetpoint_dev` (default `application.yml`), no la del `.env` → `.env` corregido. `npm ci` por deps faltantes (`@ng-icons`, `uqr`).
+- **HECHO — rename dominio demo** — Convención adoptada `demo-<proyecto>.namp.cl` (coherente con `demo-iplacex.namp.cl` ya existente). `docker-compose.demo.yml`: labels `Host('demo-kpp.namp.cl') || Host('demo.namp.cl')` — el alias preserva links publicados (post-03 IG). DNS: NO hay wildcard — cada subdominio es A record explícito en Cloudflare (DNS-only); usuario creó `demo-kpp` → 200.141.25.56. Traefik necesitó restart para reintentar ACME → cert LE emitido, 200.
+- **HECHO** — Links actualizados en `namp-ingenieria` (portfolio.data.ts, portfolio.html, precios.html → `a4b91d7`). **El repo tampoco tenía webhook** → recreado (id 724315588 → `bXIE_FCsj33Wz5McYCKqW`); push `722e92e` verificó autodeploy `done` y namp.cl ya sirve la URL nueva.
+- **HECHO** — Monitor Uptime Kuma id 3 repuntado a `demo-kpp.namp.cl` (sqlite update + restart).
+- **VERIFICADO** — `demo-kpp.namp.cl` 302→login, `demo.namp.cl` 302 (alias vivo), `/api/demo/config` `{"demo":true}` en dominio nuevo. Ambos certs en acme.json.
+- Convención documentada en `.devin/rules/kpp-paridad-entornos.md`. Commits: `9497c63`+`6582c51`+`d304315` (kpp), `a4b91d7`+`722e92e` (namp).
