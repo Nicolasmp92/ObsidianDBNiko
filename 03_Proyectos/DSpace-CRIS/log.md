@@ -296,3 +296,22 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   Solr 8 cores; front :4000 "Compiled successfully" con
   `iplacex-theme.css` sirviendo. DB publicada en :5433 (5433 no 5432 por
   Postgres nativo local).
+
+## 2026-12-11 (2) — Navbar+hero al patrón iplacex.cl (híbrido confirmado)
+
+- **DECISIÓN** — Criterio confirmado con usuario: chrome iplacex.cl + búsqueda
+  flotante en hero (queda), menú = 5 rutas CRIS actuales sin dropdowns.
+- **HECHO** — Rediseño aplicado en `dspace-cris-iplacex` (`64e5872`):
+  topbar navy (4 redes oficiales + Cursos Gratuitos/Blog/Pagos Online/
+  Estudiantes/Titulados con URLs reales scrapeadas) + navbar navy sólido
+  permanente (se elimina vidrio/transparente UOH y swap de logo — siempre
+  blanco), menú con activo en píldora índigo `#3B3974` (patrón "Admisión"),
+  hero sobrio (titular 2.85rem/700, CTA índigo `#2B2964`), búsqueda
+  flotante intacta.
+- **FIX** — Barra legal del footer desbordaba a 390px (ul sin wrap →
+  519px); `flex-wrap` aplicado → scrollW 390=390. Desborde preexistente.
+- **SKILL** — Instalada `impeccable` (pbakaus) en `.devin/skills/`:
+  evaluada vs frontend-design/ui-ux-pro-max/XIAS — ganadora por
+  critique/polish + detector mecánico de 59 reglas. PRODUCT.md creado en
+  el repo. Detector: solo falso positivo Montserrat (fuente oficial).
+- Verificado Playwright: home 1440/390, interior con activo, scroll navy.
