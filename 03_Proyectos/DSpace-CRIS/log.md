@@ -375,3 +375,23 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   de seccion navy + marcador naranjo (patron iplacex.cl), titulo navy.
   Fix navbar: ds-navbar nativo expande en 768-991px con secciones pegadas →
   gap/padding sin wrap (header fijo). Verificado con capturas en 819px.
+
+## 2026-12-12 — Hero redistribuido + imagen generada + media kit ANID
+
+- **HECHO** — Hero agrandado 560→680px con kicker "CIENCIA ABIERTA -
+  INVESTIGACION APLICADA" (naranjo, uppercase). Titulo despegado del
+  logo (padding-top 8.5→11.5rem) — fix armonia visual reportada.
+  Mobile: 520→580px. Commit `98090a8`.
+- **HECHO** — Nueva `hero-banner.webp` generada por
+  `scripts/gen_hero_image.py` (PIL, seed fija, reproducible):
+  constelacion de nodos+aristas = metafora modelo CRIS/ciencia abierta,
+  paleta oficial, cluster anclado a la derecha (`right center / cover`).
+  Reemplaza la ilustracion isometrica de iplacex.cl.
+- **HECHO** — Media kit ANID Ciencia Abierta descargado a
+  `98_Assets/mediakit-anid-ciencia-abierta/` (11 assets): logo ANID
+  Acceso Abierto SVG/PNG gris/blanco + nodos infraestructura nacional
+  (Repositorio, SciELO, BEIC, DataCiencia, PDI, Espacio Ciencia).
+  Fuente: acceso-abierto.anid.cl/mediakit (requiere UA de navegador,
+  403 por defecto).
+- **VERIFICADO** — 1440/390 sin overflow; distribucion del hero
+  armónica; busqueda flotante intacta.
