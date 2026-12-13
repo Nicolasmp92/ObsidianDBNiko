@@ -395,3 +395,19 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   403 por defecto).
 - **VERIFICADO** — 1440/390 sin overflow; distribucion del hero
   armónica; busqueda flotante intacta.
+
+## 2026-12-13 — Ajustes mobile-first (hero + login)
+
+- **HECHO** — Hero <768px: contenido centrado + CTA en bloque
+  full-width (tap-target 3.2rem). Commit `19a3c6a`.
+- **HECHO** — Login <768px: pildora → icono circular user-circle junto
+  a la hamburguesa. NOTA: no era a proposito — es default upstream; el
+  menu hamburguesa (ds-navbar) solo incluye ds-user-menu autenticado,
+  sin login para anonimos, asi que ocultar la pildora habria dejado
+  sin acceso. Icono = compromiso limpio; moverlo DENTRO del menu
+  requeriria themed navbar component (queda como opcion futura).
+- **REFERENCIA** — iplacex.cl mobile 390px: solo logo+hamburguesa,
+  hero texto IZQUIERDA + CTA compacto (no block). Elegimos centrado+
+  bloque por pedido del cliente.
+- **VERIFICADO** — 390px: sin overflow, hamburguesa abre menu navy,
+  icono login funcional.
