@@ -48,6 +48,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO** — Consolidación en `main`: `feat/shell-kpp` (`96327f9`) + merge de `feat/paletas-tema` (`a9736a5`) + `chore/seed-usuario-dev` (`02ece13`, credenciales seed unificadas). Resolución: su versión para 6 páginas convertidas a modales CDK (usuarios, familias, especies, temporadas, contratos-lista, trabajadores), login estándar (recordar correo `frunexis.recordar-correo`, mostrar clave, mailto soporte, marca), fix SSR de sesión, specs (preferencias, confirmar); mi versión para topbar/notas-versión/locale es/`fijarEstado` (su `fijar` era equivalente). **Descartada** su página `/preferencias` dedicada: duplicaba la sección de preferencias de `/perfil` (mismo PreferencesService, una sola fuente). Post-merge: 16/16 tests, lint, build SSR verdes.
 - **HECHO** — Ramas restantes sin trabajo único: `feat/stack-v2-sck`, `refactor/corregir-imagen-perfil` (vacías vs main).
 
+## 2026-12-04 — Rescate de contexto legacy monfrut
+
+- **HECHO** — Proyecto legacy `monfrut` movido desde `Desktop/respaldo pendrive` a `03_Proyectos/Frunexis/monfrut/` para análisis futuro. Incluye aplicación Laravel 7 (`monfrut_v2/monfrut_v2`), respaldo `monfrut_v2.zip` y dump `qcmanager_monfrutv2 (1).sql`; tamaños verificados tras la copia. Los proyectos de práctica `CURSOS/CMS` y `Laravel_11/CRUD` fueron eliminados. `respaldo pendrive` quedó reducido a carpetas vacías bloqueadas por el workspace activo de Devin; eliminarlas al cerrar esta sesión.
+
 ## 2026-12-06 — Mantenedor de especies: facetas, flujo de activación y clonación
 
 - **DECISIÓN** — Modelo de negocio confirmado por el usuario: el toggle por temporada es la mecánica central — prende/apaga la especie en el set de trabajo de la **temporada seleccionada en el topbar** (contexto global de toda la app); nunca elimina, la especie vive en el directorio para futuras temporadas. Las facetas son la lupa de comprobación, no el corazón de la vista.

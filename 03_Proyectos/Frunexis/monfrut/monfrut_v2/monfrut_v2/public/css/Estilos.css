@@ -1,0 +1,334 @@
+/*Botones*/
+.outline-2 {
+    background-color: #04253a;
+    color: white;
+}
+
+
+.outline-2:hover {
+    background-color: #d0d8e0;
+    color: black;
+    border: 2px black solid;
+}
+
+
+.outline-3 {
+    background-color: #92232c;
+    color: white;
+}
+
+
+.outline-3:hover {
+    background-color: #d0d8e0;
+    color: black;
+    border: 2px black solid;
+}
+
+
+/*Otros estilos*/
+.no-border {
+    border-radius: 0%;
+}
+
+
+.azul-tabla {
+    background-color: #04253a;
+}
+
+
+.no-wrap {
+    white-space: nowrap;
+}
+
+
+/*Font style*/
+.text-input {
+    font-family: 'Poppins';
+    font-size: 13px;
+    color: black;
+}
+
+
+/*Colores*/
+.danger-almahue {
+    background-color: #92232c;
+}
+
+
+.success-almahue {
+    background-color: #004d40;
+}
+
+
+.info-almahue {
+    background-color: #0965a1;
+}
+
+
+.warning-2{
+    background-color: #e56121;
+}
+
+
+/*MODALES*/
+.modal-lg-2 {
+    max-width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+
+@media(max-width: 920px) {
+    .modal-lg-2 {
+        max-width: 94%;
+        margin-left: 3%;
+        margin-right: 3%;
+    }
+}
+
+
+.modal-xl {
+    max-width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+
+@media(max-width: 920px) {
+    .modal-xl {
+        max-width: 94%;
+        margin-left: 3%;
+        margin-right: 3%;
+    }
+}
+
+
+/*BOTONES HEADER*/
+.button-informes {
+    background-color: #293249;
+    border: 2px solid #293249;
+    border-radius: 5px;
+    color: white;
+}
+
+
+.button-informes-2 {
+    background-color: white;
+    border: 2px solid #293249;
+    border-radius: 5px;
+    color: #293249;
+}
+
+
+.check-box {
+    width: 17px;
+    height: 17px;
+}
+
+
+/*Galeria de fotos */
+.imagenes {
+    width: 80%;
+    height: 180px;
+}
+
+
+@media(max-width: 920px) {
+    .imagenes {
+        width: 100%;
+        height: 160px;
+    }
+}
+
+
+@media(max-width: 520px) {
+    .imagenes {
+        width: 60%;
+        height: 170px;
+    }
+}
+
+
+@media(max-width: 320px) {
+    .imagenes {
+        width: 80%;
+        height: 170px;
+    }
+}
+
+
+.imagenes {
+    transition: .4s ease-in-out;
+}
+
+
+.imagenes:hover {
+    filter: brightness(70%);
+}
+
+
+.card-home {
+    width: 85%;
+    margin: auto;
+}
+
+
+@media(max-width: 920px) {
+    .card-home {
+        width: 93%;
+        margin: auto;
+    }
+}
+
+
+@media(max-width: 570px) {
+    .card-home {
+        width: 80%;
+        margin: auto;
+    }
+}
+
+
+.item-galery {
+    width: 100%;
+    height: 220px;
+    transition: .4s ease-in-out;
+}
+
+
+@media(max-width: 920px) {
+    .item-galery {
+        width: 100%;
+        height: 160px;
+        transition: .4s ease-in-out;
+    }
+}
+
+
+@media(max-width: 520px) {
+    .item-galery {
+        width: 100%;
+        height: 180px;
+        transition: .4s ease-in-out;
+    }
+}
+
+
+.item-galery:hover {
+    filter: brightness(70%);
+}
+
+
+/*Scroll */
+::-webkit-scrollbar {
+    width: 10px;
+    /* Tamaño del scroll en vertical */
+    height: 8px;
+    /* Tamaño del scroll en horizontal */
+    /* display: none;  Ocultar scroll */
+}
+
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b3b3b3;
+    box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.2);
+}
+
+
+::-webkit-scrollbar-thumb:active {
+    background-color: #999999;
+}
+
+
+::-webkit-scrollbar-track {
+    background: #e1e1e1;
+    border-radius: 4px;
+}
+
+
+::-webkit-scrollbar-track:hover,
+::-webkit-scrollbar-track:active {
+    background: #d4d4d4;
+}
+
+
+
+
+/*Scroll */
+.scroll-table::-webkit-scrollbar {
+    width: 10px;
+    /* Tamaño del scroll en vertical */
+    height: 12px;
+    /* Tamaño del scroll en horizontal */
+    /* display: none;  Ocultar scroll */
+}
+
+
+.scroll-table::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+
+.scroll-table::-webkit-scrollbar-thumb:hover {
+    background: #b3b3b3;
+    box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.2);
+}
+
+
+.scroll-table::-webkit-scrollbar-thumb:active {
+    background-color: #999999;
+}
+
+
+.scroll-table::-webkit-scrollbar-track {
+    background: #e1e1e1;
+    border-radius: 4px;
+}
+
+
+.scroll-table::-webkit-scrollbar-track:hover,
+.scroll-table::-webkit-scrollbar-track:active {
+    background: #d4d4d4;
+}
+
+
+
+.progress {
+    animation: progress 2s ease-in-out forwards;
+}
+
+
+@keyframes progress {
+    0% {
+        width: 0;
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+
+.card-hover {
+    width: 90%;
+    margin: auto;
+}
+
+
+.card-hover:hover {
+    filter: brightness(70%);
+}
+
+
+.card-section {
+    width: 100%;
+    height: 25vh;
+    transition: .4s ease-in-out;
+}

@@ -1,0 +1,21 @@
+<!--begin::Footer-->
+    <div id="kt_app_footer" class="app-footer shadow">
+        <!--begin::Footer container-->
+        <div class="app-container container-fluid d-flex flex-column flex-md-row flex-center flex-md-stack py-3">
+            <!--begin::Copyright-->
+            <div class="text-dark order-2 order-md-1">
+                <span class="text-muted fw-semibold me-1">{{ Carbon\Carbon::now()->format('Y') }} &copy;</span>
+                <span style="color: #ffa700"> &nbsp;QC</span> MANAGER
+            </div>
+            <!--end::Copyright-->
+            <!--begin::Menu-->
+            <ul class="menu menu-gray-600 menu-hover-primary fw-semibold order-1">
+                <li class="menu-item">
+                    <a href="https://qcagrez.com" target="_blank" class="menu-link px-2">Servicios Digitales  <span style="color: #ffa700"> &nbsp;QC&nbsp;</span> AGREZ</a>
+                </li>
+            </ul>
+            <!--end::Menu-->
+        </div>
+        <!--end::Footer container-->
+    </div>
+<!--end::Footer-->

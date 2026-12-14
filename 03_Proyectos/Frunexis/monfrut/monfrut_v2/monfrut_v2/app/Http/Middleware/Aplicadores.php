@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+
+class Aplicadores
+{
+    /**
+     * Handle an incoming request.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @param  \Closure  $next
+     * @return mixed
+     */
+    public function handle($request, Closure $next)
+    {
+
+        if(auth()->user()->rol == 'Aplicadores'){
+            return redirect('Aplicadores/Home');
+        }
+
+        return $next($request);
+
+    }
+}
