@@ -2,7 +2,7 @@
 tipo: plan
 proyecto: namp
 estado: en-curso
-actualizado: 2026-11-18
+actualizado: 2026-12-14
 tags: [instagram, marketing, marca]
 ---
 
@@ -49,30 +49,30 @@ Hay fotos e historias previas que no representan la marca. Regla:
 **archivar primero, eliminar solo lo decidido** — archivar oculta el
 contenido sin borrarlo (recuperable desde "Tu actividad → Archivadas").
 
-- [ ] **Posts del feed:** Perfil → cada publicación → ⋯ → *Archivar*.
+- [x] **Posts del feed:** Perfil → cada publicación → ⋯ → *Archivar*.
   Masivo: Menú ☰ → *Tu actividad* → *Fotos y videos* → *Publicaciones*
   → *Seleccionar* → marcar todas → *Archivar* (o *Eliminar* si ya se
   sabe que no sirven).
-- [ ] **Historias activas:** desaparecen solas a las 24 h. Para borrar
+- [x] **Historias activas:** desaparecen solas a las 24 h. Para borrar
   una antes: abrirla → ⋯ → *Eliminar*.
-- [ ] **Destacadas:** en el perfil, mantener presionada la destacada →
+- [x] **Destacadas:** en el perfil, mantener presionada la destacada →
   *Eliminar destacada* (las historias archivadas quedan intactas).
-- [ ] **Historias archivadas:** *Tu actividad* → *Archivadas* →
+- [x] **Historias archivadas:** *Tu actividad* → *Archivadas* →
   *Historias* → abrir → ⋯ → *Eliminar* (opcional, no se ven público).
-- [ ] **Reels:** mismo flujo que posts (pestaña reels del perfil).
-- [ ] **Etiquetadas:** pestaña de etiquetas del perfil → revisar fotos
+- [x] **Reels:** mismo flujo que posts (pestaña reels del perfil).
+- [x] **Etiquetadas:** pestaña de etiquetas del perfil → revisar fotos
   personales etiquetadas → ⋯ → *Ocultar de mi perfil* o quitar etiqueta.
-- [ ] **Seguidos/bio:** dejar de seguir cuentas ajenas a la marca si
+- [x] **Seguidos/bio:** dejar de seguir cuentas ajenas a la marca si
   aplica; limpiar bio antigua (se reescribe en la fase siguiente).
 
 ## Fase 2 — Configurar el perfil (aplicar lo resuelto en Fase 0)
 
-- [ ] **Nombre visible:** `NAMP Ingeniería`.
-- [ ] **Foto de perfil:** `avatar-instagram.png` (renderizada
+- [x] **Nombre visible:** `NAMP Ingeniería`.
+- [x] **Foto de perfil:** `avatar-instagram.png` (renderizada
   1080×1080 pensada para el crop circular).
-- [ ] **Bio:** la de Fase 0 (verificada ≤150 caracteres).
-- [ ] **Enlace:** `namp.cl`.
-- [ ] **Botones de contacto** (cuenta profesional): `contacto@namp.cl`
+- [x] **Bio:** la de Fase 0 (verificada ≤150 caracteres).
+- [x] **Enlace:** `namp.cl`.
+- [x] **Botones de contacto** (cuenta profesional): `contacto@namp.cl`
   + WhatsApp `+56 9 6397 8090` (`wa.me/56963978090`).
 - [x] **Handle `@namp.cl`** ya integrado en plantillas y los 3 posts
   (footer "@namp.cl · namp.cl", historia "@namp.cl") — re-render hecho
