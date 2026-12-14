@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../brand/fonts.css">
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --surface: #141416;
+    --border: #2a2a2e;
+    --text: #f4f4f5;
+    --muted: #a1a1aa;
+    --gold: #d4af37;
+    --emerald: #10b981;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  }
+
+  .story {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    background: var(--bg);
+  }
+
+  .story::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 640px 420px at 82% 12%, rgba(16,185,129,0.12), transparent 70%),
+      radial-gradient(ellipse 560px 380px at 90% 55%, rgba(212,175,55,0.10), transparent 70%),
+      radial-gradient(ellipse 620px 440px at 8% 88%, rgba(16,185,129,0.09), transparent 70%);
+  }
+
+  .rings {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -52%);
+    width: 900px;
+    height: 900px;
+    opacity: 0.35;
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 260px 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .brand svg { width: 110px; height: 110px; }
+  .brand .word {
+    margin-top: 26px;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: 0.5px;
+  }
+  .brand .word span { color: var(--gold); font-weight: 500; }
+
+  .spacer { flex: 1; }
+
+  .eyebrow {
+    color: var(--emerald);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 40px;
+  }
+  .eyebrow::before {
+    content: '—';
+    color: var(--gold);
+    margin-right: 0.6ch;
+  }
+
+  h1 {
+    font-size: 104px;
+    font-weight: 700;
+    line-height: 1.08;
+        color: var(--text);
+    margin-bottom: 48px;
+  }
+  h1 .accent { color: var(--gold); }
+
+  .sub {
+    font-size: 36px;
+    line-height: 1.5;
+    color: var(--muted);
+    max-width: 780px;
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--gold);
+    color: #0a0a0b;
+    font-size: 30px;
+    font-weight: 700;
+    padding: 26px 46px;
+    border-radius: 12px;
+  }
+
+  /* bloques adicionales para historias de contenido */
+  .items { display: flex; flex-direction: column; gap: 26px; width: 100%; max-width: 860px; text-align: left; }
+  .item {
+    display: flex; gap: 24px; align-items: flex-start;
+    background: rgba(20,20,22,0.72); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 30px 34px;
+  }
+  .item .num { font-size: 30px; font-weight: 800; color: var(--gold); opacity: .85; min-width: 62px; }
+  .item h3 { font-size: 34px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+  .item p { font-size: 26px; line-height: 1.45; color: var(--muted); }
+  .shot {
+    width: 860px; border-radius: 18px; overflow: hidden;
+    border: 1.5px solid var(--border); background: var(--surface);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+  }
+  .shot .bar { display: flex; align-items: center; gap: 10px; padding: 16px 22px; border-bottom: 1.5px solid var(--border); }
+  .shot .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--border); }
+  .shot .url { margin-left: 14px; font-size: 22px; color: var(--muted); }
+  .shot img { display: block; width: 100%; }
+  .chips2 { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
+  .chip2 { font-size: 26px; font-weight: 600; padding: 14px 26px; border-radius: 999px; border: 1.5px solid var(--border); color: var(--emerald); }
+  .chip2.gold { color: var(--gold); }
+  .content.compact { padding: 200px 70px 230px; }
+  h1.mid { font-size: 84px; }
+  .cta.ghost { background: transparent; border: 1.5px solid var(--border); color: var(--text); }
+</style>
+</head>
+<body>
+  <div class="story">
+    <svg class="rings" viewBox="0 0 200 200" fill="none" stroke-linecap="round">
+
+      <circle cx="100" cy="100" r="88" stroke="#2a2a2e" stroke-width="1.5" />
+      <circle cx="100" cy="100" r="58" stroke="#2a2a2e" stroke-width="1.5" />
+      <g stroke="#d4af37">
+        <path d="M187.7 92.3A88 88 0 0 1 100 188" stroke-width="3" opacity="0.3" />
+        <path d="M158.9 165.4A88 88 0 0 1 100 188" stroke-width="3.4" opacity="0.9" />
+        <circle cx="183.7" cy="72.8" r="2.6" opacity="0.32" fill="#d4af37" stroke="none" />
+        <circle cx="173" cy="50.8" r="1.9" opacity="0.18" fill="#d4af37" stroke="none" />
+        <circle cx="150.5" cy="27.9" r="1.3" opacity="0.09" fill="#d4af37" stroke="none" />
+      </g>
+      <circle cx="100" cy="188" r="5" fill="#d4af37" />
+      <circle cx="100" cy="188" r="2.1" fill="#ffffff" opacity="0.85" stroke="none" />
+      <g stroke="#10b981">
+        <path d="M42.2 94.9A58 58 0 0 0 100 158" stroke-width="3" opacity="0.3" />
+        <path d="M61.2 143.1A58 58 0 0 0 100 158" stroke-width="3.4" opacity="0.9" />
+        <circle cx="44.8" cy="82.1" r="2.4" opacity="0.32" fill="#10b981" stroke="none" />
+        <circle cx="51.9" cy="67.6" r="1.8" opacity="0.18" fill="#10b981" stroke="none" />
+        <circle cx="66.7" cy="52.5" r="1.2" opacity="0.09" fill="#10b981" stroke="none" />
+      </g>
+      <circle cx="100" cy="158" r="5" fill="#10b981" />
+      <circle cx="100" cy="158" r="2.1" fill="#ffffff" opacity="0.85" stroke="none" />
+      <g transform="rotate(-18 100 100)" opacity="0.55">
+        <path d="M14 100a86 34 0 1 0 172 0a86 34 0 1 0 -172 0" stroke="#2a2a2e" stroke-width="1" />
+        <circle cx="180" cy="112" r="4.5" fill="#10b981" stroke="none" />
+        <circle cx="172" cy="119" r="3.5" fill="#10b981" stroke="none" opacity="0.55" />
+        <circle cx="162" cy="124" r="2.7" fill="#10b981" stroke="none" opacity="0.38" />
+        <circle cx="150" cy="128" r="1.9" fill="#10b981" stroke="none" opacity="0.24" />
+        <circle cx="135" cy="131" r="1.2" fill="#10b981" stroke="none" opacity="0.14" />
+      </g>
+    </svg>
+    <div class="content compact">
+      
+      <p class="eyebrow">Producto en producción</p>
+      <h1 class="mid">Kai<span class="accent">Pet</span>Point</h1>
+      <p class="sub">Punto de venta para tiendas de mascotas, diseñado y operado por nosotros.</p>
+      <div class="spacer"></div>
+      <div class="shot">
+        <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">demo-kpp.namp.cl</span></div>
+        <img src="../assets/kpp-pos.png" alt="POS KaiPetPoint">
+      </div>
+      <div class="spacer"></div>
+      <div class="cta ghost">@namp.cl · namp.cl</div>
+
+    </div>
+  </div>
+</body>
+</html>
