@@ -196,3 +196,55 @@ Mientras tú haces esto, yo puedo ir avanzando en:
 
 Cuando termines cada bloque, avísame cuál quedó — no hace falta orden
 estricto después del Bloque 3.
+
+---
+
+## Bloque 6 — Historias y destacadas (teléfono, 20 min)
+
+Las 6 historias para alimentar las 4 destacadas ya están listas y en URLs
+públicas. Descárgalas en el teléfono o compu (donde publiques) desde:
+
+| Historia | URL |
+|---|---|
+| Servicios 1 — los 3 servicios | `https://namp.cl/media-ig/historias/servicios-01.png` |
+| Servicios 2 — cómo trabajamos | `https://namp.cl/media-ig/historias/servicios-02.png` |
+| Proyectos — KPP en producción | `https://namp.cl/media-ig/historias/proyectos-01.png` |
+| Demo KPP 1 — pruébalo libremente | `https://namp.cl/media-ig/historias/demo-kpp-01.png` |
+| Demo KPP 2 — qué puedes probar | `https://namp.cl/media-ig/historias/demo-kpp-02.png` |
+| Contacto — canales | `https://namp.cl/media-ig/historias/contacto-01.png` |
+
+### 6.1 Publicar las historias
+
+- [ ] Publicar las 6 como historias (mejor desde el teléfono: la app de
+      escritorio no siempre permite historias). Puedes publicarlas todas
+      seguidas — no saturan el feed de nadie.
+- [ ] En **demo-kpp-01** y **demo-kpp-02**: antes de publicar, agregar
+      sticker de **enlace** con `https://demo-kpp.namp.cl` (etiqueta:
+      "Probar demo"). Es el único link clickeable que existe en historias
+      — vale oro.
+- [ ] En **contacto-01**: sticker de enlace con `https://namp.cl`
+      (opcional; también puedes dejar el sticker de WhatsApp si aparece).
+
+### 6.2 Crear/rellenar las destacadas
+
+Las portadas ya las tienes (se publican como portada al crear la
+destacada). Para cada una:
+
+- [ ] **Servicios**: portada `destacada-servicios.png` + historias
+      servicios-01 y servicios-02
+- [ ] **Proyectos**: portada `destacada-proyectos.png` + historia
+      proyectos-01
+- [ ] **Demo KPP**: portada `destacada-demo-kpp.png` + historias
+      demo-kpp-01 y demo-kpp-02
+- [ ] **Contacto**: portada `destacada-contacto.png` + historia
+      contacto-01
+
+Cómo: mantén presionada la portada vacía (o crea destacada nueva desde
+una historia publicada → *Destacar* → asignar nombre) → *Editar
+destacada* → *Editar portada* → elegir la imagen de portada desde la
+galería.
+
+Las portadas están en el kit local
+(`02_Outputs\NAMP\2026-11-06-media-kit-instagram\`) o búscalas en
+`https://namp.cl/media-ig/destacada-servicios.png` (idem proyectos,
+demo-kpp, contacto).
