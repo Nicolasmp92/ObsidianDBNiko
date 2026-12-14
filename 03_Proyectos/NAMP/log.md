@@ -266,3 +266,9 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - **HECHO** — Roadmap Instagram actualizado: Fases 1 y 2 marcadas completas. No verificable remoto (Instagram bloquea bots con reset TLS incluso con UA de navegador) — se confirma por reporte del usuario.
 - **PENDIENTE (usuario, sin urgencia)** — Bloque 4 (setup Meta para publicación por API) y Bloque 5 (API key Gemini para nanobanana). Mientras tanto el agente avanza: prompts PoC nanobanana, historias para destacadas y calendario editorial del resto de productos.
 - **NOTA** — El FAB de Instagram en namp.cl (`instagram.com/namp.cl`) debía apuntar a un 404 hasta hoy; con la cuenta ya configurada el link queda vivo. Verificar visualmente en la próxima revisión del sitio.
+
+## 2026-12-14 (4) — Las 3 semillas publicadas desde Instagram web
+
+- **HECHO (usuario)** — Los 3 posts semilla quedaron publicados desde el navegador del PC (no hizo falta el teléfono): lanzamiento, servicios con caption de doble canal DM/web, y KPP con chips igualados. Handle confirmado `@namp.cl` disponible y configurado.
+- **HECHO** — Mejora pre-publicación aplicada a tiempo: chips de post-03 con igual ancho (flex column + stretch) y caption post-02 con doble canal de conversión. Re-render + re-staging antes de que el usuario publicara.
+- **PENDIENTE** — Calendario editorial, historias para destacadas, PoC nanobanana; bloques 4-5 del usuario (Meta API + Gemini key) sin urgencia.
