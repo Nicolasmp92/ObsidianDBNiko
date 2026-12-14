@@ -108,11 +108,12 @@
     margin-top: 18px;
   }
 
-  .chips { display: flex; gap: 14px; margin-top: 26px; flex-wrap: wrap; }
+  .chips { display: flex; flex-direction: column; gap: 14px; margin-top: 26px; align-items: stretch; width: fit-content; }
   .chip {
     font-size: 19px;
     font-weight: 600;
     padding: 12px 22px;
+    text-align: center;
     border-radius: 12px;
     border: 1.5px solid var(--border);
     color: var(--emerald);
