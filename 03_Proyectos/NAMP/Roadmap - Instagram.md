@@ -37,7 +37,7 @@ del kit). Render multiplataforma: `render.sh` (Linux/macOS) y
 - [x] **Bio** (máx. 150 chars, derivada del og:description del sitio):
   > Consultora de servicios informáticos — Santiago, Chile
   > Desarrollo a medida · consultoría · soporte
-  > Pruébalo: demo.namp.cl
+  > Pruébalo: demo-kpp.namp.cl
 - [x] **Enlace:** `namp.cl` (si hacen falta varios links, evaluar
   `/enlaces` propio en vez de Linktree — patrón linktree UOH).
 - [x] **Botones de contacto:** `contacto@namp.cl` + WhatsApp
@@ -97,12 +97,12 @@ handle con nadie:
   > y soporte continuo. Cuéntanos tu idea en namp.cl
   > #desarrolloamedida #consultoriati #pymeschile
 - [x] **Post 3 — Prueba social:** `post-03-kpp.png` (listo 2026-11-18)
-  — POS real de `demo.namp.cl` en mockup de navegador, chips "Demo
-  abierto" + "Precio fundador $19.990 + IVA", CTA "Explorar el demo".
+  — POS real de `demo-kpp.namp.cl` en mockup de navegador, chips "Demo
+  abierto" + "Precio fundador $19.990/mes", CTA "Explorar el demo".
   Caption sugerido:
   > KaiPetPoint ya está en línea: punto de venta para tiendas de
   > mascotas con ventas, caja, inventario y despachos. Pruébalo libre
-  > en demo.namp.cl — precio fundador $19.990 + IVA.
+  > en demo-kpp.namp.cl — precio fundador $19.990/mes.
   > #puntodeventa #pos #mascotas #softwarechile
 - [x] **Destacadas** (portadas fijas bajo la bio): 4 portadas en
   `destacadas/` (listo 2026-11-18) — `</>` Servicios, grilla
