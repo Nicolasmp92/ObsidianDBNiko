@@ -22,15 +22,15 @@ teléfono con Instagram instalado.**
 La cuenta existe con contenido antiguo. Regla: **archivar, no eliminar**
 (archivar es reversible, queda en "Tu actividad → Archivadas").
 
-- [ ] Abrir Instagram → tu perfil → menú **☰** (arriba a la derecha)
-- [ ] *Tu actividad* → *Fotos y videos* → *Publicaciones*
-- [ ] *Seleccionar* → marcar todas → **Archivar**
-- [ ] Si hay reels: pestaña *Reels* dentro de Tu actividad → mismo proceso
-- [ ] Destacadas viejas: en el perfil, mantener presionada cada una →
+- [x] Abrir Instagram → tu perfil → menú **☰** (arriba a la derecha)
+- [x] *Tu actividad* → *Fotos y videos* → *Publicaciones*
+- [x] *Seleccionar* → marcar todas → **Archivar**
+- [x] Si hay reels: pestaña *Reels* dentro de Tu actividad → mismo proceso
+- [x] Destacadas viejas: en el perfil, mantener presionada cada una →
       *Eliminar destacada* (las historias quedan archivadas, no se pierden)
-- [ ] Etiquetadas: pestaña de etiquetas del perfil → fotos personales →
+- [x] Etiquetadas: pestaña de etiquetas del perfil → fotos personales →
       ⋯ → *Ocultar de mi perfil*
-- [ ] Opcional: dejar de seguir cuentas ajenas a la marca
+- [x] Opcional: dejar de seguir cuentas ajenas a la marca
 
 **Puedes parar aquí y seguir otro día. Lo archivado es recuperable.**
 
@@ -52,13 +52,13 @@ Mantén presionada la imagen → *Descargar/Guardar imagen*.
 
 En Instagram: perfil → *Editar perfil*:
 
-- [ ] **Foto de perfil:** la que acabas de descargar
-- [ ] **Nombre visible:** `NAMP Ingeniería`
-- [ ] **Usuario (handle):** `@namp.cl`
+- [x] **Foto de perfil:** la que acabas de descargar
+- [x] **Nombre visible:** `NAMP Ingeniería`
+- [x] **Usuario (handle):** `@namp.cl`
       - Si dice que no está disponible, prueba en orden:
         `@nampingenieria` → `@namp_ingenieria`
       - **Anota aquí cuál quedó:** ______________
-- [ ] **Bio** (copiar exactamente estas 3 líneas):
+- [x] **Bio** (copiar exactamente estas 3 líneas):
 
 ```
 Consultora de servicios informáticos — Santiago, Chile
@@ -66,18 +66,18 @@ Desarrollo a medida · consultoría · soporte
 Pruébalo: demo-kpp.namp.cl
 ```
 
-- [ ] **Enlace:** `namp.cl`
-- [ ] Guardar
+- [x] **Enlace:** `namp.cl`
+- [x] Guardar
 
 ### 2.3 Convertir a cuenta profesional
 
-- [ ] Perfil → ☰ → *Configuración* → *Tipo de cuenta y herramientas* →
+- [x] Perfil → ☰ → *Configuración* → *Tipo de cuenta y herramientas* →
       *Cambiar a cuenta profesional*
-- [ ] Categoría: **Empresa de software** (o Servicio de TI)
-- [ ] Tipo: **Empresa** (no Creador)
-- [ ] Correo de contacto público: `contacto@namp.cl`
-- [ ] WhatsApp de contacto: `+56 9 6397 8090`
-- [ ] Cuando pregunte por vincular página de Facebook: puedes saltarlo
+- [x] Categoría: **Empresa de software** (o Servicio de TI)
+- [x] Tipo: **Empresa** (no Creador)
+- [x] Correo de contacto público: `contacto@namp.cl`
+- [x] WhatsApp de contacto: `+56 9 6397 8090`
+- [x] Cuando pregunte por vincular página de Facebook: puedes saltarlo
       por ahora (será necesario en el Bloque 4, pero no para publicar manual)
 
 **No pierdes nada al convertir: posts, seguidores y mensajes quedan igual.**
@@ -91,30 +91,30 @@ con nadie. Orden importante: primero la presentación, al final el producto.
 
 ### Post 1 — Presentación
 
-- [ ] En el navegador del teléfono abre y descarga:
+- [x] En el navegador del teléfono abre y descarga:
       `https://namp.cl/media-ig/post-01-lanzamiento.png`
-- [ ] Abre el caption en otra pestaña:
+- [x] Abre el caption en otra pestaña:
       `https://namp.cl/media-ig/caption-post-01-lanzamiento.txt`
       → selecciona todo y copia
-- [ ] Instagram → botón **+** → *Publicación* → elige el PNG descargado
-- [ ] **Importante:** en la pantalla de recorte, pellizca para que la
+- [x] Instagram → botón **+** → *Publicación* → elige el PNG descargado
+- [x] **Importante:** en la pantalla de recorte, pellizca para que la
       imagen quede completa en formato cuadrado (viene lista 1080×1080,
       no debería pedir recorte)
-- [ ] Pega el caption en el texto → *Compartir*
+- [x] Pega el caption en el texto → *Compartir*
 
 ### Post 2 — Servicios
 
-- [ ] Descargar: `https://namp.cl/media-ig/post-02-servicios.png`
-- [ ] Caption: `https://namp.cl/media-ig/caption-post-02-servicios.txt`
-- [ ] Publicar igual que el anterior
+- [x] Descargar: `https://namp.cl/media-ig/post-02-servicios.png`
+- [x] Caption: `https://namp.cl/media-ig/caption-post-02-servicios.txt`
+- [x] Publicar igual que el anterior
 
 ### Post 3 — KPP con demo
 
-- [ ] Descargar: `https://namp.cl/media-ig/post-03-kpp.png`
-- [ ] Caption: `https://namp.cl/media-ig/caption-post-03-kpp.txt`
-- [ ] Publicar igual
+- [x] Descargar: `https://namp.cl/media-ig/post-03-kpp.png`
+- [x] Caption: `https://namp.cl/media-ig/caption-post-03-kpp.txt`
+- [x] Publicar igual
 
-- [ ] Verificación final: mira tu perfil — deben verse las 3 piezas en
+- [x] Verificación final: mira tu perfil — deben verse las 3 piezas en
       la grilla, en orden inverso (KPP arriba). La grilla se ve
       coherente porque las 3 comparten sistema visual.
 
