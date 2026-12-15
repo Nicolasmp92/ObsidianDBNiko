@@ -52,6 +52,21 @@ y todo el trabajo commiteado/pusheado para viajar entre PCs.
 | Crear skill nueva, mejorar/evaluar una existente | `skill-creator` | Tras capturar intención | SKILL.md draft + evals si el output es verificable | Edición puntual sin eval (va directo) |
 | Crear contenido IG/redes (post, historia, destacada, carrusel), actualizar media kit, renovar capturas de producto | `contenido-instagram` | Al producir piezas | PNG + fuente HTML + caption + pendientes humanos | Publicar en IG, decidir handle/cuenta |
 
+## Capacidades creativas ampliadas (2026-12-15)
+
+Para encargos de diseno, publicidad o comunicacion visual, activar `direccion-creativa` desde su ruta real en `.devin/skills/`. El agente elige skills segun el entregable; no pide al usuario elegir nombres ni repite preguntas resueltas en el contexto.
+
+| Necesidad | Skills |
+|---|---|
+| Marca propia, afiches y piezas estaticas | `identidad-visual`, `canvas-design` |
+| UX/UI, webs, revision y accesibilidad | `frontend-design`; `impeccable` existente para su playbook especifico |
+| Redes y campanas | `contenido-instagram`, `social`, `content-strategy`, `copywriting` |
+| Comunicacion universitaria o periodistica | `comunicacion-editorial` |
+| Presentaciones editables | `pptx` |
+| Reels, spots y subtitulos | `video-publicitario` |
+
+Estas incorporaciones viven en `.devin/skills/`, no en el store historico. El store de metodologia anterior no se reemplaza. `brand-guidelines` de Anthropic no es una marca generica: no se aplica a NAMP/UOH. `theme-factory` solo cuando no contradice la identidad aprobada. Conservar recursos y licencias; comprobar herramientas antes de prometer exportaciones. No se conceden permisos de publicacion o conexion de cuentas.
+
 ## Cadenas habituales
 
 | Situación | Secuencia de skills | Gate de salida |
@@ -68,8 +83,9 @@ y todo el trabajo commiteado/pusheado para viajar entre PCs.
 - La "bitácora" es `log.md` (raíz, tipificada) + `03_Proyectos/<P>/log.md`
   + `registro_actividades.md` por proyecto — mapear ahí lo que las skills
   llaman log/punto de retomada.
-- Las skills canónicas viven en el **store** `00_Reglas_y_Estandares/skills/`
-  (no en `.devin/`). Al activar una, leer su `SKILL.md` ahí.
+- Las skills metodologicas historicas conservan su **store** en
+  `00_Reglas_y_Estandares/skills/`. Las incorporaciones creativas de 2026-12-15
+  viven en `.devin/skills/`; usar siempre la ruta real reportada por el agente.
 - 3 skills también instaladas globalmente en `%APPDATA%\devin\skills\`
   (`continuidad-sesion`, `guarda-edicion-concurrente`, `diagnostico-fallas`) —
   mismo contenido, el store es la fuente para distribuir a otros repos.

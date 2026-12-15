@@ -272,3 +272,10 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - **HECHO (usuario)** — Los 3 posts semilla quedaron publicados desde el navegador del PC (no hizo falta el teléfono): lanzamiento, servicios con caption de doble canal DM/web, y KPP con chips igualados. Handle confirmado `@namp.cl` disponible y configurado.
 - **HECHO** — Mejora pre-publicación aplicada a tiempo: chips de post-03 con igual ancho (flex column + stretch) y caption post-02 con doble canal de conversión. Re-render + re-staging antes de que el usuario publicara.
 - **PENDIENTE** — Calendario editorial, historias para destacadas, PoC nanobanana; bloques 4-5 del usuario (Meta API + Gemini key) sin urgencia.
+
+## 2026-12-15 — Capacidades creativas ampliadas para la linea de redes y publicidad
+
+- **HECHO** — Se conserva el media kit y contenido-instagram; se amplia `.devin/skills/` del vault con direccion-creativa, identidad-visual, comunicacion-editorial, video-publicitario, pptx, social, copywriting y content-strategy. Diseno estatico y UX/UI existentes no se reemplazan. Inyector del vault actualizado; el agente elige segun la solicitud, no el usuario.
+- **DECISION** — Marca y datos reales prevalecen; preguntas solo para datos imprescindibles ausentes. Separar produccion de archivos de publicacion/conexion de cuentas; no cambia Meta API, Gemini ni las decisiones del roadmap. Video tiene flujo propio sin instalar Remotion o FFmpeg automaticamente.
+- **HECHO** — Instalador generico para una colega en Desktop/instalar-diseno.cjs, sin piezas ni datos de NAMP/UOH; Node >=18, recursos/licencias incluidos y rollback sin borrar cambios ajenos. Metodo y fuentes en 00_Reglas_y_Estandares/log.md.
+- **PENDIENTE** — Aplicar a un encargo real (calendario, historias o video) y medir seleccion/calidad; la instalacion no produce nuevas piezas por si sola. No se publico contenido ni se conectaron cuentas en esta sesion.
