@@ -411,3 +411,13 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
   bloque por pedido del cliente.
 - **VERIFICADO** — 390px: sin overflow, hamburguesa abre menu navy,
   icono login funcional.
+
+
+## 2026-12-16 — Demo VPS: estructura/datos CRIS aplicados; deploy social/i18n en curso
+
+- **HECHO** — `mock-estructura.sh` ejecutado por primera vez contra el VPS demo real con el modelo por unidad organizacional: 15 comunidades y 22 colecciones tipadas. La estructura anterior de 4 comunidades/6 colecciones vacías fue reemplazada.
+- **HECHO** — 16 entidades importadas con `metadata-import` y 19 relaciones creadas vía REST. Verificación discovery: total 16 objetos; `researchoutputs=5`, `project_funding=3`, `person=2`, `orgunit=3`, `journal=1`. Conteos por label suman 19 relaciones.
+- **HECHO** — Scripts de datos endurecidos en `8dc4f15`: handles/UUID resueltos dinámicamente, credenciales salen a variables de entorno y colecciones JournalVolume/JournalIssue corrigen `dc.title`.
+- **INCIDENTE** — Run #14 falló porque los scripts de datos copiados manualmente ensuciaron la copia server-side antes del paso remoto; la guarda anti-sobrescritura funcionó. Se preservaron en `/tmp`, se limpió el repo VPS y se ejecutó deploy manual del artefacto, validando `e4c8172` en producción demo.
+- **HECHO** — Diseño social/i18n commit `ebd20f6`: redes del topbar en círculos con borde naranjo y hover naranjo; catálogo español CRIS/cookies parcheado durante build. Run #15 seguía en curso al registrar esta entrada; no declarar publicado hasta cierre verde y verificación pública.
+- **VERIFICADO** — Mobile 390 px sin overflow tras `e4c8172`; home con contador `publications=5`, aunque aún mostraba claves crudas antes del nuevo build. Preview desktop inyectado validó círculos sociales de 27,5 px con borde naranjo institucional.
