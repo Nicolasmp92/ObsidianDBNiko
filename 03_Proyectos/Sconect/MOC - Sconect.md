@@ -19,12 +19,12 @@ PRD original (especificación del dominio): `99_Archivados/Proyectos personales/
 - **Quiero levantar todo el stack local con Docker (recomendado en PC casa)** → `cd Desktop/Desarrollo/sconect && docker compose -f docker-compose.local.yml up -d --build` → app http://localhost:4203, API http://localhost:8083/api/health, PostgreSQL Docker en `localhost:5433` (no pisa el PostgreSQL nativo de Windows en `5432`). Usa los artefactos precompilados de `deploy/demo`; **no es hot reload** — tras cambiar código hay que regenerar jar/web o usar el arranque manual. Bajar: `docker compose -f docker-compose.local.yml down`. Login seed `nikolasmp92@gmail.com` / `niko9214`
 - **Quiero levantar el backend local manual/H2** → `cd backend && SPRING_FLYWAY_ENABLED=false SPRING_JPA_HIBERNATE_DDL_AUTO=update SCONECT_SEED_DEMO=true SCONECT_DB_URL="jdbc:h2:mem:sconect;DB_CLOSE_DELAY=-1" SCONECT_DB_USER=sa SCONECT_DB_PASSWORD= SCONECT_SEED_CORREO=nikolasmp92@gmail.com SCONECT_SEED_CLAVE=niko9214 SCONECT_CORS_ORIGENES="http://localhost:*,http://127.0.0.1:*" ~/tools/apache-maven-3.9.9/bin/mvn spring-boot:run` (:8083). OJO: sin `SPRING_FLYWAY_ENABLED=false` falla — las migraciones son SQL PostgreSQL y H2 las rechaza. `SCONECT_SEED_DEMO=true` puebla con 9 clínicos + 10 pacientes + agenda demo (todos los estados/orígenes del modelo); quitarlo para BD vacía. Login `nikolasmp92@gmail.com` / `niko9214` (rol `titular`)
 - **Quiero levantar la app web local** → `cd app` y `cmd /c "C:\Users\ferlu\tools\flutter-sdk\flutter\bin\flutter.bat run -d web-server --web-port=4203"` → http://localhost:4203 (Flutter 3.47.9 portable; `flutter.bat` solo vía `cmd /c` desde Git Bash)
-- **Quiero abrir la demo pública** → https://sconect.200.141.25.56.sslip.io (login `demo@sconect.cl`). Stack `/opt/sconect-demo` en el VPS; redeploy = compilar jar+web en dev → `tar czf - . | ssh niko@200.141.25.56 "tar xzf - -C /opt/sconect-demo"` → `docker compose -f docker-compose.demo.yml up -d --build`. Secrets en `/opt/sconect-demo/.env` (chmod 600, no van al repo)
+- **Quiero abrir la demo pública** → https://sconect.namp.cl o https://sconect.200.141.25.56.sslip.io (login `demo@sconect.cl`). Stack `/opt/sconect-demo` en el VPS. Flujo vigente: **GitHub Actions → GHCR → VPS**; ya no se redeploya compilando a mano salvo emergencia. Operación normal: `workflow_dispatch` con `deploy=false` para validar build+GHCR; tag `vX.Y.Z` o `deploy=true` para producción. Secrets operativos en `/opt/sconect-demo/.env` (chmod 600); secretos de deploy en GitHub environment `production` (`VPS_HOST`, `VPS_USER`, `VPS_SSH_KEY`)
 - **Quiero ver las tareas** → [[Desarrollo]] (kanban maestro)
 - **Quiero qué widgets compartidos existen / crear uno nuevo** → `front/` → [[SCN - front-widgets]] (regla: [[Docs-first - estructura antes de construir]] — spec antes de construir)
 - **Quiero el mapa de módulos/API/entidades del backend** → `back/` → [[SCN - back-arquitectura]]
 
-## Estado (2026-11-05)
+## Estado (2026-12-16)
 
 Backend completo y verificado:
 
@@ -37,6 +37,7 @@ Backend completo y verificado:
 | Webhooks n8n (`X-Api-Key`) | ✅ 201/401 verificados |
 | App Flutter (auth real, pacientes, agenda, evoluciones, portal) | ✅ conectada al backend |
 | Demo pública en VPS | ✅ `sconect.200.141.25.56.sslip.io` (pendiente DNS `sconect.namp.cl`) |
+| Pipeline CI/CD GitHub Actions → GHCR → VPS | ✅ implementado y secretos configurados; falta primera ejecución end-to-end |
 | Flujo n8n/WhatsApp real | ⬜ contrato API servido; falta workflow + provider |
 | AuditLog + reportes (PRD) | ⬜ fase 2 |
 
@@ -52,6 +53,7 @@ Backend completo y verificado:
 8. Bug conocido: `PUT /api/preferencias` con campos ausentes los desactiva (un PUT solo con `sobrecupoBot` borra `maxPacientesDia`) — decidir si el contrato cambia a PATCH parcial.
 9. Ventana mínima de anulación en portal; logo en comprobantes.
 10. H2 de dev es en memoria (se borra al reiniciar); si se quiere persistencia local → `jdbc:h2:file:./data/sconect` con credenciales controladas.
+11. Validar el pipeline nuevo en GitHub: push del commit local, `Release / Deploy` manual con `deploy=false`, revisar imágenes GHCR y recién después hacer el primer deploy `vX.Y.Z` con backup/rollback.
 
 ## Decisiones vigentes
 

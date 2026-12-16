@@ -46,3 +46,5 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-11-19 | `back/SCN - back-arquitectura.md` — mapa de módulos + API + invariantes (spec docs-first del back) | doc en vault |
 | 2026-11-20 | Preview local con seed demo completo (`SCONECT_SEED_DEMO=true`): 10 pac + 9 citas (todos los estados/orígenes) + clínicos | verificación API login+conteos |
 | 2026-11-20 | Detección de versión nueva PWA (banner Actualizar): spec docs-first + implementación `691e874` | analyze 0 · test 11/11 · :4203 |
+| 2026-12-16 | Stack local Docker completo: compose local + PostgreSQL 16 aislada en :5433 + backend :8083 + frontend :4203 | `docker compose ps` healthy; `/api/health` 200 directo/nginx; login seed 200; Flyway V1-V4; seed demo 21 usuarios/42 servicios/10 pacientes |
+| 2026-12-16 | Pipeline CI/CD GitHub Actions → GHCR → VPS con backup/rollback + secretos `production` configurados — sin deploy aún | commit local repo `d3c0d5e`; mvn test/package OK; flutter analyze 0 + test 17/17 + build web OK; actionlint/shellcheck/YAML/compose/docker builds OK; SSH deploy-key OK |
