@@ -1,7 +1,7 @@
 ---
 tipo: pipeline-ideas
 estado: activo
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 tags: [empresa, ideas, backlog-productos]
 ---
 # Ideas — Pipeline de productos
@@ -30,24 +30,36 @@ Sistema de gestión de cumplimiento normativo para empresas certificadas o en pr
 
 **Cuándo atacar:** después de F3 del roadmap — necesita que KPP ya esté facturando. Mientras tanto esta idea vive aquí.
 
-## 💡 Radar de licitaciones — Mercado Público (idea, 2026-12-15)
+## ❌ Radar de licitaciones — "Atalaya" (idea 2026-12-15 → DESCARTADA 2026-12-16)
 
-**Estado: ✅ proyecto inicializado 2026-12-16 — nombre: Atalaya.** Ver [[../Atalaya/MOC - Atalaya]]. Tiene algo que ninguna idea anterior tuvo al nacer: **cliente potencial real con dolor declarado** (empresa amiga que revende cotizando en Mercado Público). Cumple de entrada la regla del pipeline.
+**Estado: descartada tras validación competitiva. Código, repo y registros eliminados.** Duró 1 día y costó ~1 día de desarrollo — el pipeline funcionó como debía: fallar rápido y barato.
 
-**Dolor observado:** la empresa amiga cotiza en [Mercado Público](https://www.mercadopublico.cl) para revender según las compras públicas que encuentra. Hoy una persona pierde **horas de scroll manual** revisando licitaciones para filtrar las pocas que calzan con lo que la empresa puede ofrecer. Dolor recurrente, diario, medible en horas/hombre.
+**El dolor era real** (empresa amiga que revende cotizando en Mercado Público, horas de scroll manual entre ~1.200 licitaciones/día) y el PMV llegó a funcionar end-to-end en una sola sesión: monitor contra la API real, matching por preferencias, bandeja de triaje y notificación por correo verificada.
 
-**Qué llevaría (PMV tentativo):**
+**Por qué se descartó — el mercado ya está copado.** La investigación de incumbentes (que el pipeline manda hacer ANTES de construir y esta vez se hizo después) encontró **6 productos chilenos activos** que ya resuelven el dolor, varios muy por delante de lo que un solo desarrollador puede ofrecer:
 
-- Perfil de intereses por empresa: palabras clave, rubros/categorías de producto, regiones, rangos de monto, tipos de compra (licitación, convenio marco, gran/minor compra).
-- Monitor que consulta periódicamente las licitaciones publicadas y matchea contra el perfil — Mercado Público expone **API pública de licitaciones** (`api.mercadopublico.cl`, requiere ticket de acceso que se solicita gratis) → no hace falta scraping frágil; verificar cobertura y límites antes de diseñar.
-- Notificaciones a usuarios cuando aparece una oferta que calza (correo — la infra ya existe: `namp-mailer` montado 2026-12-15; campana in-app de SCK) con link directo a la licitación.
-- Bandeja de oportunidades con estados simples: nueva / en seguimiento / descartada / cotizada — la empresa deja de "buscar" y pasa a "decidir".
-- Multi-empresa desde el diseño (cada tenant con sus intereses y usuarios) aunque el primer cliente sea uno solo.
+| Competidor | Ventaja irreplicable rápida |
+|---|---|
+| LicitAlertas.cl | Matching semántico con IA (no keywords), inteligencia de precios con histórico de adjudicaciones, pipeline, inteligencia de organismos. Beta gratis |
+| AdjudicaPro.cl | Setup en lenguaje natural, verificación de compliance, borradores de oferta. Plan gratuito |
+| LicitaAlerta.cl | Alertas <5 min por email/Telegram/WhatsApp, IA sugiere keywords |
+| SmartMP | Análisis de precios con histórico de órdenes de compra |
+| LicitaLAB | Tracking de órdenes de compra de la competencia |
+| Sentinel (Zoltraak) | Monitoreo + ciclo de vida completo |
 
-**Fit con el stack:** altísimo — base [[MOC - StarterCustomeKit|SCK]] directa (auth, roles, multi-tenant, notificaciones, cron jobs). Es el mismo patrón de ISO Manager: SCK + dominio específico. Reusa infra del VPS (~1 GB/instancia) y el mailer recién probado.
+Nuestro PMV (keywords + email + bandeja) era un **subconjunto estricto del tier gratuito de LicitAlertas**. El "diferenciador" imaginado (matching fino + bandeja) ya existía en al menos 3. Los incumbentes acumulan datos históricos de adjudicaciones — imposible de replicar rápido. Adicionalmente el nombre "Atalaya" colisiona con atalayatender.com (producto español del mismo rubro).
 
-**Diferenciador vs incumbentes:** existen servicios de alerta de licitaciones en Chile, pero el dolor persiste en la empresa amiga → o no los conocen, o son caros/genéricos. **Investigar antes de construir:** qué ofrecen (ej. alertas por email de mercadopublico.cl mismo, servicios tipo Licitaciones.cl), precios y por qué no resuelven el scroll. Si el diferenciador real es el matching fino por perfil de reventa + bandeja de gestión, ahí vive el producto.
+**Decisión:** transformar el hallazgo en asesoría — orientar a la empresa amiga hacia la herramienta existente que calce con su caso (probablemente LicitaAlertas o LicitaAlerta para perfil reventa), con configuración/capacitación como servicio si se quiere cobrar algo.
 
-**Modelo tentativo:** SaaS mensual por empresa. El primer cliente valida el dolor gratis/barato a cambio de feedback; precio de lista después.
+**Lecciones que sí quedan:**
 
-**Cuándo atacar:** mañana 2026-12-16 según decisión del usuario — adelantado respecto de cualquier fase por tener cliente real esperando. Riesgo de descarrilar el foco KPP: acotar a PMV mínimo (perfil + monitor + notificación + bandeja) antes de cualquier feature extra.
+1. **Investigar incumbentes ANTES de construir, no después** — la regla del pipeline estaba escrita y se saltó por tener "cliente real esperando". Un cliente con dolor no valida el mercado; valida solo el dolor.
+2. La derivación desde SCK quedó medida: PMV funcional en ~1 día. Eso hace barato descartar — y esa es exactamente la gracia del starter kit.
+3. La API de Mercado Público (chilecompra.gob.cl/api): el ticket de ejemplo de la documentación funciona pero está saturado por uso público compartido (429 constantes); el ticket propio se pide con ClaveÚnica. Rechaza peticiones simultáneas — cliente serializado con backoff exponencial.
+4. La infra de notificaciones (mailer Gmail SMTP) quedó re-validada en un segundo producto.
+
+**Reapertura:** solo si aparece evidencia de un dolor en este espacio que los incumbentes NO cubran (algo específico de un vertical, verificado con usuarios reales de ese vertical) — no por entusiasmo.
+
+---
+
+*La entrada original de la idea y el detalle técnico de la implementación quedaron en el historial git de este vault (commit anterior a 2026-12-16) y en el log maestro.*
