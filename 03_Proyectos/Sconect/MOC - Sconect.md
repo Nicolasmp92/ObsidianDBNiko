@@ -37,7 +37,7 @@ Backend completo y verificado:
 | Webhooks n8n (`X-Api-Key`) | ✅ 201/401 verificados |
 | App Flutter (auth real, pacientes, agenda, evoluciones, portal) | ✅ conectada al backend |
 | Demo pública en VPS | ✅ `sconect.200.141.25.56.sslip.io` (pendiente DNS `sconect.namp.cl`) |
-| Pipeline CI/CD GitHub Actions → GHCR → VPS | ✅ implementado y secretos configurados; falta primera ejecución end-to-end |
+| Pipeline CI/CD GitHub Actions → GHCR → VPS | ✅ validado end-to-end sin deploy; falta primer release productivo |
 | Flujo n8n/WhatsApp real | ⬜ contrato API servido; falta workflow + provider |
 | AuditLog + reportes (PRD) | ⬜ fase 2 |
 
@@ -53,7 +53,7 @@ Backend completo y verificado:
 8. Bug conocido: `PUT /api/preferencias` con campos ausentes los desactiva (un PUT solo con `sobrecupoBot` borra `maxPacientesDia`) — decidir si el contrato cambia a PATCH parcial.
 9. Ventana mínima de anulación en portal; logo en comprobantes.
 10. H2 de dev es en memoria (se borra al reiniciar); si se quiere persistencia local → `jdbc:h2:file:./data/sconect` con credenciales controladas.
-11. Validar el pipeline nuevo en GitHub: push del commit local, `Release / Deploy` manual con `deploy=false`, revisar imágenes GHCR y recién después hacer el primer deploy `vX.Y.Z` con backup/rollback.
+11. Hacer el primer release productivo versionado `vX.Y.Z` con backup/rollback; la validación `deploy=false` ya quedó verde (build/test/publish GHCR + pull + preflight SSH).
 
 ## Decisiones vigentes
 
