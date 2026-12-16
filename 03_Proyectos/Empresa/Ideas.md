@@ -32,7 +32,7 @@ Sistema de gestión de cumplimiento normativo para empresas certificadas o en pr
 
 ## 💡 Radar de licitaciones — Mercado Público (idea, 2026-12-15)
 
-**Estado: idea registrada — se comienza a atacar 2026-12-16.** Tiene algo que ninguna idea anterior tuvo al nacer: **cliente potencial real con dolor declarado** (empresa amiga que revende cotizando en Mercado Público). Cumple de entrada la regla del pipeline.
+**Estado: ✅ proyecto inicializado 2026-12-16 — nombre: Atalaya.** Ver [[../Atalaya/MOC - Atalaya]]. Tiene algo que ninguna idea anterior tuvo al nacer: **cliente potencial real con dolor declarado** (empresa amiga que revende cotizando en Mercado Público). Cumple de entrada la regla del pipeline.
 
 **Dolor observado:** la empresa amiga cotiza en [Mercado Público](https://www.mercadopublico.cl) para revender según las compras públicas que encuentra. Hoy una persona pierde **horas de scroll manual** revisando licitaciones para filtrar las pocas que calzan con lo que la empresa puede ofrecer. Dolor recurrente, diario, medible en horas/hombre.
 
