@@ -26,3 +26,4 @@ Tabla append-only. Detalle narrativo en `log.md`. Las actividades anteriores al
 | 2026-12-11 | Demo VPS operativa: CRIS inicializado (13/22), mock real idempotente, Angular production en CI, workflow #5 exitoso, API/UI HTTPS 200 y branding/comunidades verificados | `log.md`; repo commit `f7e58ea`; `https://demo-iplacex.namp.cl` |
 | 2026-12-11 | Llave privada local de deploy eliminada tras validación; queda solo en GitHub Secrets | `log.md`; `ACCIONES-USUARIO-DEPLOY-VPS.md` |
 | 2026-12-11 | Backup diario IPLACEX implementado y restore validado (13/22/4); monitores Kuma UI/API verdes con alerta Gmail | `log.md`; repo commits `f4c0524`/`6c0bcd0`; `scripts/backup-iplacex-vps.sh` |
+| 2026-12-16 | Estructura CRIS real por unidades, 16 entidades/19 relaciones y diseño social+i18n publicados; workflow corregido tras falso verde #16 | `log.md`; repo commits `8dc4f15`/`ebd20f6`/`444f2c2`/`16113dd`; run #18; `https://demo-iplacex.namp.cl` |

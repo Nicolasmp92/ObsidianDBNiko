@@ -421,3 +421,13 @@ Del repo UOH, lo que aplica directo a una instalación nueva:
 - **INCIDENTE** — Run #14 falló porque los scripts de datos copiados manualmente ensuciaron la copia server-side antes del paso remoto; la guarda anti-sobrescritura funcionó. Se preservaron en `/tmp`, se limpió el repo VPS y se ejecutó deploy manual del artefacto, validando `e4c8172` en producción demo.
 - **HECHO** — Diseño social/i18n commit `ebd20f6`: redes del topbar en círculos con borde naranjo y hover naranjo; catálogo español CRIS/cookies parcheado durante build. Run #15 seguía en curso al registrar esta entrada; no declarar publicado hasta cierre verde y verificación pública.
 - **VERIFICADO** — Mobile 390 px sin overflow tras `e4c8172`; home con contador `publications=5`, aunque aún mostraba claves crudas antes del nuevo build. Preview desktop inyectado validó círculos sociales de 27,5 px con borde naranjo institucional.
+
+
+## 2026-12-16 — Demo IPLACEX: redes sociales/i18n publicados y verificados
+
+- **HECHO** — Run #18 completado verde en 13m24s para `16113dd`. VPS verificado en repo `16113dd` y dist `16113dd41674acb85cfe2ac19beeab2194772dca`; UI/API públicas responden 200 y `iplacexlab-angular` quedó recreado.
+- **INCIDENTES** — Run #15 falló primero por timeout SSH transitorio; su reintento se canceló al detectar cobertura i18n incompleta. Run #16 fue un falso verde de 23s: actualizó repo VPS pero reutilizó dist viejo porque la detección solo miraba `frontend/`. Run #17 se canceló temprano para completar claves. Corrección `444f2c2`: `scripts/patch-i18n-es.cjs`, `scripts/build-angular-iplacex.sh` y el propio workflow ahora fuerzan rebuild.
+- **VERIFICADO** — CDP mobile 390 px sobre producción: `inner/doc/body=390`, `overflowX=0`, cero offenders y `rawKeys=[]`. Texto visible ya en español: navegación CRIS, contadores y propósitos de cookies.
+- **VERIFICADO** — Redes sociales del topbar con estilo aplicado: 27,52×27,52 px, `border-radius:999px`, borde `rgba(255,105,0,.82)` y fondo naranjo translúcido; captura desktop confirma círculos visibles. Discovery sigue con 16 objetos.
+- **HECHO** — `ROADMAP-DEPLOY-VPS.md` actualizado: Docker ya está operativo en NIKO-NOTE/ASUS TUF (server 29.9.2); queda superada la restricción anterior, sin cambiar la regla de no compilar Angular en el VPS.
+- **CONTINUIDAD** — Demo publicada en `16113dd`. Siguiente paso opcional de diseño: revisar ancho/ritmo del banner de cookies en desktop. Backlog operativo vigente: rollback probado, SMTP, rotación admin y copia externa de backups.

@@ -151,3 +151,17 @@ No se reescribe esa bitácora; este expediente parte como continuación.
 - **HECHO** — Monitores Uptime Kuma creados por script sin pedir credenciales: `IPLACEX Demo UI` (ID 5) e `IPLACEX Demo API` (ID 6), intervalo 60s, asociados a la alerta Gmail existente. Heartbeats iniciales verdes: UI `200 - OK` ping 965 ms; API `200 - OK` ping 61 ms.
 - **NOTA OPERATIVA** — La creación de monitores se hizo por inserción administrativa directa en SQLite porque el usuario no quería hacer login manual. Antes se detuvo Kuma, se respaldó `kuma.db` en `/home/niko/backups/kuma/kuma-20261211-1814.db` y luego se reinició sano. Esta vía funciona, pero no es API oficial; usar preferentemente UI/API cuando haya credenciales disponibles.
 - **PENDIENTE** — Decidir copia externa de backups (PC casa, otro VPS o storage cloud), probar rollback, rotar admin inicial y definir SMTP/aviso demo.
+
+
+## 2026-12-16 — Datos CRIS de muestra y diseño social/i18n publicados
+
+- **HECHO** — `mock-estructura.sh` aplicado por primera vez contra el VPS demo real con modelo por unidad organizacional: 15 comunidades y 22 colecciones tipadas. La estructura anterior de comunidades por tipo documental fue reemplazada en esta demo descartable.
+- **HECHO** — 16 entidades importadas por `metadata-import` y 19 relaciones creadas por REST. Verification posterior: `researchoutputs=5`, `project_funding=3`, `person=2`, `orgunit=3`, `journal=1`; discovery total 16.
+- **HECHO** — Scripts de datos endurecidos en `8dc4f15`: colecciones resueltas dinámicamente, credenciales por variables de entorno y `dc.title` corregido para JournalVolume/JournalIssue.
+- **INCIDENTE** — Run #14 falló porque los scripts copiados manualmente ensuciaron la copia server-side; la guarda anti-sobrescritura funcionó. Los scripts se preservaron en `/tmp`, el repo VPS se limpió y el deploy manual de `e4c8172` quedó verificado.
+- **HECHO** — Iteración visual/i18n versionada: `ebd20f6` redes sociales circulares naranjas + base i18n; `dbe945e` secciones públicas del menú; `444f2c2` corrección de detección de rebuild; `16113dd` navegación CRIS completa.
+- **INCIDENTES** — Run #15 falló primero por timeout SSH transitorio y luego se canceló para corregir cobertura. Run #16 fue un falso verde de 23s porque el cambio estaba en `scripts/` y el detector solo miraba `frontend/`; actualizó repo VPS sin construir artefacto nuevo. Run #17 se canceló temprano para incluir todas las claves visibles. Run #18 finalmente completó verde en 13m24s.
+- **VERIFICADO** — Producción demo: repo `16113dd`, dist `16113dd41674acb85cfe2ac19beeab2194772dca`, UI/API 200 y contenedor Angular recreado.
+- **VERIFICADO** — CDP mobile 390 px: `inner/doc/body=390`, `overflowX=0`, cero offenders y `rawKeys=[]`. Home muestra “Comunidades y colecciones”, “Producción científica”, “Proyectos y financiamiento”, “Personas”, contadores traducidos y propósitos de cookies traducidos.
+- **VERIFICADO** — Redes sociales del topbar: 27,52×27,52 px, radio 999 px, borde naranjo `rgba(255,105,0,.82)` y fondo naranjo translúcido. Captura desktop confirma los cuatro círculos visibles junto al logo superior.
+- **CONTINUIDAD** — Punto verificable: demo publicada en `16113dd` con datos CRIS de muestra e i18n visible corregido. Siguiente paso opcional de diseño: revisar ancho/ritmo del banner de cookies en desktop. Backlog operativo pendiente: rollback probado, SMTP, rotación admin inicial y copia externa de backups.

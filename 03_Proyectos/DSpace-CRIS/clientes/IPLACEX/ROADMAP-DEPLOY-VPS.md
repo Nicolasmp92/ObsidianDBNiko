@@ -1,14 +1,14 @@
 ---
 tipo: roadmap
 proyecto: dspace-cris-iplacex
-actualizado: 2026-12-09
+actualizado: 2026-12-16
 tags: [iplacex, dspace-cris, vps, deploy, github-actions, dokploy]
 ---
 
 # Roadmap — Deploy VPS automatizado IPLACEX
 
 Objetivo: dejar el demo IPLACEX corriendo en el VPS NAMP con HTTPS, inicialización
-CRIS verificada y deploy automatizado desde GitHub, sin usar Docker en NIKO-NOTE.
+CRIS verificada y deploy automatizado desde GitHub, sin depender de Docker en NIKO-NOTE.
 
 ## Decisión base
 
@@ -20,8 +20,10 @@ CRIS verificada y deploy automatizado desde GitHub, sin usar Docker en NIKO-NOTE
 - **No usar como mecanismo principal:** auto-deploy ciego de Dokploy. Puede servir
   como panel/respaldo, pero el token GitHub de instalaciones Dokploy ya ha expirado
   antes en otros proyectos y el workflow SSH queda bajo control del repo.
-- **Restricción dura:** NIKO-NOTE queda como estación de edición/auditoría. No
-  instalar Docker, WSL, Hyper-V ni VirtualMachinePlatform en este equipo.
+- **Actualización 2026-12-16:** Docker ya está operativo en NIKO-NOTE/ASUS TUF
+  (server 29.9.2), por lo que la restricción anterior quedó superada. Se mantiene
+  la regla de no compilar Angular en el VPS; Docker local puede usarse para
+  inspección y pruebas controladas sin comprometer el sistema.
 - **Lección VPS 2026-12-11:** Angular no debe compilarse en el VPS. El workflow
   construye `dist` production en GitHub Actions y el contenedor solo ejecuta
   Node; para reemplazar mounts en override se usa `!override`, no `!reset`.
@@ -181,7 +183,7 @@ Let's Encrypt emitidos.
 - [x] Confirmar healthchecks públicos:
   - `https://api-demo-iplacex.namp.cl/server/api`
   - `https://demo-iplacex.namp.cl`
-- [ ] Documentar comportamiento ante fallo: workflow rojo + no promover commit.
+- [x] Documentar comportamiento ante fallo: workflow rojo + no promover commit; lección #16: un verde rápido sin rebuild no prueba artefacto nuevo.
 - [ ] Definir si el deploy será automático siempre o requerirá `workflow_dispatch`
   para cambios sensibles.
 
