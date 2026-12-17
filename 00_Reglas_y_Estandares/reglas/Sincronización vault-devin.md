@@ -65,3 +65,12 @@ y exigen confirmación; ningún modo toca reglas ni borra nada.
   un proyecto nuevo, o al promover una skill.
 - Si la auditoría reporta divergencia que no se resuelve en la sesión, queda
   PENDIENTE en `log.md` con la dirección correcta indicada.
+
+
+## Actualización 2026-12-17 — tiers, vault como target e integridad automática
+
+- **Store único canonico**: `00_Reglas_y_Estandares/skills/`. El `.devin/skills` del vault es una *instalación* más, no una fuente — se audita como cualquier target.
+- **Tiers** (`sync-devin.tiers.json`): `nucleo` se propaga a todos los repos; `vault` vive solo en el vault (skills editoriales/creativas/de documentos). Skill nueva sin clasificar se trata como nucleo y la auditoría lo advierte — clasificarla es parte del pull de promoción.
+- **Repos excluidos**: campo `excluido: true` + `motivo` en `sync-devin.repos.json` — la auditoría los reporta como excluidos sin contar hallazgos (caso NYEinformatica).
+- **Integridad automática**: `MANIFEST.sha256` se regenera solo en cada `git commit` vía hook `.devin/hooks/precommit_manifest.py` (hashes con CRLF normalizado, mismo criterio que `hash_tree`). Verificación manual: `python regenerar-manifest.py --verify`.
+- **Push al propio vault**: `python sync-devin.py --push-skills vault` sincroniza `.devin/skills` desde el store (todos los tiers).

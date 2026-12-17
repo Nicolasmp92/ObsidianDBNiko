@@ -1,8 +1,15 @@
 # Skills esenciales para programacion
 
-Paquete portable de skills esenciales para programacion — la copia
-canonica vive en `.devin/` en la raiz del vault; cada proyecto mantiene
-su propia copia adaptada.
+Paquete portable de skills esenciales para programacion.
+
+**Jerarquia de fuentes (desde 2026-12-17):** la copia canonica de TODAS las
+skills vive en el store `00_Reglas_y_Estandares/skills/` del vault — este
+`.devin/skills` es una **instalacion** mas, como la de cualquier repo, y se
+mantiene sincronizada con `sync-devin.py`. Las skills se clasifican en tiers
+(`sync-devin.tiers.json`): `nucleo` se propaga a todos los repos, `vault` vive
+solo aqui (trabajo editorial/creativo/de documentos). La integridad del store
+la garantiza `MANIFEST.sha256`, regenerado automaticamente en cada commit por
+el hook `.devin/hooks/precommit_manifest.py`.
 
 ## Contenido
 

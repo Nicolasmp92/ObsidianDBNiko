@@ -1,0 +1,34 @@
+{
+  "comentario": "Clasificación de skills del store por tier. 'nucleo' se sincroniza a los .devin/skills de todos los repos. 'vault' vive solo en el vault (trabajo editorial/creativo/de documentos que no aplica a repos de código). Una skill no listada se trata como 'nucleo' por defecto y la auditoría lo advierte.",
+  "actualizado": "2026-12-17",
+  "tiers": {
+    "nucleo": [
+      "auditoria-evidencia",
+      "contenido-instagram",
+      "continuidad-sesion",
+      "desarrollo-aplicaciones",
+      "diagnostico-fallas",
+      "exploracion-analisis",
+      "frontend-design",
+      "guarda-edicion-concurrente",
+      "interrogatorio-adopcion",
+      "skill-creator",
+      "triage-entrada",
+      "webapp-testing"
+    ],
+    "vault": [
+      "brand-guidelines",
+      "canvas-design",
+      "comunicacion-editorial",
+      "content-strategy",
+      "copywriting",
+      "direccion-creativa",
+      "identidad-visual",
+      "impeccable",
+      "pptx",
+      "social",
+      "theme-factory",
+      "video-publicitario"
+    ]
+  }
+}

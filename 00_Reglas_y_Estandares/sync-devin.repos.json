@@ -2,11 +2,31 @@
   "comentario": "Registro de repos satelite para sync-devin.py. Rutas absolutas del PC personal (ASUS); en el PC de trabajo revisar/ajustar prefijo C:/Users/nicolas.munoz/...",
   "actualizado": "2026-12-17",
   "repos": [
-    { "nombre": "sck", "ruta": "C:/Users/ferlu/Desktop/Desarrollo/sck" },
-    { "nombre": "sconect", "ruta": "C:/Users/ferlu/Desktop/Desarrollo/sconect" },
-    { "nombre": "kaipetpoint", "ruta": "C:/Users/ferlu/Desktop/Desarrollo/kaipetpoint" },
-    { "nombre": "namp-ingenieria", "ruta": "C:/Users/ferlu/Desktop/Desarrollo/namp-ingenieria" },
-    { "nombre": "Frunexis", "ruta": "C:/Users/ferlu/Desktop/Desarrollo/Frunexis" },
-    { "nombre": "NYEinformatica", "ruta": "C:/Users/ferlu/Desktop/Desarrollo/NYEinformatica" }
+    {
+      "nombre": "sck",
+      "ruta": "C:/Users/ferlu/Desktop/Desarrollo/sck"
+    },
+    {
+      "nombre": "sconect",
+      "ruta": "C:/Users/ferlu/Desktop/Desarrollo/sconect"
+    },
+    {
+      "nombre": "kaipetpoint",
+      "ruta": "C:/Users/ferlu/Desktop/Desarrollo/kaipetpoint"
+    },
+    {
+      "nombre": "namp-ingenieria",
+      "ruta": "C:/Users/ferlu/Desktop/Desarrollo/namp-ingenieria"
+    },
+    {
+      "nombre": "Frunexis",
+      "ruta": "C:/Users/ferlu/Desktop/Desarrollo/Frunexis"
+    },
+    {
+      "nombre": "NYEinformatica",
+      "ruta": "C:/Users/ferlu/Desktop/Desarrollo/NYEinformatica",
+      "excluido": true,
+      "motivo": "Excluido por decision del usuario 2026-12-17 — posible basura, pendiente depuracion de Desarrollo"
+    }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "PreToolUse": [
+    {
+      "matcher": "exec",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "python \"C:/Users/ferlu/Desktop/ObsidianDBNiko/.devin/hooks/precommit_manifest.py\"",
+          "timeout": 15
+        }
+      ]
+    }
+  ]
+}
