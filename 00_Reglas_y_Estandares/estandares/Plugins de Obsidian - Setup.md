@@ -1,8 +1,8 @@
 # 🧩 Plugins de Obsidian — Setup del Vault
 
-Extensiones de comunidad necesarias para este vault. El archivo `.obsidian/community-plugins.json` ya trae la lista precargada — solo falta instalarlas.
+Extensiones de comunidad necesarias para este vault. **Actualización 2026-12-17: todos instalados y habilitados** — el código de los plugins viaja versionado en el repo (`.obsidian/plugins/`), así que en cualquier PC basta abrir el vault; solo la config local (`data.json`) es por-máquina.
 
-## ⚙️ Instalación (una sola vez)
+## ⚙️ Instalación (histórico — hoy ya vienen instalados en el repo)
 
 1. Abrir el vault en Obsidian.
 2. **Settings → Community plugins → Turn on community plugins** (desactivar *Restricted Mode*).
@@ -21,6 +21,9 @@ Extensiones de comunidad necesarias para este vault. El archivo `.obsidian/commu
 | **Sticky Notes** | `sticky-notes` | Ventanas flotantes tipo post-it (pin, colores) para notas rápidas |
 | **Excalidraw** | `obsidian-excalidraw-plugin` | Diagramas y bocetos a mano alzada guardados en el vault (post-its visuales, mapas) |
 | **Dataview** | `dataview` | Tablas/listas dinámicas por consulta (ej. "todas las notas con `status: En proceso`") — potencia los MOCs |
+| **Templater** | `templater-obsidian` | Plantillas con fecha/variables automáticas — instancia las templates canónicas (MOC, log, registro) sin copiar-pegar manual |
+| **Git** | `obsidian-git` | Backup automático del vault con commit/push programado — el vault no depende de pushes manuales |
+| **Linter** | `obsidian-linter` | Normaliza frontmatter y formato al guardar — consistencia de las 300+ notas sin disciplina manual |
 
 ## 🗒️ Post-its sin plugins (nativo)
 

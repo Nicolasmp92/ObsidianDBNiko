@@ -21,6 +21,8 @@
 !.obsidian/appearance.json
 !.obsidian/templates.json
 !.obsidian/hotkeys.json
+!.obsidian/plugins/
+.obsidian/plugins/*/data.json
 .vscode/
 .DS_Store
 Thumbs.db

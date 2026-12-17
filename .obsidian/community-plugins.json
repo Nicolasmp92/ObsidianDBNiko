@@ -1,4 +1,11 @@
 [
   "obsidian-minimal-settings",
-  "obsidian-kanban"
+  "obsidian-kanban",
+  "dataview",
+  "table-editor-obsidian",
+  "sticky-notes",
+  "obsidian-excalidraw-plugin",
+  "templater-obsidian",
+  "obsidian-git",
+  "obsidian-linter"
 ]
