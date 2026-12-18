@@ -413,3 +413,17 @@ Testers amigos probaron `https://sconect.namp.cl`. Bitácora ítem por ítem:
 - Fix: viewport meta declarado desde el primer paint (`width=device-width, initial-scale=1, viewport-fit=cover`) en `app/web/index.html` (commit `7825610`).
 - Verificación numérica: bloque verde del ícono mide **214px físicos exactos** en splash temprano, splash tardío y login — tamaño constante en toda la secuencia.
 - Nota residual: en la PWA instalada, Android muestra un splash nativo propio (ícono maskable) cuyo tamaño lo controla el SO; el ícono maskable actual es full-bleed y se ve grande. Si el usuario lo percibe aún como salto, la palanca es regenerar maskable con más padding (fondo menta que se funde con el splash).
+
+## 2026-12-18 — Primer deploy productivo versionado: v1.5.0 EN PRODUCCIÓN
+
+Deploy real ejecutado vía tag `v1.5.0` + workflow_dispatch. Verificado en producción: viewport meta servido, backend/frontend recreados con imágenes GHCR `v1.5.0`, `/api/health` up, postgres intacto (mismo contenedor, sin pérdida), backup pre-deploy en `backups/` y anclas de rollback locales en el VPS.
+
+### Dos bugs del pipeline encontrados y corregidos en caliente (lección importante)
+
+1. **Falso verde por stdin tragado** (`747907b` era el fix, commit real `…`): el script de deploy llega al VPS streameado por stdin (`cat script | ssh 'bash -s'`) y `docker compose exec` reenvía stdin al contenedor aun con `-T`. Se tragó el resto del script: bash terminó "exitoso" tras el backup y los pasos 3-6 (pull, recreate, healthcheck) **nunca corrieron** — el primer deploy salió verde sin haber tocado producción. Fix: `< /dev/null` en el compose exec. **Lección: en scripts streameados por ssh, todo comando que pueda leer stdin debe tener stdin cerrado explícitamente. Y un paso verde no es evidencia de deploy: verificar siempre el estado real del servidor después.**
+2. **Imágenes originales podadas**: los contenedores productivos (8 días arriba) referenciaban imágenes ya inexistentes en el daemon — `docker tag` fallaba y abortaba el paso de rollback. Fix: fallback a `docker commit` del contenedor en ejecución (backend/frontend stateless).
+
+### Operativa nueva confirmada
+
+- Deploy = push de tag `vX.Y.Z` o `workflow_dispatch` con `deploy=true`. Pipeline: tests → build → imágenes GHCR → backup postgres → rollback anchor → pull recreate → healthcheck con rollback automático.
+- Local rápido para probar: build release servido en `http://localhost:4205` (python http.server en `app/build/web`), backend H2 con seed en `:8083`. El dev server `:4204` (flutter run debug) es inherentemente lento en primera carga.
