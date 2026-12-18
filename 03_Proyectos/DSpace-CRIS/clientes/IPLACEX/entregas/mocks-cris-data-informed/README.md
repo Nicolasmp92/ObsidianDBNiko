@@ -22,7 +22,7 @@ Abrir `mockups/index.html` en un navegador. Las páginas disponibles son:
 3. **Naranjo como acento CRIS.** El `#ff6900` usado en la demo actual funciona como color de acción y señal de relaciones, sin reemplazar el navy/azul institucional.
 4. **Rigor data-informed.** Si la fuente no declara ORCID, resumen, objetivos o métricas, el mockup lo marca como no disponible o campo sugerido. No se inventan resultados ni descripciones.
 5. **Trazabilidad visible.** Cada ficha incorpora referencias a su fuente pública y distingue datos verificados de campos propuestos para cargar en el CRIS.
-6. **Baseline UX compartido.** El chrome incorpora navegación hamburguesa en responsive, barra de progreso de scroll integrada al navbar, botón de accesibilidad inferior izquierdo con panel funcional y botón volver arriba inferior derecho. Este comportamiento es referencia mínima para migrar después al tema Angular del CRIS.
+6. **Baseline UX compartido.** El chrome incorpora navbar sticky permanente, navegación hamburguesa en responsive, barra de progreso de scroll integrada al navbar visible, botón de accesibilidad inferior izquierdo con panel funcional y botón volver arriba inferior derecho. Este comportamiento es referencia mínima para migrar después al tema Angular del CRIS.
 
 ## Corpus usado
 

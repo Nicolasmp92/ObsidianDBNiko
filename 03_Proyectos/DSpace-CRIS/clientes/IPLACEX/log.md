@@ -210,3 +210,10 @@ No se reescribe esa bitácora; este expediente parte como continuación.
 
 - **CORRECCIÓN** — El usuario detectó que el botón volver arriba en azul/navy se camuflaba con las secciones oscuras. Se cambió al mismo lenguaje visual del FAB de accesibilidad: fondo blanco, ícono navy, borde naranjo translúcido y hover/focus naranjo. Cambio acotado al final de `mockups/styles.css`.
 - **VERIFICADO** — En mobile 390 px y scroll activo: `background=rgb(255,255,255)`, `color=rgb(6,6,49)`, `border=rgba(255,105,0,.7)`, visible y sin overflow horizontal. Captura: `renders/control-scroll-top-naranjo.png`.
+
+## 2026-12-18 — Navbar sticky permanente canonizado como estándar
+
+- **DECISIÓN** — El usuario aclaró que la barra de progreso no tiene sentido si el navbar no permanece pegado arriba. Se canonizó como estándar transversal: todo shell público/autenticado debe tener navbar/header sticky permanente; la barra de progreso solo se implementa dentro de ese header visible. Si el navbar desaparece al hacer scroll, el patrón se considera roto.
+- **HECHO** — Actualizado `dspace-cris-iplacex/.devin/rules/cris-frontend-baseline.md` y commiteado localmente en `2c566fe docs(reglas): exigir navbar sticky para progreso scroll` (ahead 2, sin push).
+- **HECHO** — Actualizado `sck/.devin/rules/frontend-standards.md` para otros proyectos y commiteado localmente en `d9c5341 docs(frontend): exigir navbar sticky permanente` (ahead 2, sin push).
+- **HECHO** — Se reforzó la misma exigencia en `ROADMAP-DISENO-CRIS.md` y en el README del mockup. El mockup ya implementa `.site-header{position:sticky;top:0}` y la barra de progreso dentro del header.

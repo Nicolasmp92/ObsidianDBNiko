@@ -165,3 +165,12 @@ hitos.
   ASUS (`editora-uoh`, repo privado). Alternativa documentada:
   reconstruir la cara sobre `StarterCustomeKit` (mismo sistema visual).
 - Sellos institucionales UOH (CNA/CUE/CRUCH) excluidos deliberadamente.
+
+## 2026-12-18 — Vertical bibliografías curriculares (prototipo)
+
+Rama `feat/bibliografias`: nuevo dominio de listas de lectura por asignatura
+(escuela→carrera→asignatura→referencias). Disparador: necesidad IPLACEX = mismo
+problema académico que la línea UOH. Tabla plana por AHA; normalización y admin
+CRUD son la decisión pendiente si el vertical madura. OJO: el MOC del vault
+quedó desactualizado respecto al repo — la línea editora-uoh ya incluía Koha,
+repo-libros y postulaciones (revisar y actualizar el MOC en próxima sesión).

@@ -32,7 +32,7 @@ tags: [iplacex, dspace-cris, diseno, frontend, roadmap]
 
 **Alcance frontend:**
 
-- `HeaderComponent` themed: hamburguesa, `aria-expanded`, Escape, cierre al navegar, sticky header, barra de progreso.
+- `HeaderComponent` themed: navbar sticky permanente, hamburguesa, `aria-expanded`, Escape, cierre al navegar y barra de progreso integrada al header visible.
 - Acciones flotantes: accesibilidad inferior izquierda + volver arriba inferior derecha.
 - `_global-styles.scss`: tokens navy/azul/naranjo, foco visible, safe-area, reduced motion.
 - Footer: limpieza visual y consistencia mobile.
@@ -43,7 +43,7 @@ tags: [iplacex, dspace-cris, diseno, frontend, roadmap]
 
 - 390/768/1366 px sin overflow.
 - Menú abre/cierra con teclado y puntero.
-- Progreso avanza con scroll.
+- Navbar permanece visible durante scroll y progreso avanza dentro de ese navbar sticky.
 - FAB accesibilidad ejecuta una función real.
 - Scroll-top aparece solo tras scroll y respeta reduced motion.
 
