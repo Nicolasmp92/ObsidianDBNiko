@@ -40,6 +40,10 @@ Entradas tipificadas: ENTREGADO / BORRADOR / DECISIÓN.
 - **BORRADOR** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion-institucional-r4/`: versión R4 con precio redistribuido para no superar $7M el primer año — implementación $6.300.000 (MVP $3,8M intacto) + soporte $600.000 (6 meses incluidos + $100k/mes meses 7–12) = total $6.900.000. Terminología "Etapa" en reemplazo de "Tier". PDF verificado en 3 páginas.
 - **ENTREGABLE** — `DSpace-CRIS/IPLACEX/2026-12-09-cotizacion/`: versión única de cotización IPLACEX N° 2026-003. Implementación $6.600.000 (MVP $3,8M, datos $1,8M, producción $1,0M) + soporte $1.200.000 (6 meses incluidos + $200k/mes meses 7–12) = total primer año $7.800.000. PDF verificado en 3 páginas. Los 5 snapshots de versiones preliminares (03-12 y R1–R4) fueron eliminados por instrucción del usuario para evitar acumulación.
 
+## 2026-12-18
+
+- **ENTREGABLE** — `Transferencia-repo-universidad/Guia - Replicacion del cerebro del vault.md`: runbook transferible que condensa la auditoría y reestructura del vault (fases: triage → inventario read-only → arquitectura destino → normalización canónica → store de skills + integridad mecánica → inyector → auditoría de evidencia) con gates humanos, adaptaciones al repo destino, checklist ejecutable y lecciones aprendidas (CRLF en hashes, manifest auto-reparable vía hook, claims verificados contra MOCs).
+
 ## 2026-12-11
 
 - **ENTREGABLE** — `IngenieriaMP/Guia-Configuracion-Correo-IngenieriaMP.pdf` (+ fuente `guia-correo.html`): guía interna para configurar las casillas `contacto@` y `cotizaciones@ingenieriamp.cl` en Android/iOS/computador. Datos verificados en vivo contra el servidor: IMAP `mail.ingenieriamp.cl:993` (Dovecot responde), SMTP `:465`/`:587` (Exim en cp013.servidoresph.com, AUTH PLAIN/LOGIN), certificado Let's Encrypt válido hasta feb-2027 cubriendo `mail.ingenieriamp.cl`. Identidad visual aplicada desde `namp.cl` (carbón `#0a0a0b`, esmeralda `#10b981`, dorado `#d4af37`, Inter). Contraseñas se entregan por separado, nunca en el documento.

@@ -153,3 +153,15 @@ hitos.
   con icono de usuario: en desktop junto a los enlaces, en móvil
   full-width dentro del menú. Si hay sesión activa muestra «Panel» y
   lleva a /panel. Commit `ad952f4` en `NicolasMP-UOH/editora-uoh`.
+
+## 2026-12-18 — Kit replicable incorporado (proyecto personal)
+
+- Del repo UOH se trajeron **solo diseño de marca + modelo de negocio**
+  (sin backend ni integraciones): `marca/` (logos CMYK/RGB + favicons),
+  `docs/` (propuesta PMV con §17, modelo de operación, acta alcance,
+  flujo editorial OMP). Detalle y pasos de adaptación en `README-kit.md`.
+- Motivo: replicar la plataforma para otra institución.
+- **Brecha pendiente**: el frontend Angular no se copió — vive en el
+  ASUS (`editora-uoh`, repo privado). Alternativa documentada:
+  reconstruir la cara sobre `StarterCustomeKit` (mismo sistema visual).
+- Sellos institucionales UOH (CNA/CUE/CRUCH) excluidos deliberadamente.
