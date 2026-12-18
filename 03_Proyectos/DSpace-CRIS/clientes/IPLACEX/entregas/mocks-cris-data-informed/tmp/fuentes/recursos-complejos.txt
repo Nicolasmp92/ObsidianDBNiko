@@ -1,0 +1,51 @@
+Implementación de
+metodologías e impacto
+de evaluación de
+recursos de aprendizaje
+complejos en Iplacex
+
+Informes I - II
+
+Mónica Stambuk Castellano
+Ph.D. Engineering Sciences, Mention
+Computer Science.
+Pontificia Universidad Católica de Chile
+
+Santiago de Chile, septiembre, 2024
+© 2024, Mónica Stambuk Castellano
+Inteligencia artificial generativa y chats conversacionales en
+iplacex: perfil y uso en la educación a distancia
+
+Tabla de contenido
+
+1. Introducción.................................................................6
+
+2. Recursos de Aprendizaje Complejos y
+Simuladores en la Educación Superior............. 10
+
+    2.1. Simuladores en la Educación Superior
+    2.1.1. Escenarios para la Aplicación de Simuladores
+    en la Educación Superior
+    2.1.2. Contribución de los Simuladores al Proceso
+    de Enseñanza y Aprendizaje
+    2.2. Recursos de Aprendizaje Complejos en
+    Educación Superior
+    2.2.1. Mejores Escenarios para la Aplicación
+    de Recursos de Aprendizaje Complejos en la
+    Educación Superior Técnica
+    2.2.2. Evaluación de Recursos de Aprendizaje
+    Complejos de IPLACEX: Estrategias de Aplicación
+    para el Fortalecimiento del Aprendizaje en Línea
+    2.2.3. Proceso de Generación de Recursos de
+    Aprendizaje Complejo (RAC) en IPLACEX
+    2.2.3.1. Identificación de Barreras y Condiciones
+    Iniciales
+    2.2.3.2. Planificación y Revisión Pedagógica
+    2.2.3.3. Colaboración Interdisciplinaria y Revisión
+    Disciplinar
+    2.2.3.4. Evaluación del Impacto y Ajustes
+    Continuos
+    2.2.3.5. Importancia de la Evaluación de los RAC
+    2.2.3.6. Sugerencias para la Evaluación de los RAC
+    2.2.4. Supervisión y Sostenibilidad del Proceso
+

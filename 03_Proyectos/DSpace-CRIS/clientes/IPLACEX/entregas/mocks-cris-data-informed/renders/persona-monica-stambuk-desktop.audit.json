@@ -1,0 +1,15 @@
+{
+  "overflowX": false,
+  "scrollWidth": 1366,
+  "viewport": 1366,
+  "overflowing": [
+    "A.skip left:-999 right:-818"
+  ],
+  "missingImages": [],
+  "navToggleVisible": false,
+  "a11yVisible": true,
+  "scrollTopExists": true,
+  "progressExists": true,
+  "scrollHeight": 2246,
+  "consoleErrors": []
+}

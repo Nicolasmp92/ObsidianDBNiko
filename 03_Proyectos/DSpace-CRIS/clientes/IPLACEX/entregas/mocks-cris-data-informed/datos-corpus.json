@@ -1,0 +1,162 @@
+{
+  "descripcion": "Corpus data-informed usado en los mockups CRIS IPLACEX. Las cifras son del corpus relevado, no del total histórico institucional.",
+  "fecha_relevamiento": "2026-12-18",
+  "identidad_web_detectada": {
+    "tipografia": "Montserrat",
+    "azul_oscuro_titulos": "rgb(6, 6, 49) / #060631",
+    "azul_botones": "rgb(0, 0, 128) / #000080",
+    "gris_barra_superior": "rgb(198, 195, 194) / #c6c3c2",
+    "patrones": [
+      "hero fotográfico con overlay navy",
+      "buscador central prominente en biblioteca",
+      "mosaico cromático por escuelas",
+      "navegación institucional superior"
+    ]
+  },
+  "publicaciones": [
+    {
+      "titulo": "La revolución de la Inteligencia Artificial fuerte: promesas y peligros",
+      "serie": "Perspectivas: voces en la formación online",
+      "autoria": "No declarada en portada; Observatorio/CIIED como contexto editorial",
+      "paginas": 5,
+      "pdf_fecha_interna": "2025-07-21",
+      "archivo": "fuentes/ia-fuerte.pdf"
+    },
+    {
+      "titulo": "Consideraciones en torno al uso de chatbot o asistentes virtuales de inteligencia artificial en educación superior",
+      "serie": "Perspectivas: voces en la formación online",
+      "autoria": "No declarada en portada; Observatorio/CIIED como contexto editorial",
+      "paginas": 5,
+      "pdf_fecha_interna": "2025-07-21",
+      "archivo": "fuentes/chatbot-ia.pdf"
+    },
+    {
+      "titulo": "Transformando los sesgos y discriminación de la inteligencia artificial en una posibilidad educativa",
+      "serie": "Perspectivas: voces en la formación online",
+      "autoria": "No declarada en portada; Observatorio/CIIED como contexto editorial",
+      "paginas": 5,
+      "pdf_fecha_interna": "2025-07-24",
+      "archivo": "fuentes/sesgos-ia.pdf"
+    },
+    {
+      "titulo": "Estado del arte del aprendizaje en ámbitos e-learning 2024",
+      "autoria": "Adrián Villegas Dianta",
+      "nota": "Apoyo en herramienta de IA para elaboración del texto declarado en portada",
+      "paginas": 71,
+      "pdf_fecha_interna": "2025-08-25",
+      "archivo": "fuentes/estado-arte-elearning.pdf"
+    },
+    {
+      "titulo": "Implementación de metodologías e impacto de evaluación de recursos de aprendizaje complejos en Iplacex. Informes I-II",
+      "autoria": "Mónica Stambuk Castellano",
+      "credencial": "Ph.D. Engineering Sciences, Mention Computer Science. Pontificia Universidad Católica de Chile",
+      "fecha_documento": "2024-09",
+      "paginas": 48,
+      "pdf_fecha_interna": "2025-08-14",
+      "archivo": "fuentes/recursos-complejos.pdf"
+    }
+  ],
+  "proyectos_concurso_2026_2027": [
+    {
+      "categoria": "Innovación Educativa",
+      "titulo": "Modelo de Acompañamiento Inteligente Basado en Analítica Educativa y Gamificación para Fortalecer la Permanencia y Progresión Estudiantil en Educación Superior Técnico-Profesional a Distancia",
+      "personas": [
+        "Carlos Cuevas"
+      ],
+      "unidad": "Formación General"
+    },
+    {
+      "categoria": "Innovación Educativa",
+      "titulo": "Visual Computing Lab: laboratorios visuales interactivos para el aprendizaje de POO y Modelamiento de Base de Datos",
+      "personas": [
+        "Carolina Tapia",
+        "Esteban Rauchter"
+      ],
+      "unidad": "Escuela de Informática y Telecomunicaciones"
+    },
+    {
+      "categoria": "Innovación Educativa",
+      "titulo": "Eval IA 2.0: asistente de evaluación formativa inteligente, accesible y multimodal en educación a distancia",
+      "personas": [
+        "Evelyn Jara",
+        "Felipe Álvarez"
+      ],
+      "unidad": "Escuela de Educación"
+    },
+    {
+      "categoria": "Innovación Educativa",
+      "titulo": "DECISFERA 360: Laboratorio virtual para transformar costos y presupuestos en decisiones estratégicas",
+      "personas": [
+        "José Luis González"
+      ],
+      "unidad": "Escuela de Administración y Negocios"
+    },
+    {
+      "categoria": "Investigación Aplicada",
+      "titulo": "Diagnóstico participativo de brechas socioterritoriales en la trayectoria de titulación de estudiantes de Administración Pública, CED – IPLACEX",
+      "personas": [
+        "Álvaro Flores"
+      ],
+      "unidad": "Escuela de Desarrollo Social y Servicio Público"
+    },
+    {
+      "categoria": "Investigación Aplicada",
+      "titulo": "Diseño y validación experimental de un sistema IoT de bajo costo para monitoreo y gestión logística de residuos textiles",
+      "personas": [
+        "Elías Maripil"
+      ],
+      "unidad": "Escuela de Tecnología"
+    },
+    {
+      "categoria": "Investigación Aplicada",
+      "titulo": "Metacognición y andragogía en aulas virtuales asincrónicas: estrategia didáctica para fortalecer la autonomía y la experiencia de aprendizaje en asignaturas transversales de emprendimiento e innovación",
+      "personas": [
+        "Itiel Hidalgo",
+        "Johanna Godoy"
+      ],
+      "unidad": "Formación General"
+    },
+    {
+      "categoria": "Investigación Aplicada",
+      "titulo": "Diseño y evaluación de un Modelo de Acompañamiento Académico Inteligente para fortalecer la autorregulación del aprendizaje en estudiantes de educación superior en modalidad online IPLACEX",
+      "personas": [
+        "Silvana Turedo",
+        "Milenka Cubillos",
+        "María Fernanda Reyes"
+      ],
+      "unidad": "Escuela de Educación"
+    }
+  ],
+  "proyectos_estrategicos_ciied": [
+    {
+      "titulo": "Primera fase de diagnóstico del Programa IP-CFT 2030",
+      "financiamiento": "CORFO – Mineduc"
+    },
+    {
+      "titulo": "IP-CFT 2030 Fase II",
+      "financiamiento": "CORFO – Mineduc"
+    },
+    {
+      "titulo": "ILC20101",
+      "financiamiento": "Mineduc"
+    },
+    {
+      "titulo": "ILC21101",
+      "financiamiento": "Mineduc"
+    },
+    {
+      "titulo": "ILC24101",
+      "financiamiento": "Mineduc"
+    },
+    {
+      "titulo": "IP-CFT2030 Fase IV",
+      "financiamiento": "CORFO – Mineduc"
+    }
+  ],
+  "fuentes_web": [
+    "https://www.iplacex.cl/",
+    "https://www.iplacex.cl/centro-de-investigacion-e-innovacion-en-educacion-a-distancia/",
+    "https://portalbibliotecadigital.iplacex.cl/",
+    "https://www.iplacex.cl/noticias/iplacex-lanza-la-segunda-version-del-concurso-de-innovacion-e-investigacion-educativa/"
+  ]
+}

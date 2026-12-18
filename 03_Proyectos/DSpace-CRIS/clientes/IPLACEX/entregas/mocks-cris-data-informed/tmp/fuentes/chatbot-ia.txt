@@ -1,0 +1,64 @@
+Consideraciones en
+torno al uso de chatbot
+o asistentes virtuales de
+inteligencia artificial en
+educación superior
+                                                                        Consideraciones en torno al uso de chatbot o asistentes virtuales de inteligencia artificial en
+                                                                        educación superior
+
+Consideraciones en torno al                                             y de forma original sus propias
+uso de chatbot o asistentes                                             respuestas, lo que abre un mundo
+virtuales de inteligencia                                               de posibilidades, pero también de
+artificial en educación                                                 desafíos en educación superior.
+superior
+                                                                           Los chatbot en educación
+   Los chatbots nos han acompañado hace varios años, ya desde           superior están siendo altamente
+la creación de ELIZA en los años 1960 que era capaz de contestar        utilizados dado que abren un
+preguntas mediante el reconocimiento de palabras o ideas claves,        conjunto de posibilidades dentro
+dado que previamente le habían cargado respuestas automatizadas         de las que destacan como apoyo
+para apoyar el ámbito de la psicología, o PARRY, con la isma lógica,    a los estudiantes por ejemplo
+que servía para generar primitivas simulaciones en el ámbito médico,    con la creación de asistentes
+pues este chatbot simulaba comunicarse como un paciencia con            virtuales que pueden convertirse
+esquizofrenia, los chatbot nos han estado presentes. Sin embargo,       en ayudantes 24/7 sobre
+en la actualidad posee un potencial incomparable a los originales y     cualquier materia universitaria,
+a todos los chatbot conversacionales que hasta el día de hoy habían     donde no solamente pueden
+surgido, dado que la inteligencia artificial permite dotarlos de "vida  explicar los contenido de la
+propia", al no tener que necesariamente programarlos con respuestas     forma que el estudiante requiera,
+preelaboradas, sino, en la actualidad pueden construir en tiempo real   sino también pueden generar
+                                                                        ejercicios, revisar respuestas ante
+                                                                        preguntas, sugerir estrategias
+                                                                        de estudio, recursos de apoyo
+                                                                        y un largo conjunto de otras
+                                                                        opciones. También pueden ser
+
+                                                                                                                                                                         2
+                                                                                                                                                           Consideraciones en torno al uso de chatbot o asistentes virtuales de inteligencia artificial en
+                                                                                                                                                           educación superior
+
+usados para apoyo estudiantil general como sintetizar artículos,
+obtener preguntas de los artículos para poder estudiar, generar
+esquemas, resúmenes, traducciones, mejoramiento de la redacción
+y apoyo en la misma, y otras opciones que permiten incrementar
+el aprendizaje de los estudiantes. Los docentes, por ende, pueden
+crear y entrenar sus chatbot para sus estudiantes, por ejemplo,
+creando un asistente virtual de sus cursos, en el ámbito del lenguaje.
+Al respecto, un estudio de la Universidad de Stanford del 2023 arrojó
+que los estudiantes que utilizaron asistentes virtuales para revisar
+sus ensayos aumentaron el resultado de sus evaluaciones en un 18%
+porque el chatbot les permitió mejorar sus capacidades de redacción
+al ofrecerles sugerencias.
+
+   Otro ejemplo sería en el ámbito de matemática para que pueda
+resolver problemas o explicar paso a paso como se hacen poniendo
+a disposición del estudiante un ayudante virtual al cual además se le
+pueden ir haciendo preguntas o pedir más ejercicios, o en idiomas
+para que por ejemplo se conviertan en un tutor para aprender otro
+idioma al poder generar diálogos, evaluaciones y otras acciones
+considerando además que mucho de estos soportan el formato de
+audio.
+
+   El docente también puede crear chatbot personalizados para
+su propio apoyo. Chatbot que sean capaces de darle sugerencias
+
+                                                                                                                                                                                             3
+

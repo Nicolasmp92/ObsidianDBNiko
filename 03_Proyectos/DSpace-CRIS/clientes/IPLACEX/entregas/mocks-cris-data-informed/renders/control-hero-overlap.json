@@ -1,0 +1,37 @@
+{
+  "control": "hero-float-stats-vs-caption",
+  "resultado": "OK",
+  "detalle": "Las tarjetas flotantes pueden seguir superponiéndose a la fotografía como recurso visual, pero ninguna intersecta el bloque visual-caption. El caption quedó como banda propia dentro de orbit-card, no como texto bajo las tarjetas.",
+  "widths": {
+    "360": {
+      "oneCaption": false,
+      "twoCaption": false,
+      "overflowX": false
+    },
+    "390": {
+      "oneCaption": false,
+      "twoCaption": false,
+      "overflowX": false
+    },
+    "768": {
+      "oneCaption": false,
+      "twoCaption": false,
+      "overflowX": false
+    },
+    "980": {
+      "oneCaption": false,
+      "twoCaption": false,
+      "overflowX": false
+    },
+    "1366": {
+      "oneCaption": false,
+      "twoCaption": false,
+      "overflowX": false
+    }
+  },
+  "capturas": [
+    "control-hero-visual-mobile-corregido.png",
+    "control-hero-mobile-corregido.png",
+    "control-hero-desktop-corregido.png"
+  ]
+}
