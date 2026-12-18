@@ -427,3 +427,21 @@ Deploy real ejecutado vía tag `v1.5.0` + workflow_dispatch. Verificado en produ
 
 - Deploy = push de tag `vX.Y.Z` o `workflow_dispatch` con `deploy=true`. Pipeline: tests → build → imágenes GHCR → backup postgres → rollback anchor → pull recreate → healthcheck con rollback automático.
 - Local rápido para probar: build release servido en `http://localhost:4205` (python http.server en `app/build/web`), backend H2 con seed en `:8083`. El dev server `:4204` (flutter run debug) es inherentemente lento en primera carga.
+
+## 2026-12-18 (cierre) — Estado al migrar de máquina (note → PC-niko)
+
+### Hecho en este cierre
+- v1.5.0 EN PRODUCCIÓN verificado (modernización + fix viewport splash). Pipeline end-to-end real por primera vez.
+- Regla crítica nueva en vault: `00_Reglas_y_Estandares/reglas/Un servidor por proyecto.md` — prohibido dejar servidores duplicados/huérfanos; auditar antes de levantar y al cerrar sesión.
+- Limpieza RAM del note: matado dev server Flutter 4204 (141MB, sin uso) y python duplicado en 4205. Queda UN servidor release en `localhost:4205` + backend H2 seed en `:8083`.
+
+### PENDIENTE — limpieza de BD sin datos mock (interrumpido, NO ejecutado)
+El usuario pidió "limpia todas las BD, déjalas sin datos mock". No se ejecutó nada — es destructivo y requiere decisiones que quedaron pendientes de preguntar:
+1. ¿Incluye la BD productiva del VPS (sconect_demo, la demo pública) o solo locales?
+2. ¿Se conserva el usuario titular real (nikolasmp92@gmail.com) y roles/permisos base, o vacío total?
+3. Consideración técnica clave: `DataSeeder` es idempotente y corre si tablas vacías — si se limpia sin apagar `SCONECT_SEED_DEMO` (actualmente `true` en el compose del VPS), el seed demo **volverá a aparecer** al reiniciar el backend. Limpiar exige: desactivar seed + backup previo + borrado ordenado por FKs (evoluciones/citas/bloqueos → pacientes → servicios → usuarios profesionales mock).
+4. H2 local no requiere acción: es en memoria, basta reiniciar con seed apagado.
+
+### Retomada rápida en PC-niko
+- Repo sincronizado con origin (último commit `401ba98`). Vault sincronizado.
+- Docker en PC-niko sí existe (flujo original): arranque local con `docker compose -f docker-compose.local.yml up -d --build` o manual Maven+Flutter según README.
