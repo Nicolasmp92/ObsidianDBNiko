@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: transparent; }
+  .tile {
+    width: 192px; height: 192px;
+    background: linear-gradient(135deg, #2a2a2e 0%, #1c1c20 100%);
+    border-radius: 44px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  svg { width: 150px; height: 150px; }
+</style>
+</head>
+<body>
+<div class="tile">
+  <svg viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="88" stroke="#f4f4f5" stroke-width="3" fill="none" opacity=".9"/>
+    <circle cx="100" cy="100" r="58" stroke="#f4f4f5" stroke-width="3" fill="none" opacity=".9"/>
+    <path d="M100 12a88 88 0 0 1 0 176" stroke="#d4af37" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="100" cy="188" r="10" fill="#d4af37"/>
+    <path d="M100 42a58 58 0 0 0 0 116" stroke="#10b981" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="100" cy="158" r="10" fill="#10b981"/>
+    <path d="M68 136V64l64 72V64" stroke="#f4f4f5" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</div>
+</body>
+</html>

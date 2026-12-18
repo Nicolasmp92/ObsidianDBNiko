@@ -1,0 +1,34 @@
+FIRMA DE CORREO NAMP — instrucciones de instalación
+====================================================
+
+Archivos:
+  firma-namp.html       la firma (versión clara + versión oscura de referencia)
+  logo-namp-firma.png   el logo en tile oscuro (192×192, listo para retina)
+  render-logo.html      fuente para regenerar el logo si cambia la marca
+  preview.png           vista previa de cómo se ve
+
+GMAIL (recomendado)
+-------------------
+1. Abrir firma-namp.html en Chrome (doble clic).
+2. Seleccionar SOLO la primera tabla (la de fondo claro, desde el logo
+   hasta "Rancagua, Chile") y copiarla.
+3. Gmail → Configuración → Ver todos los ajustes → General → Firma.
+4. Pegar. La imagen probablemente NO se copie porque es un archivo local:
+   hacer clic en el icono de imagen del editor de firmas → "Subir" →
+   elegir logo-namp-firma.png → tamaño "Pequeño".
+5. Guardar cambios al final de la página.
+
+OUTLOOK (escritorio)
+--------------------
+1. Archivo → Opciones → Correo → Firmas → Nueva.
+2. Mismo procedimiento: copiar la tabla renderizada desde el navegador
+   y pegarla; insertar el logo manualmente si no viaja.
+
+NOTAS
+-----
+- La versión oscura (la segunda tabla del HTML) es solo de referencia:
+  los correos casi siempre se leen sobre fondo blanco, usar la clara.
+- Los datos ya están integrados: +56 9 6397 8090 · contacto@namp.cl ·
+  namp.cl · Rancagua. Cambiarlos editando firma-namp.html (todo inline).
+- No agregar más elementos: las firmas que rinden son las cortas. La de
+  abajo cabe en 5 líneas de alto.
