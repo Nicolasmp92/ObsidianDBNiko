@@ -237,3 +237,12 @@ No se reescribe esa bitácora; este expediente parte como continuación.
 
 - **HECHO** — Push autorizado y ejecutado. `dspace-cris-iplacex` quedó sincronizado con `origin/main` hasta `e74d17d` (3 commits de reglas CRIS/sticky). `sck` quedó sincronizado con `origin/main` hasta `0b8415f` (3 commits de estándares frontend/chrome móvil/sticky). Ambos working trees quedaron limpios.
 - **PENDIENTE** — Vault Obsidian sigue sin versionado masivo de artefactos/binarios; próxima sesión puede partir directamente con Fase 1 del tema Angular real DSpace-CRIS.
+
+## 2026-12-20 — Línea paralela IPLACEX-Biblioteca creada
+
+- **HECHO** — Las cotizaciones pendientes 2026-004/005 (bibliografías y
+  portal, confirmado: nunca enviadas) se reescribieron como una sola
+  propuesta combinada **2026-006** en el nuevo expediente
+  `03_Proyectos/IPLACEX-Biblioteca/`, con mockups data-informed y corpus
+  real de 10.057 registros. Este expediente sigue gobernando la relación
+  comercial; la nueva línea comparte cliente y calendario de seguimiento.

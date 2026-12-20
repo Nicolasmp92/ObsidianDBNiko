@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca Digital — IPLACEX (mockup portal)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/biblio-extra.css">
+</head>
+<body data-page="portal" data-module="portal">
+<div id="site-chrome"></div>
+<main id="contenido">
+<section class="hero"><div class="container hero-inner" style="grid-template-columns:1fr;padding-bottom:4rem">
+<div>
+<span class="eyebrow">Biblioteca digital</span>
+<h1>Todo el conocimiento,<br><em>un solo lugar</em></h1>
+<p class="hero-sub">Buscador federado sobre las bases de datos suscritas, catálogo Koha, bibliografías curriculares por asignatura y servicios de la Biblioteca — en un portal rápido, móvil y administrable.</p>
+<div class="search-console real" role="search" style="max-width:720px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+<input type="search" placeholder="Buscar en EBSCO, Digitalia, e-Libro, catálogo Koha…" aria-label="Buscar en el buscador federado">
+<a class="search-button" href="https://itmsp.museknowledge.com/IPLACEX" target="_blank" rel="noopener" style="text-decoration:none">Buscar</a>
+</div>
+<div class="quick-facets">
+<span class="chip orange">Búsqueda federada Muse</span>
+<a class="chip blue" href="https://catalogokoha.iplacex.cl/" target="_blank" rel="noopener">Catálogo Koha ↗</a>
+<a class="chip blue" href="../bibliografias/index.html">Bibliografías por asignatura</a>
+<a class="chip blue" href="#bases">Bases de datos</a>
+<a class="chip" href="https://aulavirtual.iplacex.cl/" target="_blank" rel="noopener">Aula virtual ↗</a>
+</div>
+</div>
+</div>
+<div class="hero-metrics"><div class="container" style="display:contents">
+<div class="metric"><b>10.057</b><span>referencias curriculares</span></div>
+<div class="metric"><b>6</b><span>bases de datos suscritas</span></div>
+<div class="metric"><b>105</b><span>carreras con malla</span></div>
+<div class="metric"><b>10</b><span>escuelas + FG</span></div>
+</div></div>
+</section>
+
+<section class="section"><div class="container">
+<div class="section-head"><div>
+<div class="kicker">Bibliografías curriculares</div>
+<h2>Tu lista de lectura por escuela</h2>
+<p>Las referencias oficiales de cada asignatura, conectadas al catálogo físico y al libro digital. Estas tarjetas reemplazan los enlaces hoy vacíos del portal.</p>
+</div><a class="text-link" href="../bibliografias/index.html">Ver todas</a></div>
+<div class="school-strip" id="schoolStrip"></div>
+</div></section>
+
+<section class="section" id="bases" style="padding-top:0"><div class="container">
+<div class="section-head"><div>
+<div class="kicker">Colección suscrita</div>
+<h2>Bases de datos por área</h2>
+<p>Acceso directo a las plataformas contratadas por la institución. El acceso remoto se resuelve por el proxy institucional.</p>
+</div></div>
+<div class="db-grid">
+<div class="db-card"><span class="db-area">Libros electrónicos</span><span class="db-brand">Digitalia</span><p>Base de datos hispánica con libros electrónicos y revistas académicas en español, en distintas áreas del saber.</p><footer><a class="text-link" href="https://0d107wdsd-y-https-www-digitaliapublishing-com.itmsp.museknowledge.com/" target="_blank" rel="noopener">Acceder</a></footer></div>
+<div class="db-card"><span class="db-area">Multidisciplinaria</span><span class="db-brand">EBSCO</span><p>Artículos científicos, revistas académicas, libros electrónicos y publicaciones especializadas.</p><footer><a class="text-link" href="https://portalbibliotecadigital.iplacex.cl/coleccion-ebsco/" target="_blank" rel="noopener">Acceder</a></footer></div>
+<div class="db-card"><span class="db-area">Libros electrónicos</span><span class="db-brand">e-Libro</span><p>Libros electrónicos académicos en diversas disciplinas, disponibles para lectura en línea.</p><footer><a class="text-link" href="https://0d101ut6g-y-https-elibro-net.itmsp.museknowledge.com/es/lc/iplacex/inicio" target="_blank" rel="noopener">Acceder</a></footer></div>
+<div class="db-card"><span class="db-area">Construcción</span><span class="db-brand">ONDAC</span><p>Análisis de precios unitarios, costos de materiales, mano de obra y presupuestos del sector construcción.</p><footer><a class="text-link" href="https://estimate.ondac.com/ingresar/iplacex.cl" target="_blank" rel="noopener">Acceder</a></footer></div>
+<div class="db-card"><span class="db-area">Salud</span><span class="db-brand">Smart Scientific &amp; Medical Art</span><p>Ilustraciones científicas y médicas: imágenes anatómicas, diagramas y recursos visuales de la salud.</p><footer><a class="text-link" href="https://itmsp.museknowledge.com/IPLACEX?groupID=1&action=source&sourceID=EBSCOSMART" target="_blank" rel="noopener">Acceder</a></footer></div>
+<div class="db-card"><span class="db-area">Salud</span><span class="db-brand">Vademecum Vidal</span><p>La principal base de datos en español para profesionales de la salud, enfocada en información farmacológica.</p><footer><a class="text-link" href="https://portalbibliotecadigital.iplacex.cl/bases-de-datos/" target="_blank" rel="noopener">Acceder</a></footer></div>
+</div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+<div class="section-head"><div>
+<div class="kicker">Servicios</div>
+<h2>¿Cómo te ayudamos?</h2>
+</div></div>
+<div class="card-grid" style="grid-template-columns:repeat(4,1fr)">
+<a class="project-card" href="https://portalbibliotecadigital.iplacex.cl/tutoriales/" target="_blank" rel="noopener"><span class="type-pill">Guía</span><h3>Tutoriales de acceso</h3><p>Pasos ilustrados para entrar a cada plataforma desde la sede o fuera del campus.</p><footer>Aprende →</footer></a>
+<a class="project-card" href="https://portalbibliotecadigital.iplacex.cl/biblioteca-responde/" target="_blank" rel="noopener"><span class="type-pill applied">Ayuda</span><h3>Biblioteca responde</h3><p>Respuestas a las preguntas frecuentes sobre préstamos, accesos y servicios.</p><footer>Preguntar →</footer></a>
+<a class="project-card" href="https://portalbibliotecadigital.iplacex.cl/nuevos-libros/" target="_blank" rel="noopener"><span class="type-pill project">Novedad</span><h3>Nuevos libros</h3><p>Incorporaciones recientes al catálogo físico y digital.</p><footer>Explorar →</footer></a>
+<a class="project-card" href="https://aulavirtual.iplacex.cl/" target="_blank" rel="noopener"><span class="type-pill unit">Acceso</span><h3>Aula virtual</h3><p>Ingreso directo al campus virtual de tu carrera.</p><footer>Entrar →</footer></a>
+</div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="container">
+<div class="section-head"><div>
+<div class="kicker">Actualidad</div>
+<h2>Noticias</h2>
+</div><a class="text-link" href="https://portalbibliotecadigital.iplacex.cl/noticias/" target="_blank" rel="noopener">Todas las noticias</a></div>
+<div class="news-grid">
+<a class="news-card" href="https://portalbibliotecadigital.iplacex.cl/2026/10/24/chile-brasil-y-uruguay-lideran-el-desarrollo-de-la-inteligencia-artificial-en-america-latina-segun-el-ilia-2026/" target="_blank" rel="noopener"><time>24 octubre 2026</time><h3>Chile, Brasil y Uruguay lideran el desarrollo de la inteligencia artificial en América Latina, según el ILIA 2026</h3><p>El índice latinoamericano de IA posiciona a Chile entre los tres países líderes de la región.</p></a>
+<a class="news-card" href="https://portalbibliotecadigital.iplacex.cl/2026/09/28/biblioteca-digital-iplacex-da-inicio-a-su-club-de-lectura-con-el-buzon-de-las-impuras/" target="_blank" rel="noopener"><time>28 septiembre 2026</time><h3>Biblioteca Digital Iplacex da inicio a su Club de Lectura con “El buzón de las impuras”</h3><p>Primera sesión del club de lectura institucional organizado por la Biblioteca.</p></a>
+</div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<span class="mock-tag">Mockup · propuesta</span>
+<script>
+const escuelas=[["ADM","#5d64ad"],["COD","#771d4d"],["CON","#d84c4f"],["SOC","#f47752"],["EDU","#129483"],["GAS","#7c5fc0"],["INF","#0a9ed3"],["SAL","#077eae"],["TEC","#3540a5"],["FGN","#df6b2d"]];
+const N={ADM:"Administración y Negocios",COD:"Comunicación y Diseño",CON:"Construcción",SOC:"Desarrollo Social y Servicio Público",EDU:"Educación",GAS:"Gastronomía y Turismo",INF:"Informática y Telecomunicaciones",SAL:"Salud",TEC:"Tecnología",FGN:"Formación General"};
+document.getElementById('schoolStrip').innerHTML=escuelas.map(([c,col])=>`<a class="school-tile" href="../bibliografias/index.html#${c}" style="background:${col}">${N[c]}</a>`).join('');
+</script>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

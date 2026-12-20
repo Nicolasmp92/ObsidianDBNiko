@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibliografías curriculares — Biblioteca IPLACEX (mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/biblio-extra.css">
+</head>
+<body data-page="biblio" data-module="biblio">
+<div id="site-chrome"></div>
+<main id="contenido">
+<section class="page-hero"><div class="container">
+<div class="breadcrumb"><a href="../portal/index.html">Biblioteca</a> · Bibliografías curriculares</div>
+<div class="page-title">
+<h1>Bibliografías <em>curriculares</em></h1>
+<p>Listas de lectura oficiales por asignatura, conectadas al catálogo Koha y a los libros digitales de la suscripción institucional. Corpus completo del sistema vigente.</p>
+</div>
+</div></section>
+
+<section class="section tight" id="app"><div class="container">
+<div class="search-console real" role="search">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+<input id="q" type="search" placeholder="Buscar por título, autor, asignatura o carrera…" aria-label="Buscar en bibliografías" autocomplete="off">
+<button class="search-button" id="qbtn">Buscar</button>
+</div>
+<div class="quick-facets" id="facetEscuelas" aria-label="Filtrar por escuela"></div>
+
+<div class="app-shell" style="margin-top:1.6rem">
+<aside class="drill-panel">
+<h3>Navegar por malla</h3>
+<p class="hint">Escuela → carrera → asignatura, igual que hoy pero sin recargar la página.</p>
+<div class="drill-step"><label for="selEscuela">Escuela</label><select id="selEscuela"></select></div>
+<div class="drill-step"><label for="selCarrera">Carrera</label><select id="selCarrera" disabled></select></div>
+<div class="drill-step"><label for="selAsig">Asignatura</label><select id="selAsig" disabled></select></div>
+<button class="button ghost drill-reset" id="btnReset" type="button">Limpiar filtros</button>
+<div class="stats-mini" id="statsMini"></div>
+</aside>
+
+<div class="biblio-results">
+<div class="results-bar"><b id="resCount">…</b><span id="resScope"></span></div>
+<div style="overflow-x:auto"><table class="biblio-table" aria-live="polite">
+<thead><tr><th>Asignatura</th><th>Bim.</th><th>Bibliografía</th><th>Catálogo</th><th>Digital</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table></div>
+<div class="empty-state" id="emptyState" hidden><b>Sin resultados</b><span>Prueba con otra búsqueda o limpia los filtros.</span></div>
+<nav class="pager" id="pager" aria-label="Paginación de resultados"></nav>
+</div>
+</div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<span class="mock-tag">Mockup · datos reales</span>
+<script src="../assets/datos.js"></script>
+<script src="app.js"></script>
+<script src="../assets/layout.js"></script>
+</body>
+</html>
