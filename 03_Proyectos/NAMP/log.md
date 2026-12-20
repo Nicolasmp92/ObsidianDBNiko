@@ -279,3 +279,11 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - **DECISION** — Marca y datos reales prevalecen; preguntas solo para datos imprescindibles ausentes. Separar produccion de archivos de publicacion/conexion de cuentas; no cambia Meta API, Gemini ni las decisiones del roadmap. Video tiene flujo propio sin instalar Remotion o FFmpeg automaticamente.
 - **HECHO** — Instalador generico para una colega en Desktop/instalar-diseno.cjs, sin piezas ni datos de NAMP/UOH; Node >=18, recursos/licencias incluidos y rollback sin borrar cambios ajenos. Metodo y fuentes en 00_Reglas_y_Estandares/log.md.
 - **PENDIENTE** — Aplicar a un encargo real (calendario, historias o video) y medir seleccion/calidad; la instalacion no produce nuevas piezas por si sola. No se publico contenido ni se conectaron cuentas en esta sesion.
+
+## 2026-12-20 — Portafolio con estados semáforo, KPP protagonista y Sconect
+
+- **HECHO** — Portafolio rediseñado en `namp-ingenieria`: estados como pills de color, filtros combinables por tipo/estado con estado vacío recuperable, KPP destacada a dos columnas con pill dorada brillante, y Sconect incorporada como app móvil con captura real `sconect-mobile.webp`. Commit `915f3bd`.
+- **CORRECCIÓN DE DISEÑO** — `Demo en vivo` quedó dorado (`#e6c15c` dark / `#745a0a` light) y `En desarrollo` pasó a celeste (`#38bdf8` dark / `#0369a1` light) para no confundirse con el dorado; contraste verificado 9.24:1 y 5.93:1. La cascada CSS se corrigió con modificadores de clase después de la pill base.
+- **VERIFICACIÓN** — `npm test` 7/7 y `npm run build` OK; `portfolio.css` volvió bajo el budget de 8 kB. Persiste solo el warning preexistente de `home.css` (11.01 kB). Producción `https://namp.cl/portfolio` 200, sin overflow horizontal, colores computados correctos e imágenes KPP/Sconect cargadas.
+- **DEPLOY** — Manual por git bundle porque el webhook Dokploy sigue roto: fetch ff-only en `/etc/dokploy/compose/namp-web-tfw8yk/code` y rebuild `docker compose -p namp-web-tfw8yk up -d --build web`. Contenedor recreado y servicio verificado en producción.
+- **PENDIENTE** — Push del commit `915f3bd` a GitHub no realizado en esta sesión; conviene sincronizar el remoto para que el despliegue no dependa solo del bundle y del clone del VPS.

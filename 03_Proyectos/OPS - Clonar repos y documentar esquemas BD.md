@@ -27,3 +27,7 @@ incluya: tablas/columnas/constraints, invariantes de dominio, historial
 de migraciones y el mandato de actualizarla en el mismo commit que toque
 el modelo. **Cumplido** salvo el pendiente de PostgreSQL de BeanFlow.
 Ver guía de arranque: [[Proyectos - Setup y arranque]].
+
+## Cierre 2026-12-19
+
+Verificación final: **BeanFlow no está clonado localmente** (solo existe en GitHub, `main` + `fix/ssr-render-por-peticion`), contradiciendo el checklist de arriba — probablemente se borró la copia local en alguna limpieza anterior. Decisión del usuario: **no re-clonar ni documentar más**; BeanFlow es una idea inmadura que se reconstruirá desde cero con el modelo de negocio cuando madure. Los otros 3 repos (Frunexis, Sconect, StarterCustomeKit) sí quedaron clonados con regla de esquema. Tarjeta cerrada en el tablero con esta salvedad.

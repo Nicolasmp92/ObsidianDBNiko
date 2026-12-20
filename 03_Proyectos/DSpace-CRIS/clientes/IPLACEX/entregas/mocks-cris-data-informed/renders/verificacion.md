@@ -35,3 +35,32 @@ Criterio visual: `scrollWidth == viewport`, cero elementos desbordados visibles,
 Incidencia histórica corregida: las rutas originales `../assets/...` funcionaban al abrir los HTML como archivos locales, pero salían fuera de la raíz del servidor HTTP y devolvían 404. Los activos necesarios fueron copiados dentro de `mockups/assets/` y las referencias quedaron autocontenidas como `assets/...`.
 
 Resultado global: OK — 12/12 vistas superan el control
+## Corrección posterior — navbar sticky real
+
+El usuario detectó que la barra de progreso se perdía al hacer scroll aunque `.site-header` tenía `position: sticky`. Se reprodujo la falla: a `scrollY=500` el header quedaba en `top=-500` en mobile. Causa confirmada: el elemento sticky estaba dentro de `#site-chrome`, cuyo alto terminaba en el propio header; CSS sticky queda limitado por ese contenedor padre.
+
+Cambio acotado:
+
+- la franja utility quedó fuera de `#site-chrome` para que pueda desplazarse y desaparecer;
+- `#site-chrome` pasó a ser el contenedor sticky directo bajo `body`;
+- `.site-header` quedó como contenido relativo dentro de ese shell sticky.
+
+Auditoría posterior sobre las 6 vistas, mobile 390 px y desktop 1366 px, con `scrollY=1800`:
+
+- 12/12 vistas con header visible en `top=0`;
+- 12/12 con barra de progreso bajo el header;
+- franja utility fuera de pantalla después del scroll en desktop;
+- 0 overflow horizontal;
+- 0 errores de consola.
+
+Evidencia visual: `control-sticky-scroll-mobile.png` y `control-sticky-scroll-desktop.png`.
+
+## Utility strip persistente compacta
+
+Se implementó la decisión del usuario de mantener los accesos institucionales visibles junto al navbar superior. Verificación sobre `index.html` servido por HTTP:
+
+- desktop 1366 px: utility visible en `top=0`, header bajo ella, ambos permanecen tras `scrollY=1800`; altura total del chrome aproximada 107,7 px;
+- mobile 390 px: utility strip oculta como franja, pero los 5 accesos aparecen dentro del menú hamburguesa;
+- cero overflow horizontal y cero errores de consola en la comprobación.
+
+Evidencia: `control-utility-sticky-desktop.png` y `control-utility-menu-mobile.png`.

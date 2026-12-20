@@ -21,3 +21,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-10-24 | Cierre: namp.cl + kpp.namp.cl en producción; SSH PC casa; backups cron | Estado - Infraestructura NAMP.md |
 | 2026-11-05 | Post de lanzamiento Instagram 1080×1080 (HTML→PNG Chrome headless) — quedó en rama `dev` con datos placeholder, regenerar desde `main` con contacto@namp.cl | `30bc575` en `namp-ingenieria` rama `dev`; `instagram/` |
 | 2026-12-14 | Post-03 KPP actualizado: captura POS fresca (demo-kpp.namp.cl), precio $19.990/mes sin IVA, caption y roadmap sincronizados | `02_Outputs/NAMP/2026-11-06-media-kit-instagram/` |
+| 2026-12-20 | Portafolio rediseñado con pills semáforo, filtros por estado, KPP destacada y Sconect como app móvil; deploy manual verificado en producción | commit `915f3bd` en `namp-ingenieria`; `https://namp.cl/portfolio` 200 |

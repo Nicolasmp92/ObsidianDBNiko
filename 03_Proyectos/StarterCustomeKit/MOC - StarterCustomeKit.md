@@ -38,15 +38,9 @@ Kit base para arrancar proyectos rápido. Repo: `~/Escritorio/Desarrollo/Starter
 - [x] [[STK - 5. Pulido de Infraestructura de Tests (Prioridad Continua)]] ✅ 2026-05-11
 - [x] [[SCK-6 Dominio de Auditoría & Logs]] ✅ 2026-05-11
 
-## 🚧 En proceso
+## 🪦 Línea Laravel muerta (archivada)
 
-- [ ] [[SCK-7 UI Feedback & Notificaciones (Prioridad Media)]]
-
-## 📋 Pendientes
-
-- [ ] [[SCK-8 Media Management (Gestión de Archivos) (Prioridad Media)]]
-- [ ] [[SCK-9 Panel de Super Admin (Control Central) (Prioridad Media)]]
-- [ ] [[SCK-10 Instalador & DX (Developer Experience) (Prioridad Baja)]]
+SCK-7 a SCK-10 pertenecían al roadmap del kit v1 en Laravel, que murió en la migración al stack v2 Angular/Spring. Notas movidas a `99_Archivados/SCK-Laravel-legacy/` (2026-12-19). Cualquier necesidad equivalente (feedback UI, media, super admin, instalador) se reevalúa desde cero en el stack nuevo.
 
 ## 📚 Bitácora de setup (archivo)
 

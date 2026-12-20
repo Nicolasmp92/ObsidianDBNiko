@@ -1,21 +1,23 @@
 ---
 tipo: pipeline-ideas
-actualizado: 2026-11-26
+actualizado: 2026-12-19
 kanban-plugin: board
 ---
 
 ## Pendientes
 
-- [ ] [[OPS - Auditoria y limpieza carpeta Desarrollo]] — inventario y limpieza futura de `Desktop/Desarrollo`; criterio inicial: repos existentes en GitHub = vigentes/no tocar
-- [ ] [[SCK-8 Media Management (Gestión de Archivos) (Prioridad Media)]]
-- [ ] [[SCK-9 Panel de Super Admin (Control Central) (Prioridad Media)]]
-- [ ] [[SCK-10 Instalador & DX (Developer Experience) (Prioridad Baja)]]
-- [ ] [[GYM Paso 6 - Modo Entrenamiento Activo y Pausa]]
-- [ ] [[GYM Paso 7 - Temporizador de Descanso Inteligente]]
-- [ ] [[KPP - Hosting y despliegue para pruebas]] ⏫ @{2026-10-09} #urgente
-- [ ] [[OPS - Clonar repos y documentar esquemas BD]]
-- [ ] [[MYK - Roadmap]] — Myk: IA local en este equipo; fase 0 fundamentos (wiki IA), fase 1 arreglar driver NVIDIA + runtime
-- [ ] [[EDT - Roadmap y fases]] — Editora: BD PostgreSQL, citation absoluta, panel de ajustes, fase 2 convocatorias
+- [ ] [[ROADMAP-DISENO-CRIS]] ⏫ — **[IPLACEX]** Fase 1 tema Angular DSpace-CRIS real — próximo paso técnico declarado; mockups aprobados (sticky, utility strip), repos al día
+- [ ] [[MOC - IPLACEX]] — **[IPLACEX]** Seguimiento comercial Paula Vega — cotización 2026-003 ($7,8M) enviada 10-dic, "quedo atenta"; si no hay noticias contactar por WhatsApp entre 12-15 enero 2027, no antes @{2027-01-12}
+- [ ] **[IPLACEX]** Confirmar estado de envío de cotizaciones portal/bibliografías — PDFs del 16-dic en `02_Outputs/Bibliografias-IPLACEX/2026-12-16-cotizacion/` (incluye 2026-004) sin registro de envío en bitácora
+- [ ] [[ROADMAP-DEPLOY-VPS]] — **[IPLACEX]** Fases restantes deploy VPS — rollback probado, copia externa de backups, política SMTP, endurecimiento final; demo ya opera en demo-iplacex.namp.cl
+
+- [ ] [[MP - Automatización redes sociales]] — **[MP]** Definir alcance con cliente: contenido, frecuencia, herramienta (n8n?) — potencial nuevo servicio cobrable
+
+- [ ] [[EDT - Roadmap y fases]] — **[EDITORA-UOH]** BD PostgreSQL, citation absoluta, panel de ajustes, fase 2 convocatorias — incluye madurar prototipo bibliografías (admin CRUD, tildes) como activo para IPLACEX
+
+- [ ] [[MOC - Tierrafertil]] — **[TF]** cliente potencial rescatable: verificar si el restaurant sigue operando y contacto actual; material consolidado en raíz de Desarrollo tras limpieza
+
+- [ ] [[KPP - Hosting y despliegue para pruebas]] ⏫ @{2026-10-09} #urgente — **[KPP]**
 - [ ] [[KPP - Clientes y cuenta corriente (fiado)]]
 - [ ] [[KPP - Lotes y fechas de vencimiento]]
 - [ ] [[KPP - Proveedores y órdenes de compra]]
@@ -36,11 +38,19 @@ kanban-plugin: board
 - [ ] [[KPP - Pagos online integrados]]
 - [ ] [[KPP - Integración WhatsApp Business]]
 
+- [ ] [[OPS - Auditoria y limpieza carpeta Desarrollo]] — **[OPS]** inventario y limpieza futura de `Desktop/Desarrollo`; criterio inicial: repos existentes en GitHub = vigentes/no tocar
+
+- [ ] [[MYK - Roadmap]] — **[MYK]** IA local en este equipo; fase 0 fundamentos (wiki IA), fase 1 arreglar driver NVIDIA + runtime
+
+- [ ] [[GH - Modernizar perfil GitHub]] — **[MARCA]** reescribir README del perfil con posicionamiento real (stack actual, clientes, NAMP); re-clonar limpio primero — local mal configurado
+
+- [ ] [[GYM Paso 6 - Modo Entrenamiento Activo y Pausa]] — **[GYM]** personal, sin retorno económico
+- [ ] [[GYM Paso 7 - Temporizador de Descanso Inteligente]] — **[GYM]**
+
 
 ## En proceso
 
-- [ ] [[SCK-7 UI Feedback & Notificaciones (Prioridad Media)]]
-- [ ] [[MP - segunda reunion Refactors]]
+- [ ] [[MP - Soporte continuo]]
 
 
 ## En Aprobacion
@@ -55,6 +65,8 @@ kanban-plugin: board
 
 
 ## Finalizadas
+
+- [x] [[OPS - Clonar repos y documentar esquemas BD]] ✅ 2026-12-19 — cerrada sin BeanFlow: idea inmadura, se reconstruirá desde cero con el modelo de negocio (decisión usuario)
 
 - [x] [[KPP - Caja, medios de pago y arqueo]] ✅ 2026-10-09 — merge `feat/caja-medios-pago` → main (fbc1103)
 - [x] [[KPP - Venta de alimentos a granel]] ✅ 2026-10-09 — merge `feat/venta-a-granel` → main (ac67372)

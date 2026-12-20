@@ -217,3 +217,23 @@ No se reescribe esa bitácora; este expediente parte como continuación.
 - **HECHO** — Actualizado `dspace-cris-iplacex/.devin/rules/cris-frontend-baseline.md` y commiteado localmente en `2c566fe docs(reglas): exigir navbar sticky para progreso scroll` (ahead 2, sin push).
 - **HECHO** — Actualizado `sck/.devin/rules/frontend-standards.md` para otros proyectos y commiteado localmente en `d9c5341 docs(frontend): exigir navbar sticky permanente` (ahead 2, sin push).
 - **HECHO** — Se reforzó la misma exigencia en `ROADMAP-DISENO-CRIS.md` y en el README del mockup. El mockup ya implementa `.site-header{position:sticky;top:0}` y la barra de progreso dentro del header.
+
+## 2026-12-18 — Corrección real del navbar sticky en el mockup
+
+- **FALLA REPRODUCIDA** — El usuario detectó correctamente que la barra de progreso se perdía al hacer scroll. La verificación anterior solo leyó `position: sticky` computado, sin comprobar permanencia tras scroll profundo. Reproducción mobile 390 px: a `scrollY=500`, `.site-header` quedaba en `top=-500`, fuera de pantalla.
+- **CAUSA CONFIRMADA** — `.site-header` era sticky dentro de `#site-chrome`, pero `#site-chrome` terminaba en el propio header; CSS sticky queda limitado por su contenedor padre. Hipótesis validada instrumentalmente: al trasladar sticky al contenedor directo bajo `body`, el header permaneció en `top=0` con `scrollY=1200`.
+- **CORRECCIÓN ACOTADA** — La franja utility quedó insertada fuera de `#site-chrome`; `#site-chrome` pasó a ser el contenedor sticky directo bajo `body`; `.site-header` quedó relativo dentro del shell. Archivos: `mockups/layout.js` y `mockups/styles.css`.
+- **VERIFICADO** — Auditoría de las 6 vistas en mobile 390 px y desktop 1366 px con `scrollY=1800`: 12/12 header visible en `top=0`, 12/12 sin overflow horizontal, 0 errores de consola; la franja utility desaparece correctamente tras el scroll en desktop. Evidencia: `renders/control-sticky-scroll-mobile.png`, `renders/control-sticky-scroll-desktop.png`; reporte actualizado en `renders/verificacion.md`.
+- **HECHO** — La precisión técnica quedó incorporada al estándar transversal `sck/.devin/rules/frontend-standards.md` y a la regla CRIS `dspace-cris-iplacex/.devin/rules/cris-frontend-baseline.md`. Commits locales: `sck` `0b8415f docs(frontend): precisar implementación del navbar sticky`; CRIS `e74d17d docs(reglas): precisar contenedor sticky y verificación real`. Ambos repos quedan ahead 3, sin push.
+
+## 2026-12-18 — Cierre de sesión: utility strip persistente aprobada e implementada
+
+- **DECISIÓN** — El usuario aprobó la opción 1 del análisis: mantener los accesos institucionales (`Cursos Gratuitos`, `Blog`, `Pagos Online`, `Estudiantes`, `Titulados`) persistentes junto al navbar superior, en formato compacto. Se descartó la barra inferior por colisión conceptual y visual con accesibilidad/scroll-top.
+- **HECHO** — La utility strip quedó dentro del contenedor sticky `#site-chrome` en desktop. En mobile sigue oculta como franja, pero los cinco accesos quedaron incorporados dentro del menú hamburguesa.
+- **VERIFICADO** — Desktop 1366 px: chrome completo permanece en `top=0` tras `scrollY=1800`; utility visible, header visible, progreso visible. Mobile 390 px: header sticky permanece, menú abre y muestra los 5 accesos. Sin overflow horizontal ni errores de consola en la comprobación. Evidencia: `control-utility-sticky-desktop.png`, `control-utility-menu-mobile.png`.
+- **PENDIENTE** — No se hizo push de los repos ni versión/commit del vault Obsidian. La Fase 1 real del tema Angular DSpace-CRIS sigue como próximo paso.
+
+## 2026-12-18 — Push final de reglas/estándares
+
+- **HECHO** — Push autorizado y ejecutado. `dspace-cris-iplacex` quedó sincronizado con `origin/main` hasta `e74d17d` (3 commits de reglas CRIS/sticky). `sck` quedó sincronizado con `origin/main` hasta `0b8415f` (3 commits de estándares frontend/chrome móvil/sticky). Ambos working trees quedaron limpios.
+- **PENDIENTE** — Vault Obsidian sigue sin versionado masivo de artefactos/binarios; próxima sesión puede partir directamente con Fase 1 del tema Angular real DSpace-CRIS.

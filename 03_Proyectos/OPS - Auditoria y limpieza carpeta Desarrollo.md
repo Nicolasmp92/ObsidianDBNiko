@@ -1,6 +1,6 @@
 ---
 tipo: plan
-actualizado: 2026-12-09
+actualizado: 2026-12-19
 tags: [desarrollo, auditoria, limpieza, pendiente]
 ---
 
@@ -123,3 +123,33 @@ Cuando se retome:
 - `NYEinformatica` apunta al mismo remote que `namp-ingenieria`; puede estar mal configurado o ser una copia derivada.
 - `Nicolasmp92/SConect` y `Nicolasmp92/sconect` pueden resolverse como el mismo repo por insensibilidad de mayúsculas/minúsculas en GitHub.
 - El tamaño observado excluyó dependencias como `.git`, `node_modules`, `.angular`, `dist`, `build`, `vendor` y `bower_components`; el uso real en disco puede ser mayor.
+
+## Ejecución 2026-12-19 — primera tanda aplicada
+
+Decisiones del usuario aplicadas:
+
+- **tierrafertil RESCATADO** — consolidado en `Desarrollo/tierrafertil/` con 3 versiones (web estática git, app PHP legacy, backup sitio live). Reclasificado como cliente potencial vía modernización → ver [[MOC - Tierrafertil]].
+- **ELIMINADO definitivo**: resto de `varios/` (~1,1 GB de plantillas/templates/videos tutorial 2005-2019), `Portafolio/chilean` (cliente nació y murió), `Portafolio/sistematurnos`, `Portafolio/Proyectos Personales` (respaldo duplicado del portafolio, incl. ~628 MB de MP4s AJAX), `Portafolio/pruebas` (vault pre-IA mutado), `Portafolio/SConect` (versión vieja; sus 4 commits sin push respaldados en bundle en `Desktop/_respaldos-limpieza-desarrollo/SConect-portafolio-2024-2025.bundle` antes de borrar).
+- **CONSERVADO en Portafolio/**: `Colegio-Angeles` (vigente, empresa amigo B&A), `consuinfdesign` (primera namp.cl, valor histórico), `Manos de Ohiggins` (proyecto de título), `Nicolasmp92` (config perfil GitHub), `Nicolasmp92.github.io` (portafolio vigente).
+- **Manos de Ohiggins** también existía dentro de varios — copias idénticas salvo metadata macOS; sobrevive la de Portafolio.
+- Incidencia técnica: `Portafolio/tierrafertil/.git` resistía el move (permisos Windows); resuelto con robocopy + borrado, repo verificado intacto con su cambio sin commit preservado.
+
+Pendiente de decisión (no preguntado aún): `Portafolio/cafe` (antecesor de BeanFlow, remote Ferluzi/cafe, 3 archivos sin commit), `Portafolio/Ccomercio` (antecesor de Sconect, 1 archivo sin commit), `Portafolio/auth-utils`. El usuario los mencionó como equivalencias pero no ordenó eliminarlos.
+
+## Ejecución 2026-12-19 (2ª tanda) — resto de Portafolio resuelto
+
+- **ELIMINADO**: `consuinfdesign` (era solo nostalgia — usuario), `Ccomercio`, `Manos de Ohiggins` (el usuario decidió que también se va, pese a ser su proyecto de título), `cafe`, `auth-utils`. Resguardos en bundle antes de borrar: `cafe` (tenía commits sin push + `libreria/` y `ms-seguridad-util/` sin trackear) y `Ccomercio` (README modificado) en `Desktop/_respaldos-limpieza-desarrollo/`.
+- **Nicolasmp92 MOVIDO a raíz de Desarrollo** — confirmado como el home del perfil GitHub (`Nicolasmp92/Nicolasmp92` existe en GitHub). README local ≈ idéntico al live (solo CRLF). Copia local mal configurada (remote apunta a Ccomercio, master sin commits) — recomendado re-clonar. Tarea de modernización creada: [[GH - Modernizar perfil GitHub]].
+- **Portafolio/ queda casi vacío**: solo `Colegio-Angeles` (vigente B&A), `Nicolasmp92.github.io` (portafolio vigente) — evaluar en próxima tanda si la carpeta contenedora desaparece.
+
+## Ejecución 2026-12-19 (3ª tanda) — Portafolio/ desaparece
+
+- `Colegio-Angeles` (vigente B&A) subido a raíz de Desarrollo.
+- El duplicado viejo de `Nicolasmp92.github.io` dentro de Portafolio tenía 25 archivos modificados sin commit de enero 2025 (rediseño de componentes Angular) — respaldados como commit WIP en `portafolio-web-duplicado-wip.bundle` antes de borrar; la copia vigente (raíz, nov-2026) sigue intacta. `Portafolio/` eliminado. **La carpeta deja de existir.**
+- Estado final de Desarrollo: solo proyectos vigentes/clasificados — B&A, Colegio-Angeles, Frunexis, MP, NYEinformatica (pendiente evaluación), Nicolasmp92, Nicolasmp92.github.io, dspace-cris-iplacex, dspace-cris-kit, editora, gym, kaipetpoint, namp-ingenieria, recos, sck, sconect, tierrafertil.
+- Pendiente siguiente tanda: B&A (duplicados anidados detectados en la auditoría inicial) y NYEinformatica (apunta al mismo remote que namp-ingenieria).
+
+## Ejecución 2026-12-19 (4ª tanda) — Colegio-Angeles consolidado en B&A
+
+- El usuario aclaró que Colegio-Angeles es de la empresa de su amigo (**B&A**), no proyecto propio. Existían dos copias: la de raíz/post-Portafolio (commit jul-2024, limpia) y `B&A/proyectos/Colegio-Angeles` (commit mar-2024, 330 "cambios" que eran puro caché `.angular/` + duplicado anidado vacío). Rescatado `WEB - HOME .pdf` (único archivo exclusivo de la copia vieja, material de diseño) y eliminada la copia vieja. La copia nueva quedó movida a `B&A/proyectos/Colegio-Angeles` — git verificado intacto en `60232ab`. Mismo workaround robocopy por permisos de `.git` en Windows.
+- Además: pull a `Nicolasmp92.github.io` raíz — `main` ya estaba al día (último commit 26-nov); solo se actualizó la referencia remota de `gh-pages`.

@@ -1,7 +1,8 @@
 const page=document.body.dataset.page||'';
+const utility=`
+<div class="utility-strip"><div class="container"><a href="#">Cursos Gratuitos</a><a href="#">Blog</a><a href="#">Pagos Online</a><a href="#">Estudiantes</a><a href="#">Titulados</a></div></div>`;
 const header=`
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<div class="utility-strip"><div class="container"><a href="#">Cursos Gratuitos</a><a href="#">Blog</a><a href="#">Pagos Online</a><a href="#">Estudiantes</a><a href="#">Titulados</a></div></div>
 <header class="site-header"><div class="container">
 <a class="brand" href="index.html" aria-label="CRIS IPLACEX"><img src="assets/logo-iplacex-blanco.svg" alt="IPLACEX"><span class="cris-mark">CRIS</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Abrir menú de navegación">
@@ -15,6 +16,10 @@ const header=`
 <a data-nav="per" href="persona-monica-stambuk.html">Personas</a>
 <a data-nav="org" href="unidad-ciied.html">Unidades</a>
 <a class="cta" href="explorar.html">Buscar evidencia</a>
+<div class="nav-utility" aria-label="Accesos institucionales IPLACEX">
+<span>Accesos IPLACEX</span>
+<a href="#">Cursos Gratuitos</a><a href="#">Blog</a><a href="#">Pagos Online</a><a href="#">Estudiantes</a><a href="#">Titulados</a>
+</div>
 </nav></div><div class="scroll-progress" aria-hidden="true"><span></span></div></header>`;
 const footer=`
 <footer class="site-footer"><div class="container footer-grid">
@@ -44,7 +49,8 @@ const floating=`
 </section>
 </div>
 <button class="scroll-top" type="button" aria-label="Volver arriba" title="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5 5.7 11.8a1 1 0 0 0 1.4 1.4l3.9-3.9V19a1 1 0 1 0 2 0V9.3l3.9 3.9a1 1 0 0 0 1.4-1.4L12 5.5Z"/></svg></button>`;
-document.getElementById('site-chrome').innerHTML=header;
+const siteChrome=document.getElementById('site-chrome');
+siteChrome.innerHTML=utility+header;
 document.getElementById('site-footer').innerHTML=footer;
 document.body.insertAdjacentHTML('beforeend',floating);
 document.querySelectorAll(`[data-nav="${page}"]`).forEach(a=>a.classList.add('active'));

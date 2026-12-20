@@ -19,6 +19,8 @@ Sitio web corporativo para empresa familiar de ingeniería y construcción.
 ## 📄 Notas
 
 - [[MP - Requerimientos]] — requerimientos por sección (logo, hero, servicios, quiénes somos). **Estado: En proceso.**
+- [[MP - Soporte continuo]] — línea de soporte permanente post-entrega (fix reCAPTCHA, catálogo, mejoras menores)
+- [[MP - Automatización redes sociales]] — automatizar publicaciones; alcance por definir con el cliente
 
 ## 🎯 Pendientes destacados (de Requerimientos)
 
