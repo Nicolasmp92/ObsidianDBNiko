@@ -8,7 +8,7 @@ kanban-plugin: board
 
 - [ ] [[ROADMAP-DISENO-CRIS]] ⏫ — **[IPLACEX]** Fase 1 tema Angular DSpace-CRIS real — próximo paso técnico declarado; mockups aprobados (sticky, utility strip), repos al día
 - [ ] [[MOC - IPLACEX]] — **[IPLACEX]** Seguimiento comercial Paula Vega — cotización 2026-003 ($7,8M) enviada 10-dic, "quedo atenta"; si no hay noticias contactar por WhatsApp entre 12-15 enero 2027, no antes @{2027-01-12}
-- [ ] **[IPLACEX]** Presentar cotización 2026-006 "Programa de modernización Biblioteca" en enero — combinada módulos 2+3 (bibliografías $3,1M + portal $2,8M), mocks con datos reales en `03_Proyectos/IPLACEX-Biblioteca/`; reemplaza a 004/005 nunca enviadas @{2027-01-12}
+- [ ] **[IPLACEX]** Presentar cotizaciones 2026-004 (bibliografías $3,1M) y 2026-005 (portal $2,8M) en enero — separadas como pidió Paula, con datos reales y mock demostrable en `03_Proyectos/IPLACEX-Biblioteca/` @{2027-01-12}
 - [ ] [[ROADMAP-DEPLOY-VPS]] — **[IPLACEX]** Fases restantes deploy VPS — rollback probado, copia externa de backups, política SMTP, endurecimiento final; demo ya opera en demo-iplacex.namp.cl
 
 - [ ] [[MP - Automatización redes sociales]] — **[MP]** Definir alcance con cliente: contenido, frecuencia, herramienta (n8n?) — potencial nuevo servicio cobrable

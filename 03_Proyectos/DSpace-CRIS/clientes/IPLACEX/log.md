@@ -246,3 +246,12 @@ No se reescribe esa bitácora; este expediente parte como continuación.
   `03_Proyectos/IPLACEX-Biblioteca/`, con mockups data-informed y corpus
   real de 10.057 registros. Este expediente sigue gobernando la relación
   comercial; la nueva línea comparte cliente y calendario de seguimiento.
+
+## 2026-12-20 — Cotizaciones Biblioteca: separadas, no combinadas
+
+- **HECHO** — Corrección de formato: el usuario confirmó que Paula pidió
+  las piezas por separado. La propuesta combinada 2026-006 se descartó;
+  se regeneraron como **2026-004** (bibliografías curriculares, $3,1M) y
+  **2026-005** (portal a medida, $2,8M) con el análisis del ecosistema
+  real aplicado. Históricos 004/005 del 16-dic eliminados. Detalle y
+  estado vivo en `03_Proyectos/IPLACEX-Biblioteca/log.md`.

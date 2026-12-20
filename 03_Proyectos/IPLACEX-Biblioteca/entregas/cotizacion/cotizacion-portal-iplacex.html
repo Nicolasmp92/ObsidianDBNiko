@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cotización institucional — Portal de Biblioteca IPLACEX</title>
+<style>
+:root{--carbon:#0a0a0b;--surface:#141416;--border-dark:#2a2a2e;--gold:#d4af37;--gold-soft:#f5edcf;--emerald:#10b981;--emerald-soft:#e8f7f1;--ink:#18181b;--muted:#52525b;--line:#e2e2e6;--paper:#fff;--wash:#fafafa;--radius:12px}
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#e8e8ea}
+body{color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:9.6pt;line-height:1.48;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{position:relative;width:8.5in;min-height:11in;margin:24px auto;overflow:hidden;background:var(--paper);box-shadow:0 14px 44px rgba(0,0,0,.16);break-after:page}.sheet:last-child{break-after:auto}.content{padding:0 .58in}.page-number{position:absolute;right:.58in;bottom:.25in;color:#8b8b93;font-size:7.8pt;font-weight:600;letter-spacing:.04em}
+.hero{position:relative;overflow:hidden;padding:.42in .58in .35in;color:#f4f4f5;background:radial-gradient(ellipse 330px 190px at 86% 15%,rgba(16,185,129,.16),transparent 68%),radial-gradient(ellipse 280px 180px at 76% 88%,rgba(212,175,55,.13),transparent 70%),var(--carbon);border-bottom:4px solid var(--gold)}
+.hero:after{content:"";position:absolute;right:-58px;top:22px;width:245px;height:245px;border:1px dashed rgba(244,244,245,.17);border-radius:50%;box-shadow:0 0 0 32px rgba(255,255,255,.015),inset 0 0 0 58px rgba(16,185,129,.025);pointer-events:none}
+.hero__top,.hero__brand,.hero__meta,.hero__main,.hero__total{position:relative;z-index:1}.hero__top{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin-bottom:32px}.hero__brand{display:flex;align-items:center;gap:12px}.hero__mark{width:48px;height:48px;flex:0 0 auto}.hero__word{font-size:15pt;font-weight:800;letter-spacing:.01em}.hero__word span{color:var(--gold)}.hero__tagline{margin-top:2px;color:#a1a1aa;font-size:7.8pt;font-weight:500}.hero__meta{min-width:174px;padding:10px 12px;border:1px solid var(--border-dark);border-radius:var(--radius);background:rgba(20,20,22,.76);color:#d4d4d8;font-size:8pt;line-height:1.55}.hero__meta strong{color:#fff;font-size:8.5pt}.hero__meta .valid{color:var(--emerald);font-weight:700}
+.eyebrow{display:flex;align-items:center;gap:8px;color:var(--emerald);font-size:7.8pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}.hero h1{max-width:620px;margin-top:10px;font-size:24pt;line-height:1.08;letter-spacing:-.035em;font-weight:800}.hero h1 span{color:var(--emerald);margin-left:.1em}.hero__lead{max-width:610px;margin-top:12px;color:#c9c9cf;font-size:10.2pt}.hero__client{margin-top:14px;color:#a1a1aa;font-size:8.8pt}.hero__client strong{color:#f4f4f5}.hero__total{display:inline-flex;align-items:center;gap:14px;margin-top:20px;padding:10px 14px;border:1px solid rgba(212,175,55,.55);border-radius:var(--radius);background:rgba(212,175,55,.08)}.hero__total small{display:block;color:#c9c9cf;font-size:7.5pt;font-weight:500}.hero__total span{color:var(--gold);font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:.08em}.hero__total strong{color:#fff;font-size:16pt;letter-spacing:-.02em}
+.section{margin-top:25px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--line)}.section-title{display:flex;align-items:center;gap:10px;color:var(--carbon);font-size:13pt;line-height:1.2;font-weight:800;letter-spacing:-.018em}.section-icon,.tier-icon,.support-icon{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid #e5d493;border-radius:var(--radius);background:var(--gold-soft);color:#9b7416;flex:0 0 auto}.section-icon svg,.tier-icon svg,.support-icon svg{width:20px;height:20px}.section-kicker{color:var(--emerald);font-size:7.7pt;font-weight:800;letter-spacing:.11em;text-transform:uppercase}p{margin-bottom:7px}.lead{max-width:76ch;color:var(--muted)}
+.tiers{display:grid;gap:9px;margin-top:10px}.tier{position:relative;display:grid;grid-template-columns:42px 1fr 46px;gap:12px;align-items:start;min-height:82px;padding:12px 13px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(90deg,#fff,var(--wash))}.tier:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;border-radius:var(--radius) 0 0 var(--radius);background:var(--gold)}.tier:nth-child(2):before{background:var(--emerald)}.tier-icon{width:40px;height:40px}.tier h3{font-size:10.2pt;font-weight:800;color:var(--carbon);margin-bottom:3px}.tier p{color:var(--muted);font-size:8.8pt;line-height:1.46}.tier-index{justify-self:end;color:transparent;-webkit-text-stroke:1px #d5d5da;font-size:25pt;line-height:.95;font-weight:800;letter-spacing:-.02em}
+table{width:100%;border-collapse:collapse}.price-table{overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);font-size:9.1pt}.price-table th{padding:9px 11px;background:var(--carbon);color:#fff;text-align:left;font-size:8pt;font-weight:800;letter-spacing:.05em;text-transform:uppercase}.price-table th:last-child,.price-table td:last-child{text-align:right}.price-table td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}.price-table tr:last-child td{border-bottom:0}.price{white-space:nowrap;font-weight:800;color:var(--carbon)}.price-table .support-row td{background:var(--emerald-soft)}.price-table .subtotal td{background:#f4f4f5;font-weight:700}.price-table .grand td{background:var(--carbon);color:#fff;font-size:10pt;font-weight:800}.price-table .grand .price{color:var(--gold);font-size:12pt}.fineprint{margin-top:8px;color:var(--muted);font-size:8pt}
+.check-grid{display:grid;gap:8px;margin-top:10px}.check-item{display:grid;grid-template-columns:28px 1fr;gap:9px;align-items:start;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius);background:var(--wash)}.check-dot{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--emerald-soft);color:#047857;border:1px solid #bce8d6}.check-dot svg{width:15px;height:15px}.check-item strong{display:block;font-size:9pt;margin-bottom:1px}.check-item span{color:var(--muted);font-size:8.5pt}.conditions{margin-top:10px;border-left:3px solid var(--gold);padding-left:14px}.conditions li{margin:0 0 8px 15px;padding-left:2px;color:var(--muted);font-size:8.9pt}.conditions li::marker{color:var(--gold)}.note{margin-top:14px;padding:12px 14px;border:1px solid #e5d493;border-left:4px solid var(--gold);border-radius:var(--radius);background:#fffaf0;color:#5b4a18;font-size:8.6pt}
+.contact-band{position:absolute;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px;padding:14px .58in 26px;color:#f4f4f5;background:var(--carbon);border-top:3px solid var(--gold)}.contact-brand{display:flex;align-items:center;gap:9px;font-weight:800}.contact-brand svg{width:32px;height:32px}.contact-brand span{color:var(--gold)}.contact-items{display:flex;align-items:center;gap:16px;color:#c9c9cf;font-size:8pt}.contact-item{display:inline-flex;align-items:center;gap:5px}.contact-item svg{width:14px;height:14px;color:var(--emerald)}
+@media print{html,body{background:#fff}.sheet{margin:0;box-shadow:none}}
+@media screen and (max-width:900px){.sheet{width:100%;min-height:auto;margin:0}}
+</style>
+</head>
+<body>
+<!-- PÁGINA 1: portada + diagnóstico + etapas -->
+<section class="sheet">
+  <div class="hero">
+    <div class="hero__top">
+      <div class="hero__brand">
+        <svg class="hero__mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#d4af37" stroke-width="1.4" stroke-dasharray="4 3"/><circle cx="24" cy="24" r="13" fill="none" stroke="#10b981" stroke-width="1.2" opacity=".55"/><text x="24" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#f4f4f5" font-family="Inter,system-ui">N</text></svg>
+        <div><div class="hero__word">NAMP <span>Ingeniería</span></div><div class="hero__tagline">Ingeniería de software a medida · Rancagua, Chile</div></div>
+      </div>
+      <div class="hero__meta"><strong>COTIZACIÓN N° 2026-005</strong><br>Fecha: 20 de diciembre de 2026<br><span class="valid">Válida por 30 días</span></div>
+    </div>
+    <div class="hero__main">
+      <div class="eyebrow">Propuesta institucional</div>
+      <h1>Portal de<br><span>Biblioteca Digital</span></h1>
+      <p class="hero__lead">Reemplazo del sitio web de Biblioteca IPLACEX por una plataforma a medida: más rápida, más segura por arquitectura y administrable por el equipo de Biblioteca sin depender de un desarrollador.</p>
+      <p class="hero__client">Cliente: <strong>IPLACEX</strong> · Contacto: <strong>Paula Vega, SubDirectora de Biblioteca</strong> · pvega@iplacex.cl</p>
+      <div class="hero__total"><div><small>Total primer año</small><span>implementación + soporte 12 meses</span></div><strong>$ 2.800.000</strong></div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="section">
+      <div class="section-head"><div class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>1 · Objetivo y alcance<div class="section-kicker">Diagnóstico incluido</div></div></div>
+      <p class="lead">El portal actual funciona sobre WordPress y muestra desgaste verificado: contadores de “Biblioteca en cifras” sin datos, los ocho enlaces de “Bibliografías por Escuela” vacíos y una estructura que ya no representa el servicio real. El contenido vivo —noticias, tutoriales, colección— se conserva; lo que pide renovación es la base completa. La propuesta reemplaza el sitio por una aplicación a medida con el buscador federado como acceso principal, tal como los usuarios ya lo conocen.</p>
+    </div>
+    <div class="section">
+      <div class="section-head"><div class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="m2 13 10 5 10-5"/></svg></span>2 · Etapas y entregables<div class="section-kicker">Secuencia de implementación</div></div></div>
+      <div class="tiers">
+        <div class="tier"><span class="tier-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><div><h3>Etapa 1 · Sitio público moderno</h3><p>Portada y navegación rediseñadas con criterio de usabilidad bibliotecaria · Buscador federado integrado como acceso principal · Secciones de colección suscrita, bibliografías por escuela, tutoriales y servicios · Mobile-first con identidad IPLACEX vigente · Corrección de metadatos y títulos para buscadores.</p></div><span class="tier-index">01</span></div>
+        <div class="tier"><span class="tier-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3Z"/></svg></span><div><h3>Etapa 2 · Administración de contenidos</h3><p>Panel web con autenticación para que Biblioteca publique y edite noticias, páginas, eventos y documentos sin depender de un desarrollador · Editor simple con vista previa · Registro de cambios y usuarios con roles.</p></div><span class="tier-index">02</span></div>
+        <div class="tier"><span class="tier-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span><div><h3>Etapa 3 · Migración y producción</h3><p>Migración completa del contenido del WordPress actual sin pérdidas · Evaluación de la infraestructura de hosting como parte del proyecto —no como tarea del cliente— · Dominio existente conservado con HTTPS · Respaldo automático y monitoreo.</p></div><span class="tier-index">03</span></div>
+      </div>
+    </div>
+    <div class="page-number">01 / 03</div>
+</section>
+
+<!-- PÁGINA 2: honorarios + frontera -->
+<section class="sheet">
+  <div class="content" style="padding-top:.5in">
+    <div class="section" style="margin-top:0">
+      <div class="section-head"><div class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>3 · Honorarios<div class="section-kicker">CLP</div></div></div>
+      <table class="price-table">
+        <tr><th>Concepto</th><th>Monto</th></tr>
+        <tr><td>Etapa 1 · Sitio público moderno</td><td class="price">$ 1.200.000</td></tr>
+        <tr><td>Etapa 2 · Administración de contenidos</td><td class="price">$ 600.000</td></tr>
+        <tr><td>Etapa 3 · Migración y producción</td><td class="price">$ 400.000</td></tr>
+        <tr class="support-row"><td>Soporte, mantención y evolución durante el primer año<br><small>Primeros 6 meses incluidos sin costo · meses 7 a 12 a $100.000 mensuales</small></td><td class="price">$ 600.000</td></tr>
+        <tr class="subtotal"><td>Subtotal implementación (etapas 1–3)</td><td class="price">$ 2.200.000</td></tr>
+        <tr class="grand"><td>Total presupuesto primer año</td><td class="price">$ 2.800.000</td></tr>
+      </table>
+      <p class="fineprint">Los valores corresponden a honorarios de desarrollo, implementación y soporte. No incluyen costos de infraestructura del cliente (hosting, dominio o servicios de terceros). El hosting actual se evalúa como parte del proyecto y se informa si conviene migrar.</p>
+      <div class="note"><strong>Por qué plataforma a medida:</strong> WordPress concentra el mayor volumen de ataques automatizados de la web y cada plugin es una puerta potencial. Una aplicación a medida no expone wp-admin ni vulnerabilidades conocidas, entrega páginas ligeras renderizadas en servidor y elimina el lastre de temas y plugins heredados. Si la institución prefiere renovar el WordPress actual en vez de reemplazarlo, existe una alternativa acotada disponible a solicitud.</div>
+    </div>
+    <div class="section">
+      <div class="section-head"><div class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-5"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></span>4 · Frontera de integración<div class="section-kicker">Alcance explícito</div></div></div>
+      <p class="lead">Los sistemas de terceros que hoy operan en la institución se integran por enlaces y navegación; su licenciamiento, operación y soporte no forman parte de esta propuesta:</p>
+      <div class="check-grid">
+        <div class="check-item"><span class="check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></span><div><strong>Catálogo Koha y sistema de bibliografías</strong><span>El catálogo institucional se enlaza como hoy; su administración sigue siendo de la institución o su proveedor actual.</span></div></div>
+        <div class="check-item"><span class="check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></span><div><strong>Bases de datos suscritas</strong><span>Muse, EBSCO, Digitalia, e-Libro, ONDAC y demás plataformas contratadas. El nuevo portal las enlaza como hoy; las suscripciones las mantiene IPLACEX.</span></div></div>
+        <div class="check-item"><span class="check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></span><div><strong>Aula virtual y servicios institucionales</strong><span>Enlaces preservados tal como existen hoy en el portal.</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="page-number">02 / 03</div>
+</section>
+
+<!-- PÁGINA 3: insumos + condiciones -->
+<section class="sheet">
+  <div class="content" style="padding-top:.5in">
+    <div class="section" style="margin-top:0">
+      <div class="section-head"><div class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-5"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></span>5 · Qué necesitamos de IPLACEX<div class="section-kicker">Insumos del cliente</div></div></div>
+      <div class="check-grid">
+        <div class="check-item"><span class="check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></span><div><strong>Acceso administrativo al WordPress y hosting actuales</strong><span>Usuario administrador del panel y acceso al hosting — necesario para evaluar el estado real y migrar el contenido completo.</span></div></div>
+        <div class="check-item"><span class="check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></span><div><strong>Identidad gráfica oficial</strong><span>Logo en alta resolución y paleta o manual de marca vigente — la misma utilizada en el proyecto del repositorio puede ser suficiente.</span></div></div>
+        <div class="check-item"><span class="check-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></span><div><strong>Responsable de Biblioteca</strong><span>Persona del equipo designada para validar avances y operar el panel de administración tras la capacitación.</span></div></div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-head"><div class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6"/></svg></span>6 · Condiciones<div class="section-kicker">Marco comercial</div></div></div>
+      <ul class="conditions">
+        <li>Forma de pago por etapa de implementación: 50% al inicio y 50% contra entrega verificada.</li>
+        <li>Los valores corresponden a honorarios brutos de profesional independiente; se emitirá boleta de honorarios y el cliente efectuará la retención que establece la ley al momento del pago.</li>
+        <li>El soporte se inicia con la entrada en producción: los primeros 6 meses están incluidos sin costo; desde el mes 7 se cobra $100.000 mensuales hasta completar el primer año. Desde el segundo año, el soporte se renueva por acuerdo comercial.</li>
+        <li>Plazo estimado: 3–4 semanas desde la recepción de insumos y accesos.</li>
+        <li>El soporte no incluye rediseño completo, desarrollo de nuevos módulos ni cargas masivas adicionales; esos trabajos se cotizan por separado.</li>
+        <li>Inicio estimado: enero 2027, a convenir con IPLACEX.</li>
+      </ul>
+    </div>
+  </div>
+  <footer class="contact-band">
+    <div class="contact-brand">
+      <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="none" stroke="#d4af37" stroke-width="1.4" stroke-dasharray="4 3"/><text x="24" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#f4f4f5" font-family="Inter,system-ui">N</text></svg>
+      <div>NAMP <span>Ingeniería</span><br><small style="color:#a1a1aa;font-weight:500">Diseñado y construido a mano, sin plantillas.</small></div>
+    </div>
+    <div class="contact-items">
+      <span class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contacto@namp.cl</span>
+      <span class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>+56 9 6397 8090</span>
+      <span class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>Rancagua, Chile</span>
+    </div>
+  </footer>
+  <div class="page-number">03 / 03</div>
+</section>
+
+</body>
+</html>

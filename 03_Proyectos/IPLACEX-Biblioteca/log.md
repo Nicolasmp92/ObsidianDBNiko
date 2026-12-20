@@ -62,3 +62,29 @@ IPLACEX — Paula Vega (pvega@iplacex.cl). Relación comercial madre:
   (define el encuadre del documento al presentar).
 - **PENDIENTE** — Los documentos históricos 2026-004/005 se conservan en
   `02_Outputs/Bibliografias-IPLACEX/2026-12-16-cotizacion/` como referencia.
+
+## 2026-12-20 — Cotizaciones separadas regeneradas (segundo intento)
+
+- **DECISIÓN** — Por instrucción del usuario se descarta el formato de
+  programa combinado (2026-006) y se vuelve a cotizaciones separadas, tal
+  como Paula las pidió en la conversación. Se eliminaron los históricos
+  de `02_Outputs/Bibliografias-IPLACEX/` (borradores 004/005 del 16-dic,
+  nunca enviados) y el snapshot del programa 2026-006.
+- **HECHO** — Dos cotizaciones nuevas, mismas numeraciones pero contenido
+  regenerado con el análisis del ecosistema real:
+  - **2026-004** "Sistema de bibliografías curriculares" — $3.100.000
+    primer año (etapas $2,5M + soporte $600k). Alcance actualizado:
+    dimensión bimestre, enlaces Koha/e-books, migración de los 10.057
+    registros verificados, nota del prototipo funcional existente.
+  - **2026-005** "Portal de Biblioteca Digital" — $2.800.000 primer año
+    (plataforma a medida $2,2M + soporte $600k). Diagnóstico con decay
+    verificado (contadores sin datos, 8 enlaces de escuelas vacíos).
+    Opción renovación WordPress mencionada solo como alternativa a
+    solicitud.
+- **HECHO** — Fuentes en `entregas/cotizacion/`; snapshots HTML+PDF en
+  `02_Outputs/IPLACEX-Biblioteca/2026-12-20-cotizaciones/`. PDFs
+  verificados con pypdf: 3 páginas cada uno, todos los montos presentes,
+  cero residuos del formato combinado.
+- **PENDIENTE** — Ambas siguen en borrador: presentar en enero 2027 con
+  la respuesta de 2026-003 o en la reunión de seguimiento, idealmente
+  con demo del mock.
