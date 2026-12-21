@@ -271,10 +271,25 @@
         stroke-dashoffset: 0 !important;
       }
     }
-.namp-tail--halo {
-      filter: blur(2.8px);
+.namp-tail--glow {
+      filter: blur(1.9px);
+    }
+
+    .namp-tail--mid {
+      filter: blur(0.9px);
     }
 
     .namp-tail--core {
+      filter: blur(0.4px);
+    }
+
+    .namp-head-core {
+      opacity: 0.9;
       filter: blur(0.7px);
+    }
+
+    .namp-head-orb {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: namp-node-pulse 3s ease-in-out infinite;
     }

@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#0a0a2e;display:grid;place-items:center;min-height:100vh}
+svg{width:840px;height:480px}
+</style></head><body>
+<svg viewBox="0 0 700 400">
+<defs>
+  <radialGradient id="head" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="18%" stop-color="#fff3cf"/>
+    <stop offset="45%" stop-color="#f0cf6e" stop-opacity="0.85"/>
+    <stop offset="78%" stop-color="#d4af37" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tcore" gradientUnits="userSpaceOnUse" x1="185" y1="298" x2="640" y2="42">
+    <stop offset="0%" stop-color="#fff8e0"/>
+    <stop offset="12%" stop-color="#f7dd8e"/>
+    <stop offset="42%" stop-color="#d4af37" stop-opacity="0.55"/>
+    <stop offset="78%" stop-color="#d4af37" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="tmid" gradientUnits="userSpaceOnUse" x1="185" y1="298" x2="600" y2="70">
+    <stop offset="0%" stop-color="#ffe9ad" stop-opacity="0.8"/>
+    <stop offset="40%" stop-color="#d4af37" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="tglow" gradientUnits="userSpaceOnUse" x1="185" y1="298" x2="560" y2="90">
+    <stop offset="0%" stop-color="#f0cf6e" stop-opacity="0.55"/>
+    <stop offset="55%" stop-color="#d4af37" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<!-- estela: 3 capas -->
+<path d="M173 292 L640 42 L197 304 Z" fill="url(#tglow)" style="filter:blur(9px)"/>
+<path d="M176 294 L600 70 L194 302 Z" fill="url(#tmid)" style="filter:blur(3.5px)"/>
+<path d="M179 296 L640 42 L191 300 Z" fill="url(#tcore)" style="filter:blur(1.2px)"/>
+<!-- cabeza: orbe con nucleo incandescente -->
+<circle cx="185" cy="298" r="34" fill="url(#head)"/>
+<ellipse cx="181" cy="301" rx="12" ry="7" fill="#fff" opacity="0.85" style="filter:blur(2.5px)" transform="rotate(-30 181 301)"/>
+</svg></body></html>
