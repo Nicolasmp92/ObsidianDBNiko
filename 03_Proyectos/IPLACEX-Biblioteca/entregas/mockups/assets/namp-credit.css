@@ -271,3 +271,10 @@
         stroke-dashoffset: 0 !important;
       }
     }
+.namp-tail--halo {
+      filter: blur(2.8px);
+    }
+
+    .namp-tail--core {
+      filter: blur(0.7px);
+    }
