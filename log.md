@@ -250,3 +250,9 @@ Ambos PDF regenerados: 3/3 páginas verificado visualmente. Snapshots actualizad
 - Corregidos claims falsos del copy del hub: eliminado "corrige los enlaces y contadores hoy rotos"; nuevo framing "Así podría verse la plataforma de Biblioteca" (visión futura, no rescate)
 - Fallback móvil agregado (1 columna <760px)
 - Verificado en vivo: hub + cris + assets responden 200 en :8377, screenshots correctos
+
+## 2026-12-21 (3) — Echo Dot bloqueada: tutorial + veredicto C78MP8
+
+- **HECHO** — Actualización del vault: pull fast-forward de 27 commits (NAMP sello Mecánica Celeste, mock CRIS, cotizaciones PDF) + fix propio `hooks.v1.json` (ruta absoluta `C:/Users/ferlu/` → relativa, ya pusheado en `e96da75`).
+- **HECHO** — Nueva nota `04_Wiki/Herramientas/Tutorial - arreglar un Echo Dot (Alexa)` con pasos ordenados por capa (reinicio → adaptador → WiFi → reset parcial → factory reset → hardware), tabla de identificación por generación/modelo y combos de reset verificados contra documentación oficial Amazon. Índice de wiki actualizado (faltaban ambas notas de Echo).
+- **DECISIÓN** — Echo Dot del usuario (modelo `C78MP8` = 3ª gen revisión "crumpet", 2019) está en **blacklist de Amazon** (reportada robada/fraudulenta): sin registro posible ni desbloqueo oficial. Verificado contra `echo-dot-assist` y Pinna el 2026-12-21: crumpet es el **único Dot 3 sin exploit público** (unlock existe para RS03QR/D9N29T/C2N6L4, en progreso B7W64E). Opciones reales: vigilar issue #178 de echo-dot-assist, "reshell" (Pi Zero 2W + satélite Home Assistant → Claude) o piezas. Documentado en sección nueva de `Reparar un Amazon Echo (Alexa) con ayuda de Claude`.
