@@ -85,7 +85,7 @@
 
     .namp-orbit-node {
       opacity: 0;
-      fill: #10b981;
+      fill: #c4b5fd;
     }
 
     @supports (offset-path: path('M0 0')) {
@@ -97,7 +97,7 @@
 
       .namp-orbit-node:last-child {
         opacity: 1;
-        filter: drop-shadow(0 0 5px rgba(16, 185, 129, 0.55));
+        filter: drop-shadow(0 0 5px rgba(196, 181, 253, 0.6));
       }
 
       .namp-orbit-node:not(:last-child) {
