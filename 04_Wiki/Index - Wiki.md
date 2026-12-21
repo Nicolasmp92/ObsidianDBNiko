@@ -43,6 +43,8 @@ Bienvenido a tu base de conocimiento de programación. Aquí puedes encontrar to
 - [[Cambiar el idioma en Visual Studio Code]]
 - [[croc - transferir archivos entre equipos]]
 - [[Empaquetado Windows para vender - opciones]]
+- [[Reparar un Amazon Echo (Alexa) con ayuda de Claude]]
+- [[Tutorial - arreglar un Echo Dot (Alexa)]]
 
 ---
 
