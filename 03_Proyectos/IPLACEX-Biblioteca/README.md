@@ -9,9 +9,13 @@ tags: [iplacex, biblioteca, portal, bibliografias, cotizacion]
 # IPLACEX-Biblioteca — plataforma digital de Biblioteca
 
 Segunda línea de trabajo con IPLACEX (la primera es el repositorio
-DSpace-CRIS, módulo 1). Cubre los módulos 2 y 3 del programa de
-modernización: **sistema de bibliografías curriculares** y **portal de
-biblioteca**.
+DSpace-CRIS). Cubre dos piezas del programa de modernización:
+**sistema de bibliografías curriculares** y **portal de biblioteca**.
+
+NOTA DE NOMENCLATURA (decisión usuario 2026-12-21): NO usar "módulos"
+ni números — las piezas tienen nombre y se citan así: **CRIS**,
+**PortalBiblioteca**, **Bibliografías**. La numeración histórica
+módulo 1/2/3 queda descontinuada también en documentación interna.
 
 ## Navegación por necesidad
 
