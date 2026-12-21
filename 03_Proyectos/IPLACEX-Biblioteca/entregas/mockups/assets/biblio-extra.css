@@ -62,3 +62,9 @@
  .biblio-table th,.biblio-table td{padding:.55rem .5rem}
  .mock-tag{display:none}
 }
+
+@keyframes mockGlow{0%,100%{box-shadow:0 0 8px rgba(212,175,55,.45),0 0 18px rgba(212,175,55,.2)}50%{box-shadow:0 0 14px rgba(212,175,55,.75),0 0 30px rgba(212,175,55,.4)}}
+.mock-tag{animation:mockGlow 2.8s ease-in-out infinite}
+.mock-tag:before,.mock-tag:after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;border-radius:50%;background:transparent;box-shadow:-14px 2px 0 0 #ffd97a,10px 4px 0 -1px #ffe9ad,20px -2px 0 -1.5px #d4af37,-22px -4px 0 -1.5px #ffe9ad,4px 6px 0 -1px #ffd97a,-6px -6px 0 -1.5px #d4af37;opacity:0;pointer-events:none;animation:mockPart 2.8s linear infinite}
+.mock-tag:after{animation-delay:1.4s}
+@keyframes mockPart{0%{transform:translate(-50%,-50%) scale(.5);opacity:0}18%{opacity:.95}100%{transform:translate(-50%,-42px) scale(1.05);opacity:0}}
