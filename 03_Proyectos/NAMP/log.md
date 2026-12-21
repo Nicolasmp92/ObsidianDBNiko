@@ -287,3 +287,18 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - **VERIFICACIÓN** — `npm test` 7/7 y `npm run build` OK; `portfolio.css` volvió bajo el budget de 8 kB. Persiste solo el warning preexistente de `home.css` (11.01 kB). Producción `https://namp.cl/portfolio` 200, sin overflow horizontal, colores computados correctos e imágenes KPP/Sconect cargadas.
 - **DEPLOY** — Manual por git bundle porque el webhook Dokploy sigue roto: fetch ff-only en `/etc/dokploy/compose/namp-web-tfw8yk/code` y rebuild `docker compose -p namp-web-tfw8yk up -d --build web`. Contenedor recreado y servicio verificado en producción.
 - **PENDIENTE** — Push del commit `915f3bd` a GitHub no realizado en esta sesión; conviene sincronizar el remoto para que el despliegue no dependa solo del bundle y del clone del VPS.
+
+
+## Sello NAMP — Mecanica Celeste (definicion 2026)
+
+- Pieza canonica: `marca/sello.html` (autocontenida, abre con doble clic).
+- Decisiones aprobadas: N variante C1 (trazo 15px, butt+inglete) en **blanco #e8e8ee**;
+  cometa dorado exterior detras de la N, cometa esmeralda interior por ENCIMA de la N;
+  orbita inclinada violeta #c4b5fd; estelas = cuñas tricapa centradas EXACTAMENTE sobre
+  los anillos punteados (r=88 ext / r=58 int — la linea central debe coincidir con la guia);
+  constelacion = triangulo Capricornio sutil (aristas punteadas finas, opacidad 22%,
+  todas las estrellas sentadas sobre las aristas).
+- Referencias descartadas guardadas en `marca/variantes-n.html` (colores B/C/D de la N).
+- Filosofia en `marca/filosofia-mecanica-celeste.md`.
+- PENDIENTE: propagar el sello evolucionado al footer de MP (Desarrollo/MP footer.ts
+  tiene la version antigua) y a cualquier otro uso de la marca.
