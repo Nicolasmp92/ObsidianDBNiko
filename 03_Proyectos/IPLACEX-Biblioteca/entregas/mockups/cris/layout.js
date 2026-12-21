@@ -53,7 +53,7 @@ const siteChrome=document.getElementById('site-chrome');
 siteChrome.innerHTML=utility+header;
 document.getElementById('site-footer').innerHTML=footer;
 document.body.insertAdjacentHTML('beforeend',floating);
-document.body.insertAdjacentHTML('beforeend','<span class="mock-tag">Mockup · datos reales</span>');
+document.body.insertAdjacentHTML('beforeend','<a class="mock-tag" href="../index.html">← Mockup</a>');
 document.querySelectorAll(`[data-nav="${page}"]`).forEach(a=>a.classList.add('active'));
 
 const navToggle=document.querySelector('.nav-toggle');
