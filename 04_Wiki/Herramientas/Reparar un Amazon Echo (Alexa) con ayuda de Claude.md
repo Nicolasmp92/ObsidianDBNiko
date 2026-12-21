@@ -56,13 +56,31 @@ Puntuación de reparabilidad iFixit del Echo original: **7/10** — desarmable p
 
 **Herramientas:** destornillador Torx T10, spudger/púas de apertura, pinzas, pistola de calor suave (adhesivos), multímetro (verificar que el adaptador entregue su voltaje nominal), y cinta para re-ensamble de la tela.
 
-## 4. Decisión económica
+## 4. Caso especial — equipo en blacklist de Amazon
+
+Si el Echo fue reportado como robado/fraudulento, Amazon lo mete en blacklist: **no se registra en ninguna cuenta y no hay desbloqueo oficial**. La única vía de resurrección es reemplazar el firmware de fábrica — pero depende del modelo:
+
+| Modelo (etiqueta) | Equipo | ¿Unlock público? |
+|---|---|---|
+| RS03QR | Echo Dot 2ª gen | ✅ amonet |
+| XC56PY | Echo 2ª gen | ✅ |
+| D9N29T | Echo Dot 3ª gen (2018) | ✅ |
+| **C78MP8** | **Echo Dot 3ª rev. "crumpet"** | **❌ sin exploit conocido** (issue echo-dot-assist #178) |
+| B7W64E | Echo Dot 4ª gen | 🚧 en progreso |
+| C2N6L4 | Echo Dot 5ª gen | ✅ firebreak |
+| Con reloj / Pop / Dot Max | — | ❌ |
+
+Con unlock, el flujo es: exploit (soldando/puenteando test pads en placa) → Linux → satélite de voz de **Home Assistant** → Claude como agente conversacional. Proyectos: `echo-dot-assist` (GitHub Gamer92000) y Pinna (getpinna.dev).
+
+**Sin unlock disponible, la única resurrección real es "reshell"**: vaciar la carcasa y meterle un cerebro nuevo (ej. Raspberry Pi Zero 2W + micrófono USB corriendo el mismo satélite de HA). Reusa el cuerpo de tela; el hardware original queda descartado. Caso documentado: unidad `C78MP8` en blacklist, verificada sin exploit el 2026-12-21.
+
+## 5. Decisión económica
 
 - **Repuesto vs equipo nuevo**: las placas sueltas se consiguen en eBay/AliExpress por US$10–25 + envío; un Echo Dot nuevo cuesta ~US$30–50. Vale la pena abrir si la falla apunta a parlante o power board; si es motherboard, casi siempre conviene reemplazo.
 - **Adaptador**: es el repuesto de mejor retorno — un Echo "muerto" con fuente quemada revive por US$8–12 (verificar voltaje/amperaje exactos: mal común usar una genérica que "calza").
 - **Criterio de corte**: si tras factory reset el equipo no entra ni a modo setup (anillo naranja), es hardware — no seguir intentando por software.
 
-## 5. Flujo resumido
+## 6. Flujo resumido
 
 ```
 Falla reportada
