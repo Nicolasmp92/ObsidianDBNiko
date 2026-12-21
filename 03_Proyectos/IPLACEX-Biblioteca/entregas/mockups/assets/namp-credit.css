@@ -70,9 +70,12 @@
       animation: namp-node-pulse 3s ease-in-out infinite;
     }
 
-    .namp-node-core {
-      fill: #ffffff;
-      opacity: 0.85;
+    .namp-ring--outer .namp-node {
+      filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.85)) blur(0.3px);
+    }
+
+    .namp-ring--inner .namp-node {
+      filter: drop-shadow(0 0 5px rgba(16, 185, 129, 0.85)) blur(0.3px);
     }
 
     .namp-orbit-path {
