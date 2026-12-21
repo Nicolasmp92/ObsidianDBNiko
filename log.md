@@ -225,3 +225,20 @@ Bitácora maestra append-only. Resume lo relevante entre sesiones y apunta al lo
 - **HECHO** — Cotizaciones IPLACEX 2026-004/005 actualizadas con las URLs de los sistemas vigentes del cliente (2026-12-21): bibliografias.iplacex.cl, portalbibliotecadigital.iplacex.cl, catalogokoha.iplacex.cl e itmsp.museknowledge.com — todas verificadas en vivo antes de escribir (hallazgo: koha.iplacex.cl no resuelve; el correcto es catalogokoha). PDFs regenerados y verificados, snapshots de Outputs actualizados. Siguen en borrador hasta enero.
 
 - **DECISIÓN** — Nomenclatura programa IPLACEX (2026-12-21): se descontinúa la numeración "módulo 1/2/3" — las piezas tienen nombre propio y se citan así: **CRIS** (repositorio, cotización 2026-003), **PortalBiblioteca** (2026-005) y **Bibliografías** (2026-004). Aplica a documentación interna y comunicación. Registrado en el README de IPLACEX-Biblioteca.
+
+## 2026-12-21 — Reconstrucción de diagnósticos IPLACEX tras auditoría con JS real
+
+**Hallazgo crítico**: la auditoría del 20-dic se hizo con HTML estático sin ejecutar JavaScript. Verificación con navegador real (Playwright) demostró que dos claims centrales eran FALSOS:
+- Contadores "Biblioteca en cifras" del portal SÍ funcionan (animan a +179.000 colección, +93.000 búsquedas, etc.)
+- Los 8 enlaces de "Bibliografías por Escuela" NO están vacíos: llevan a páginas con carreras y asignaturas reales
+- El claim de "página de más de 11 MB" en bibliografías tampoco se sostiene: páginas de 0,01–1,4 MB; lo pesado real es banner.jpg (4,7 MB)
+- El sistema de bibliografías YA enlaza a Koha y libros digitales — no es diferenciador nuevo
+
+**Lección permanente**: toda evidencia de cotización debe verificarse con navegador real ejecutando JS, nunca con HTML estático. Verificado también: noticias del portal frescas (oct-2026), sin imágenes rotas ni 404s.
+
+**Diagnóstico reconstruido solo con evidencia verificable**:
+- 004 bibliografías: portada +5 MB por imagen sin optimizar, tablas con paginador manual (experiencia de otra época), duplicados en corpus. Tono: modernización, no rescate — el sistema "cumple su función".
+- 005 portal: título duplicado en Google ("Biblioteca Iplacex – Biblioteca Iplacex"), desplazamiento lateral en celular, fragmentación en 4 sitios con apariencia distinta. Reconoce que el equipo SÍ publica contenido con regularidad.
+- Eliminada redundancia del buscador Muse en el lead (ya estaba en Etapa 1).
+
+Ambos PDF regenerados: 3/3 páginas verificado visualmente. Snapshots actualizados en 02_Outputs.
