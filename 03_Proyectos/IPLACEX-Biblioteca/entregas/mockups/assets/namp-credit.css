@@ -41,12 +41,13 @@
     }
 
     .namp-trail--hot {
-      opacity: 0.9;
+      opacity: 0.6;
+      filter: blur(1.1px);
     }
 
     .namp-trail--mid {
-      opacity: 0.3;
-      filter: blur(0.8px);
+      opacity: 0.22;
+      filter: blur(2.4px);
     }
 
     .namp-spark {
@@ -71,11 +72,11 @@
     }
 
     .namp-ring--outer .namp-node {
-      filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.85)) blur(0.3px);
+      filter: blur(1.2px) drop-shadow(0 0 7px rgba(212, 175, 55, 0.95)) drop-shadow(0 0 16px rgba(212, 175, 55, 0.5));
     }
 
     .namp-ring--inner .namp-node {
-      filter: drop-shadow(0 0 5px rgba(16, 185, 129, 0.85)) blur(0.3px);
+      filter: blur(1.2px) drop-shadow(0 0 7px rgba(16, 185, 129, 0.95)) drop-shadow(0 0 16px rgba(16, 185, 129, 0.5));
     }
 
     .namp-orbit-path {
@@ -216,8 +217,8 @@
         opacity: 1;
       }
       50% {
-        transform: scale(1.4);
-        opacity: 0.75;
+        transform: scale(1.15);
+        opacity: 0.85;
       }
     }
 
