@@ -1,10 +1,7 @@
-.namp-credit{display:inline-flex;align-items:center;gap:.9rem;margin-top:2.2rem;padding:.8rem 1.3rem;border:1px solid rgba(212,175,55,.4);border-radius:16px;background:rgba(255,255,255,.05);color:#e8e8ee;text-decoration:none;transition:border-color .2s,box-shadow .2s}
-.namp-credit:hover{border-color:rgba(212,175,55,.85);box-shadow:0 0 18px rgba(212,175,55,.22)}
-.namp-credit .namp-mark{width:52px;height:52px;flex:0 0 auto}
-.namp-credit-text{display:flex;flex-direction:column;line-height:1.25;text-align:left}
-.namp-credit-text small{font-size:.6rem;text-transform:uppercase;letter-spacing:.14em;color:rgba(255,255,255,.5)}
-.namp-credit-text strong{font-size:.95rem;font-weight:800;color:#fff;letter-spacing:-.01em}
-.namp-credit-text .nc-gold{font-size:.72rem;color:#d4af37;font-weight:600}
+.namp-fab{position:fixed;left:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:400;width:60px;height:60px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1.5px solid rgba(212,175,55,.55);background:radial-gradient(circle at 32% 28%,#1a1a5e,#060631 72%);box-shadow:0 0 12px rgba(212,175,55,.28),0 8px 24px rgba(6,6,49,.45);color:#e8e8ee;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}
+.namp-fab:hover{border-color:#d4af37;box-shadow:0 0 20px rgba(212,175,55,.5),0 8px 24px rgba(6,6,49,.45);transform:translateY(-2px)}
+.namp-fab .namp-mark{width:44px;height:44px}
+
 .namp-ring,
     .namp-dial {
       transform-box: view-box;
