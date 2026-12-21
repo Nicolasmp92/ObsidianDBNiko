@@ -242,3 +242,11 @@ Bitácora maestra append-only. Resume lo relevante entre sesiones y apunta al lo
 - Eliminada redundancia del buscador Muse en el lead (ya estaba en Etapa 1).
 
 Ambos PDF regenerados: 3/3 páginas verificado visualmente. Snapshots actualizados en 02_Outputs.
+
+## 2026-12-21 (2) — Mock CRIS integrado al hub de demos
+
+- Copiado mock CRIS data-informed desde DSpace-CRIS/clientes/IPLACEX/entregas/mocks-cris-data-informed → IPLACEX-Biblioteca/entregas/mockups/cris/ (autocontenido, 956K)
+- Hub rehecho: 3 tarjetas con nomenclatura acordada (CRIS / PortalBiblioteca / Bibliografías), sin numeración de módulos
+- Corregidos claims falsos del copy del hub: eliminado "corrige los enlaces y contadores hoy rotos"; nuevo framing "Así podría verse la plataforma de Biblioteca" (visión futura, no rescate)
+- Fallback móvil agregado (1 columna <760px)
+- Verificado en vivo: hub + cris + assets responden 200 en :8377, screenshots correctos
