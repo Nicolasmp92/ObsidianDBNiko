@@ -132,6 +132,12 @@
       animation: namp-draw 1.3s cubic-bezier(0.5, 0, 0.15, 1) 0.3s forwards;
     }
 
+    .namp-const-line {
+      stroke-dasharray: 0.5 6;
+      stroke-linecap: round;
+      stroke-width: 1.6;
+    }
+
     .namp-constellation {
       fill: none;
       stroke: currentColor;
