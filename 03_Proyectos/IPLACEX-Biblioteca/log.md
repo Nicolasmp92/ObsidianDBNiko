@@ -88,3 +88,7 @@ IPLACEX — Paula Vega (pvega@iplacex.cl). Relación comercial madre:
 - **PENDIENTE** — Ambas siguen en borrador: presentar en enero 2027 con
   la respuesta de 2026-003 o en la reunión de seguimiento, idealmente
   con demo del mock.
+
+## 2026-12-21 — URLs de los sistemas vigentes incluidas en cotizaciones
+
+- **HECHO** — A pedido del usuario, las cotizaciones 2026-004 y 2026-005 ahora nombran explícitamente las URLs de los sistemas actuales del cliente: `bibliografias.iplacex.cl` (lead de 004), `portalbibliotecadigital.iplacex.cl` (lead de 005), `catalogokoha.iplacex.cl` e `itmsp.museknowledge.com` (fronteras de terceros en ambas). Las cuatro URLs verificadas en vivo antes de escribir: bibliografias y portal responden 200; catalogokoha 200 — ojo, `koha.iplacex.cl` (sin "catalogo") NO resuelve, el correcto es `catalogokoha`. Nuevo estilo `.url-ref` en `_style.css` (píldora esmeralda, coherente con el sistema). PDFs regenerados con Chrome headless, 3 páginas cada uno, URLs verificadas en el texto extraído. Snapshots en `02_Outputs/IPLACEX-Biblioteca/2026-12-20-cotizaciones/` actualizados. Siguen en borrador hasta enero.

@@ -18,3 +18,5 @@ table{width:100%;border-collapse:collapse}.price-table{overflow:hidden;border:1p
 .contact-band{position:absolute;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px;padding:14px .58in 26px;color:#f4f4f5;background:var(--carbon);border-top:3px solid var(--gold)}.contact-brand{display:flex;align-items:center;gap:9px;font-weight:800}.contact-brand svg{width:32px;height:32px}.contact-brand span{color:var(--gold)}.contact-items{display:flex;align-items:center;gap:16px;color:#c9c9cf;font-size:8pt}.contact-item{display:inline-flex;align-items:center;gap:5px}.contact-item svg{width:14px;height:14px;color:var(--emerald)}
 @media print{html,body{background:#fff}.sheet{margin:0;box-shadow:none}}
 @media screen and (max-width:900px){.sheet{width:100%;min-height:auto;margin:0}}
+
+.url-ref{display:inline-block;margin:0 0 2px 4px;padding:1px 6px;border:1px solid #bce8d6;border-radius:4px;background:var(--emerald-soft);color:#047857;font-size:7.8pt;font-weight:600;letter-spacing:.01em}
