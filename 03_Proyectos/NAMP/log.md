@@ -310,3 +310,5 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - frunexis.namp.cl: rsync a /opt/frunexis + rebuild, chunk login con namp-comet, styles con #c4b5fd
 - Pendiente: MP (sello en rama refactor/services-UIUX-refactor, falta merge a main + deploy propio)
 - Nuevo: Desarrollo/deploy.sh unifica deploys manuales (./deploy.sh {namp|kpp|frunexis|mocks}) mientras webhook Dokploy siga roto
+
+- Webhooks Dokploy reparados: namp-web y kpp hacen auto-deploy con push (verificado con deployments done). Frunexis sigue manual via deploy.sh.
