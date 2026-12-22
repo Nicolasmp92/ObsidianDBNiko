@@ -302,3 +302,11 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - Filosofia en `marca/filosofia-mecanica-celeste.md`.
 - PENDIENTE: propagar el sello evolucionado al footer de MP (Desarrollo/MP footer.ts
   tiene la version antigua) y a cualquier otro uso de la marca.
+
+## 2026-12-22 - Sello propagado a produccion
+
+- namp.cl: rebuild namp-web-tfw8yk, SSR sirve hero__comet + mark-comet + violeta #c4b5fd
+- kpp.namp.cl: rebuild kpp-cytxcx frontend, login SSR con namp-comet + namp-ring
+- frunexis.namp.cl: rsync a /opt/frunexis + rebuild, chunk login con namp-comet, styles con #c4b5fd
+- Pendiente: MP (sello en rama refactor/services-UIUX-refactor, falta merge a main + deploy propio)
+- Nuevo: Desarrollo/deploy.sh unifica deploys manuales (./deploy.sh {namp|kpp|frunexis|mocks}) mientras webhook Dokploy siga roto
