@@ -127,6 +127,7 @@
 
     .namp-logo-n {
       fill: none;
+      stroke: #ffffff;
       stroke-dasharray: 240;
       stroke-dashoffset: 240;
       animation: namp-draw 1.3s cubic-bezier(0.5, 0, 0.15, 1) 0.3s forwards;
