@@ -292,13 +292,14 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 ## Sello NAMP — Mecanica Celeste (definicion 2026)
 
 - Pieza canonica: `marca/sello.html` (autocontenida, abre con doble clic).
-- Decisiones aprobadas: N variante C1 (trazo 15px, butt+inglete) en **blanco #e8e8ee**;
+- Decisiones aprobadas: N variante C1 (trazo 15px, butt+inglete) en **blanco puro #ffffff**
+  (corregido en `a3b992b` — heredaba gris-lavanda del contexto y se traslucia);
   cometa dorado exterior detras de la N, cometa esmeralda interior por ENCIMA de la N;
   orbita inclinada violeta #c4b5fd; estelas = cuñas tricapa centradas EXACTAMENTE sobre
   los anillos punteados (r=88 ext / r=58 int — la linea central debe coincidir con la guia);
   constelacion = triangulo Capricornio sutil (aristas punteadas finas, opacidad 22%,
   todas las estrellas sentadas sobre las aristas).
-- Referencias descartadas guardadas en `marca/variantes-n.html` (colores B/C/D de la N).
+- Referencias descartadas: `marca/variantes-n.html` eliminada tras elegir la variante A (blanco).
 - Filosofia en `marca/filosofia-mecanica-celeste.md`.
 - PENDIENTE: propagar el sello evolucionado al footer de MP (Desarrollo/MP footer.ts
   tiene la version antigua) y a cualquier otro uso de la marca.
@@ -312,3 +313,31 @@ Bitácora narrativa **append-only**: las entradas nuevas van al final, nunca se 
 - Nuevo: Desarrollo/deploy.sh unifica deploys manuales (./deploy.sh {namp|kpp|frunexis|mocks}) mientras webhook Dokploy siga roto
 
 - Webhooks Dokploy reparados: namp-web y kpp hacen auto-deploy con push (verificado con deployments done). Frunexis sigue manual via deploy.sh.
+
+## 2026-12-22 - Cierre de sesion: produccion, convencion y automatizacion
+
+### Sello en produccion (verificado en HTML/CSS servido)
+- namp.cl (`hero__comet`+`mark-comet`+`#c4b5fd`), kpp.namp.cl login, frunexis.namp.cl login, hub mocks-iplacex.
+
+### MP
+- `refactor/services-UIUX-refactor` mergeada a `main` (`10cacee`) — sello + refactor completo, ya repasado por el usuario.
+- MP no tiene produccion propia (sin Dockerfile/compose); su marca se propaga a los sitios consumidores.
+- Creado `MP/.devin/rules/workflow.md` (el repo no tenia reglas).
+
+### Convencion de ramas (transversal)
+- Ya existia en KPP/Frunexis/Editora/Sconect; agregada a `namp-ingenieria/.devin/rules/namp-rules.md` (seccion `# Ramas`) y a MP.
+- Canon: rama `feat|fix|refactor/<kebab>` -> PR/merge a `main` -> el merge dispara el deploy.
+- **Proteccion de main**: GitHub no enforza rulesets en repos privados sin plan Team. Opciones evaluadas: repo publico / Team ~US$4/mes / hook local `pre-push`. DECISION PENDIENTE del usuario; si se aprueba, instalar hook en namp-ingenieria, kaipetpoint, Frunexis, MP, editora.
+
+### Automatizacion de deploys
+- Webhooks Dokploy reparados y verificados (`done` en tabla deployment):
+  - namp-web: `https://dokploy.namp.cl/api/deploy/compose/bXIE_FCsj33Wz5McYCKqW`
+  - kpp: `https://dokploy.namp.cl/api/deploy/compose/8Fw6z4q7SzUssTE6Pjz8e`
+  - Los webhooks viejos existian pero apuntaban a URLs invalidadas; se actualizo el Payload URL en GitHub (Settings > Webhooks).
+  - Ojo: main queda "caliente" — push directo a main = deploy directo a produccion (refuerza la necesidad del flujo por ramas).
+- Frunexis sigue manual (`/opt/frunexis`, sin git): `./deploy.sh frunexis`. Pendiente opcional: migrarlo a Dokploy para auto-deploy.
+- `Desarrollo/deploy.sh` queda como respaldo: `{namp|kpp|frunexis|mocks}`.
+
+### Notas infra
+- uptime-kuma vive dentro del proyecto kaipetpoint en Dokploy (solo agrupacion; se puede mover a un proyecto "infra").
+- Editora local corriendo: front :4206, backend :8086 con H2 en memoria (datos volatiles, re-seed al reiniciar). Pendiente credenciales reales de postgres o paquete `editora-db.sql`.
