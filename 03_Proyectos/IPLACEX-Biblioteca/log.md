@@ -104,3 +104,11 @@ IPLACEX — Paula Vega (pvega@iplacex.cl). Relación comercial madre:
 
 - **HECHO** — Feedback del usuario: el objetivo/alcance de la cotización del portal era técnicamente correcto pero ruido para la clienta — entraba de lleno al diagnóstico sin presentar primero qué es el portal. Se auditó el sitio real para describirlo con precisión: vitrina de noticias/eventos/tutoriales, presentación del equipo, libros nuevos, mesa "Biblioteca responde" y accesos al buscador/bibliografías/materiales/aula virtual. Nuevo lead en dos párrafos: primero QUÉ ES en palabras simples, después el desgaste. Comprimido iterativamente midiendo con playwright print-emulation hasta calzar en la hoja (line-height 1.48→1.4 en ambas, hero compactado, tier texts recortados, "segura por arquitectura" eliminada por jerga). Verificado: ambas 3/3 páginas sin vacías, Etapa 3 completa, visual correcto.
 - **LECCIÓN** — Iteración de layout de impresión: medir `bottom` real del contenido en emulación print con playwright es la verificación correcta; scrollHeight queda topado por min-height y el PDF del CLI chrome difiere del de playwright. El flujo rápido: medir → ajustar → playwright page.pdf → contar páginas con pymupdf + render visual de p1.
+
+
+## 2026-12-22 — Demo publicada en produccion
+
+- **HECHO** — Hub de mockups desplegado en el VPS: https://namp.cl/mocks-iplacex/ (contenedor `mocks-iplacex` nginx:alpine + labels Traefik PathPrefix sobre namp.cl, mismo patron que ig-media; contenido en `/home/niko/mocks-iplacex/mocks-iplacex/` — la subcarpeta homonima es obligatoria porque Traefik PathPrefix no strippea).
+- **VERIFICADO** — Hub + portal + bibliografias + cris + 3 PDFs + assets: todos 200 con contenido real; click "Ver mockup" navega correcto; cero recursos fallidos.
+- **HECHO** — Sello NAMP "Mecanica Celeste" propagado a todos los proyectos: MP footer, namp-ingenieria hero+header (dialectos hero__/mark-), KPP y Frunexis login. Commits pusheados: MP abe5d50, namp-ingenieria ce46b98 (+915f3bd), kaipetpoint 32ac907, frunexis 50413e7. Lint verde en KPP y Frunexis.
+- **PENDIENTE** — El sello nuevo llega a cada sitio con su deploy (namp.cl por Dokploy webhook roto: bundle manual como antes). Demo IPLACEX lista para enviar junto a las cotizaciones.
