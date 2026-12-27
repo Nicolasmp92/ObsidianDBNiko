@@ -60,3 +60,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO** — `POST /api/admin/catalogo/especies/temporadas/{id}/clonar` + botón «Copiar selección…»: replica el set de activación de otra temporada sobre la vigente (upsert transaccional por especie, misma guarda 409 del toggle, origen≠destino 400). Es la operación real de cambio de temporada. Smoke Playwright: clonó 22 activas desde 2024-2025 y restauró 39/39 desde 2025-2026; datos devueltos al estado inicial.
 - **DECISIÓN** — Descartados: badge «última temporada activa» (la clonación subsume la necesidad; interesa el set actual, no la historia) y endpoint bulk para toggles individuales (`forkJoin` escala bien a ~50 especies; la clonación sí ameritaba transacción).
 - **HECHO** — Tres commits en `main`: facetas (`12de6f7`), flujo (`02640c2`), clonación (`f557fe9`); ramas `feat/filtros-especies` y `feat/especies-flujo-activacion` mergeadas. lint · build · smoke verdes.
+
+## 2026-12-27 — Roadmap de producto + inventario real de dominios
+
+- **HECHO** — Inventario verificado contra código: la app ya implementa 7 dominios de negocio — catálogo (maduro), campo (cuarteles/labores), personal (trabajadores/contratos/**asistencia con QR revocable + escáner** — el MOC la listaba como placeholder), packing (recepciones/procesos), trazabilidad (lotes), calidad (inspecciones), exportación (embarques) + acceso RBAC y plataforma heredada del kit. Pipeline exportador completo presente en `main`.
+- **HECHO** — `FRU - Alcance y fases.md` creado: propuesta de encaje (productor-empacador, patrón Agromanager), fases A–F, referencias de mercado investigadas (Daia ERP, SofLogics PackSoft/FrioGest/ShipSoft, PackMetrics, Agromanager, Hectre, PickApp, Croptracker) y 8 decisiones abiertas para el usuario.
+- **HECHO** — MOC actualizado con los dominios reales y enlace al roadmap; tarjeta `[FRU]` agregada al kanban maestro entre TF y KPP.
+- **PENDIENTE (usuario)** — Ratificar encaje y decidir las 8 preguntas del roadmap; la decisión #1 (encaje) ordena todo lo demás.

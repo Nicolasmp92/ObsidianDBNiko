@@ -17,6 +17,8 @@ kanban-plugin: board
 
 - [ ] [[MOC - Tierrafertil]] — **[TF]** cliente potencial rescatable: verificar si el restaurant sigue operando y contacto actual; material consolidado en raíz de Desarrollo tras limpieza
 
+- [ ] [[FRU - Alcance y fases]] — **[FRU]** roadmap propuesto 2026-12-27 pendiente de ratificación: definir encaje (productor-empacador vs packing terceros), granularidad trazabilidad (bin/lote/pallet), 5 tabs hoja de vida sin persistencia, trato/pieza; dominio packing ya implementado (recepción→proceso→inspección→lote→embarque)
+
 - [ ] [[KPP - Hosting y despliegue para pruebas]] ⏫ @{2026-10-09} #urgente — **[KPP]**
 - [ ] [[KPP - Clientes y cuenta corriente (fiado)]]
 - [ ] [[KPP - Lotes y fechas de vencimiento]]
