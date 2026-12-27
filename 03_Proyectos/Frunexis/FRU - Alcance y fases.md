@@ -1,7 +1,7 @@
 ---
 tipo: alcance-roadmap
 proyecto: frunexis
-estado: propuesta — pendiente ratificación del usuario
+estado: encaje resuelto por marca (2026-12-27) — fases pendientes de priorización
 creado: 2026-12-27
 tags: [alcance, roadmap, frunexis, agricola, packing, trazabilidad]
 ---
@@ -18,9 +18,14 @@ temporada como eje global de contexto. Construido sobre
 [[MOC - StarterCustomeKit|StarterCustomeKit v2]] (Angular 22 + Spring Boot
 + PostgreSQL, metodología `.devin`).
 
-> **Encaje propuesto (a ratificar):** productor que empaca su propia fruta
-> — el patrón Agromanager — **no** packing de terceros ni exportadora con
-> expediente COMEX completo. Es la frontera que ordena todas las fases.
+> **Encaje RESUELTO por la marca oficial (2026-12-27):** el logo declara
+> «PLATAFORMA INTEGRAL DE GESTIÓN FRUTÍCOLA» con 6 horizontes —
+> **RRHH · CAMPO · PACKING · CALIDAD · EXPORTACIÓN · TRAZABILIDAD** —
+> que calzan 1:1 con los dominios implementados. Frunexis es la plataforma
+> integral del productor-empacador (el continuo completo, patrón Agromanager),
+> **no** un especialista en labor (PickApp) ni un ERP de packing de terceros
+> (Daia). Assets de marca en `marca/` (PNGs oficiales + SVGs vectorizados en
+> el repo). Ver decisión #1 abajo.
 
 ## Inventario real de dominios (verificado en código 2026-12-27)
 
@@ -59,7 +64,7 @@ maduros — la oportunidad está en el encaje, no en competir de frente.
 
 | Referencia | Qué es | Qué enseña | **Decisión pendiente** |
 |---|---|---|---|
-| **Agromanager** (agromanager.cl) | Campo+planta del mismo productor — el encaje más cercano | Bin entra con cuartel+variedad+cosechero; trazabilidad continua a despacho; pesaje bruto/tara/neto en balanza | ✅ Ratificar encaje: ¿Frunexis apunta aquí? |
+| **Agromanager** (agromanager.cl) | Campo+planta del mismo productor — el encaje más cercano | Bin entra con cuartel+variedad+cosechero; trazabilidad continua a despacho; pesaje bruto/tara/neto en balanza | ✅ Encaje confirmado por marca: plataforma integral = este patrón |
 | **Daia ERP** (daia.cl) | ERP de packing chileno, +10 plantas, 150M kg/año | Flujo recepción→calidad→proceso→etiquetado→pallet→despacho; pesa conectada; orden a calibradora (Tomra/Aweta/Unitec); etiquetas GS1/QR/DataMatrix; QC paramétrico + PDF al productor | ¿Granularidad bin/caja/pallet? ¿Etiquetado propio? ¿Calibradora? (sugiere: no, fuera) |
 | **SofLogics PackSoft** | 20+ años, +80 packings | **Balance de masa GlobalG.A.P.** auditable; captura IA de guías | ¿Balance de masa como invariante del modelo de datos? (sugiere: sí, es barato si trazabilidad encadena) |
 | **SofLogics FrioGest** | Frigorífico | Existencias, ubicación en cámara, tratamientos SAG | ¿Frunexis cubre frío o se corta en despacho? (sugiere: fuera v1) |
@@ -76,8 +81,9 @@ los vagones; la fase B es engancharlos.
 
 ## Decisiones abiertas (usuario)
 
-1. **Encaje**: productor-empacador (Agromanager) vs packing terceros (Daia)
-   vs especialista labor (PickApp). Ordena todo lo demás.
+1. ~~**Encaje**~~ ✅ **RESUELTO 2026-12-27 por la marca oficial**: plataforma
+   integral de 6 horizontes para el productor-empacador — el continuo
+   completo. Descarta especialista labor y ERP de terceros como encaje.
 2. **Granularidad de trazabilidad**: lote actual vs bin vs pallet vs caja.
    El bin-ticket QR es el patrón dominante en el rubro.
 3. **Remuneraciones**: ¿tab simple o pago por trato/pieza? Define la fase D.

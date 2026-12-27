@@ -262,3 +262,9 @@ Ambos PDF regenerados: 3/3 páginas verificado visualmente. Snapshots actualizad
 - **HECHO** — Pull del repo (hook pre-push anti-main, sync skills, spec sidebar) y stack local levantado verificado: backend :8082 contra PostgreSQL 18.1 (health `db:up`) + front :4202 con SSR.
 - **HECHO** — Auditoría de pendientes dispersos: no existía listado consolidado. Inventario real muestra app mucho más avanzada que el MOC (dominio packing/trazabilidad/calidad/embarques completo; asistencia ya persistida con QR). MOC corregido.
 - **HECHO** — `03_Proyectos/Frunexis/FRU - Alcance y fases.md`: roadmap con fases A–F y referencias de mercado chilenas/internacionales dejadas como decisiones del usuario (encaje productor-empacador, granularidad trazabilidad, trato/pieza, frío y COMEX fuera propuestos). Tarjeta [FRU] en el tablero.
+
+## 2026-12-27 (2) — Frunexis: marca oficial en producción
+
+- **DECISIÓN** — Encaje de Frunexis resuelto por la marca oficial: «plataforma integral» de 6 horizontes (RRHH, campo, packing, calidad, exportación, trazabilidad) = dominios ya implementados. Actualizado `FRU - Alcance y fases.md` (decisión #1 cerrada).
+- **HECHO** — PNGs oficiales del usuario ordenados en `03_Proyectos/Frunexis/marca/` con README de identidad; isomark vectorizado fielmente (SVG canónico) + wordmark + favicon.
+- **HECHO** — Login Frunexis: mark canónico + tira de 6 horizontes + sello NAMP; sidebar con el mismo asset. Merge a `main` (`78bbd3b`) y deploy manual a frunexis.namp.cl verificado en vivo (login SSR con horizontes, 3 SVG 200).

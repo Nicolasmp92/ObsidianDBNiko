@@ -67,3 +67,12 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO** — `FRU - Alcance y fases.md` creado: propuesta de encaje (productor-empacador, patrón Agromanager), fases A–F, referencias de mercado investigadas (Daia ERP, SofLogics PackSoft/FrioGest/ShipSoft, PackMetrics, Agromanager, Hectre, PickApp, Croptracker) y 8 decisiones abiertas para el usuario.
 - **HECHO** — MOC actualizado con los dominios reales y enlace al roadmap; tarjeta `[FRU]` agregada al kanban maestro entre TF y KPP.
 - **PENDIENTE (usuario)** — Ratificar encaje y decidir las 8 preguntas del roadmap; la decisión #1 (encaje) ordena todo lo demás.
+
+## 2026-12-27 — Marca oficial aplicada: logo vectorizado + login con horizontes
+
+- **DECISIÓN** — Encaje RESUELTO por la marca oficial (PNGs dejados por el usuario en `01_Inputs`): el logo declara «PLATAFORMA INTEGRAL DE GESTIÓN FRUTÍCOLA» con 6 horizontes (RRHH · CAMPO · PACKING · CALIDAD · EXPORTACIÓN · TRAZABILIDAD) que calzan 1:1 con los dominios implementados. Frunexis = plataforma integral del productor-empacador; quedan descartados los encajes especialista-labor y ERP-de-terceros. Roadmap actualizado.
+- **HECHO** — Assets de marca ordenados: `frunexis-logo.png`, `frunexis-logo-1024.png`, `frunexis-isomark.png` movidos a `marca/` + `marca/README.md` con la identidad documentada (colores navy/verde, X-chevron, isomark = fruta con constelación de nodos).
+- **HECHO** — Isomark vectorizado fiel al PNG oficial en `public/icons/frunexis-mark.svg` (arcos verde/navy, hojas con gradiente, constelación); creados `frunexis-logo.svg` (wordmark con X-chevron) y `frunexis-icon.svg` actualizado (favicon/app).
+- **HECHO** — Login: mark aproximado inline → `<img>` del asset canónico; tira nueva con los 6 horizontes + iconos lucide; sello NAMP orbital ya estaba. Sidebar: mismo `<img>` canónico. `lucideGlobe` + `lucideScanBarcode` agregados al `provideIcons` raíz.
+- **HECHO** — Merge `feat/login-marca-oficial` → `main` (`78bbd3b`) y **deploy manual a producción**: tar por SSH a `/opt/frunexis` (los archivos del deploy anterior quedaron con uid ajeno — extracción vía contenedor alpine, niko está en grupo docker) + `docker compose up -d --build`. Verificado en vivo: frunexis.namp.cl/login sirve los 6 horizontes, mark y sello; los 3 SVG responden 200. lint · 30/30 tests · build verdes.
+- **NOTA** — `Desarrollo/deploy.sh` no existe en este equipo (fue creado en la otra máquina); el deploy se hizo replicando su mecánica. Pendiente portarlo o replicarlo acá.
