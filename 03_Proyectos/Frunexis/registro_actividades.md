@@ -35,3 +35,9 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-27 | Sidebar: chevron de seccion como precursor a la izquierda (disclosure: derecha cerrado / abajo abierto) | `0cb8574` en main; deploy frontend prod |
 | 2026-12-27 | Sidebar: seccion expandida lleva acento activo (linea + circulo en border/text-primary); linea nace del centro del circulo (ms-5.5) | `572f6f2`+`451f98f` en main; deploy frontend prod |
 | 2026-12-27 | Sidebar: acordeon de una sola seccion abierta — linkedSignal sobre la URL resetea al navegar (otra vista cierra la anterior); sin persistencia localStorage | Frunexis `fa0e639`, SCK `f754784`, KPP `9e4c731`; deploy frontend prod |
+
+## Punto de retomada (sesion 2026-12-27)
+
+- **Pendiente inmediato:** layout de 2 cards en tab Datos personales de `trabajador-detalle.page.ts` — datos personales a la izquierda + card credencial (foto+QR) a la derecha en desktop (`lg:grid-cols-2`, apiladas en movil). Pedido por Niko con captura: sobra espacio a la derecha. Se interrumpio por el trabajo del sidebar.
+- Sidebar finalizado: acordeon de una sola seccion abierta (linkedSignal sobre URL, sin localStorage), precursor chevron + guia del centro del circulo + acento al expandir. Mismo codigo en Frunexis/SCK/KPP.
+- Backlog: remuneraciones (fase D RRHH), eslabon Proceso en cadena de trazabilidad, canales kiosco/geo para marcacion.
