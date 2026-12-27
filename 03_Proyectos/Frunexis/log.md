@@ -98,3 +98,9 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO** — Frontend: tarjeta «Foto» en tab Datos personales con preview + Subir/Cambiar/Quitar (gated `workers.edit`, confirmación `confirmar()` para quitar); downscale cliente a máx. 640 px JPEG q0.85 antes de subir; `fotoVersion` rompe caché del `<img>`. La foto reemplaza la inicial en cabecera de ficha y en `credencial-imprimir` (círculo 80 px sobre el QR).
 - **HECHO** — Verificación: `mvn compile` + lint + 30/30 tests + build verdes; smoke real: PUT 200 con `tieneFoto:true`, GET `image/jpeg`, rechazo 400 a `text/plain`, DELETE 204, GET 404 tras borrar.
 - **HECHO** — Merge `feat/foto-trabajador` → `main` (`15cde72`), push y deploy manual a producción; verificado en frunexis.namp.cl (flag en listado, endpoint resolviendo).
+
+## 2026-12-27 (5) — Credencial unificada: foto integrada al preview de la tarjeta
+
+- **DECISIÓN (usuario)** — La foto existía para la credencial: separarla en su propia card diluía el propósito. Se fusionó en una sola tarjeta «Credencial».
+- **HECHO** — El bloque izquierdo ahora replica en miniatura la tarjeta impresa (rótulo FRUNEXIS, avatar, nombre, RUT, QR, código) y la acción de foto vive como badge de cámara sobre el avatar (`workers.edit`); «Quitar foto» queda en la fila de acciones solo cuando existe foto. El copy invita a subir foto cuando falta («Sube una foto para que salga impresa»).
+- **HECHO** — lint + build verdes, detector Impeccable sin hallazgos, verificado visualmente en dark mode. Merge `fix/credencial-foto-unificada` → `main` (`33a6277`) y deploy del frontend a producción.
