@@ -25,3 +25,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-10-04 | Sistema de dialogos modales portado de KaiPetPoint (6 paginas a modal, 6 confirms reemplazados; alerts de error pendientes) | `4a3cd6d` en `feat/paletas-tema` 12/12 |
 | 2026-12-06 | Especies: facetas temporada+catálogo con conteos, progreso N/M, orden pendientes, masiva por familia/filtro, toasts | lint + smoke Playwright (`12de6f7`, `02640c2`) |
 | 2026-12-06 | Clonar selección de temporada: endpoint transaccional + diálogo «Copiar selección…» | smoke 22→39/39 (`f557fe9`) |
+| 2026-12-27 | RRHH: hoja de vida con persistencia en 4 tabs (notas, disciplina, evaluaciones, documentos) + permisos records.* + seed; remuneraciones → fase D | `7569469` en main; smoke API 200/201/204; deploy prod verificado |

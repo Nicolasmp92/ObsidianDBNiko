@@ -50,7 +50,7 @@ Orden sugerido por valor/riesgo; cada fase se abre con su propia nota.
 
 | Fase | Contenido | Por qué ahora | Estado |
 |---|---|---|---|
-| **A — Hoja de vida completa** | Persistir los 5 tabs: documentos, notas, disciplina, evaluaciones, remuneraciones | Cierra la promesa de la vista ya vendida en UI; 4 son CRUD simples, remuneraciones es la que pesa | Propuesta |
+| **A — Hoja de vida completa** | Persistir los 5 tabs: documentos, notas, disciplina, evaluaciones, remuneraciones | Cierra la promesa de la vista ya vendida en UI; 4 son CRUD simples, remuneraciones es la que pesa | ✅ 4/5 en producción (`7569469`, 2026-12-27): notas, disciplina, evaluaciones y documentos con CRUD + permisos `records.*` + seed demo. Remuneraciones queda en fase D |
 | **B — Trazabilidad operativa** | Ticket/etiqueta QR en recepción (patrón bin-ticket), pesaje bruto/tara/neto, continuidad lote→proceso→inspección→embarque | Es el diferenciador central del dominio; hoy las piezas existen pero la cadena no está encadenada | Propuesta |
 | **C — Calidad paramétrica** | Muestreo con parámetros por especie, defectos calidad/condición, % exportable calculado, fotos, reporte PDF | Convierte inspecciones en el instrumento que paga el productor | Propuesta |
 | **D — Remuneraciones/trato** | Rendimiento por trabajador/labor/cuartel; base para pago por pieza | El QR de asistencia ya existe — la mitad de PickApp está construida | Propuesta |
