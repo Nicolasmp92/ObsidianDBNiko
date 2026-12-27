@@ -28,3 +28,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-27 | RRHH: hoja de vida con persistencia en 4 tabs (notas, disciplina, evaluaciones, documentos) + permisos records.* + seed; remuneraciones → fase D | `7569469` en main; smoke API 200/201/204; deploy prod verificado |
 | 2026-12-27 | Foto del trabajador: tabla worker_photos + endpoints GET/PUT/DELETE foto + UI en tab Datos + credencial imprimible | `15cde72` en main; smoke 200/400/204/404; deploy prod verificado |
 | 2026-12-27 | Seed: fichas personales completas ficticias de los 8 trabajadores + backfill de campos nulos | `a19acff` en main; verificado dev + prod |
+| 2026-12-27 | Asistencia: split captura/supervision — Marcacion (escaner+cuadrilla+digitar, /personal/marcacion, attendance.create) y Asistencia como supervision RRHH con correccion; marca lleva origen+registradoPor | `60f33d2` en main; smoke masiva 5 creadas; deploy prod verificado |
