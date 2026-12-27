@@ -32,3 +32,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-27 | Marcacion: cuadrillas plegables — cabecera con chevron, auto-pliegue al completarse, override manual por sesion | `0172783` en main; deploy frontend prod |
 | 2026-12-27 | Estandar SCK: chevron de colapso dentro de circulo con borde (marcacion, sidebar, especies, lotes) + regla en frontend-standards | `00b99ad` en main; deploy frontend prod |
 | 2026-12-27 | Estandar SCK v2: chevron de colapso como piel .btn-colapso en @layer components (responde a paleta + group-hover); aplicado en Frunexis y portado a StarterCustomeKit | Frunexis `37d40db`, SCK `f34fa7d`; deploy frontend prod |
+| 2026-12-27 | .btn-colapso portado a KaiPetPoint: piel en styles.css + sidebar/caja/ventas + reglas frontend-standards | KPP `2355784` en main; lint + 89/89 tests + build verdes |
