@@ -30,3 +30,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-27 | Seed: fichas personales completas ficticias de los 8 trabajadores + backfill de campos nulos | `a19acff` en main; verificado dev + prod |
 | 2026-12-27 | Asistencia: split captura/supervision — Marcacion (escaner+cuadrilla+digitar, /personal/marcacion, attendance.create) y Asistencia como supervision RRHH con correccion; marca lleva origen+registradoPor | `60f33d2` en main; smoke masiva 5 creadas; deploy prod verificado |
 | 2026-12-27 | Marcacion: cuadrillas plegables — cabecera con chevron, auto-pliegue al completarse, override manual por sesion | `0172783` en main; deploy frontend prod |
+| 2026-12-27 | Estandar SCK: chevron de colapso dentro de circulo con borde (marcacion, sidebar, especies, lotes) + regla en frontend-standards | `00b99ad` en main; deploy frontend prod |
