@@ -47,3 +47,4 @@ proyecto: kaipetpoint
 | 2026-11-20 | Clone en compu pega + stack local H2 arriba (:8084/:4204, login verificado) + SII descartado de roadmap/precios | API login 200, front 200 |
 | 2026-12-27 | Estandar SCK: piel .btn-colapso para chevron de colapso (responde a paleta + group-hover) — sidebar, turnos de caja, toggle calendario y detalle de venta | `2355784` en main; lint + 89/89 tests + build verdes |
 | 2026-12-27 | Sidebar: chevron de seccion como precursor a la izquierda (disclosure) | `5a6c09a` en main |
+| 2026-12-27 | Sidebar: linea desde centro del circulo + acento activo en seccion expandida | `076b6ec`+`df4ce8e` en main |

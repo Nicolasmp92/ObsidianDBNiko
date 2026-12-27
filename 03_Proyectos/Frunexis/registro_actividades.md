@@ -33,3 +33,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-27 | Estandar SCK: chevron de colapso dentro de circulo con borde (marcacion, sidebar, especies, lotes) + regla en frontend-standards | `00b99ad` en main; deploy frontend prod |
 | 2026-12-27 | Estandar SCK v2: chevron de colapso como piel .btn-colapso en @layer components (responde a paleta + group-hover); aplicado en Frunexis y portado a StarterCustomeKit | Frunexis `37d40db`, SCK `f34fa7d`; deploy frontend prod |
 | 2026-12-27 | Sidebar: chevron de seccion como precursor a la izquierda (disclosure: derecha cerrado / abajo abierto) | `0cb8574` en main; deploy frontend prod |
+| 2026-12-27 | Sidebar: seccion expandida lleva acento activo (linea + circulo en border/text-primary); linea nace del centro del circulo (ms-5.5) | `572f6f2`+`451f98f` en main; deploy frontend prod |
