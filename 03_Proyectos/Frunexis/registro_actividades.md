@@ -26,3 +26,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-06 | Especies: facetas temporada+catálogo con conteos, progreso N/M, orden pendientes, masiva por familia/filtro, toasts | lint + smoke Playwright (`12de6f7`, `02640c2`) |
 | 2026-12-06 | Clonar selección de temporada: endpoint transaccional + diálogo «Copiar selección…» | smoke 22→39/39 (`f557fe9`) |
 | 2026-12-27 | RRHH: hoja de vida con persistencia en 4 tabs (notas, disciplina, evaluaciones, documentos) + permisos records.* + seed; remuneraciones → fase D | `7569469` en main; smoke API 200/201/204; deploy prod verificado |
+| 2026-12-27 | Foto del trabajador: tabla worker_photos + endpoints GET/PUT/DELETE foto + UI en tab Datos + credencial imprimible | `15cde72` en main; smoke 200/400/204/404; deploy prod verificado |

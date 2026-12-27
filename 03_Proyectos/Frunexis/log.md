@@ -91,3 +91,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO** — Frontend: 4 tab components (CDK dialogs, ToastService, gating por permiso) conectados en `trabajador-detalle.page.ts` (tabs como signal computado). Remuneraciones sigue como placeholder → fase D.
 - **HECHO** — Verificación: `mvn compile` + lint + 30/30 tests + build verdes; smoke real contra API: GETs devuelven seed, POST/DELETE 201/204 con permisos `records.*` activos.
 - **HECHO** — Merge `feat/rrhh-hoja-de-vida` → `main` (`7569469`), push y deploy manual (tar por SSH + extracción vía contenedor + `docker compose up -d --build`, backend+frontend reconstruidos). Verificado en frunexis.namp.cl: `/api/personal/notas?trabajadorId=1` devuelve el seed en producción.
+
+## 2026-12-27 (4) — Foto del trabajador para ficha y credencial
+
+- **HECHO** — Tabla `worker_photos` (blob aparte para no arrastrar bytes en `findAll` de trabajadores) + endpoints: `GET /api/personal/trabajadores/{id}/foto` (workers.view, cache 5 min), `PUT /api/admin/personal/trabajadores/{id}/foto` multipart (workers.edit; valida JPEG/PNG/WebP y ≤2 MB), `DELETE` (workers.edit, `@Transactional` por deleteBy derivado). `TrabajadorResponse` gana `tieneFoto` via `idsConFoto()` en una sola consulta; multipart limitado a 2 MB en `application.yml`.
+- **HECHO** — Frontend: tarjeta «Foto» en tab Datos personales con preview + Subir/Cambiar/Quitar (gated `workers.edit`, confirmación `confirmar()` para quitar); downscale cliente a máx. 640 px JPEG q0.85 antes de subir; `fotoVersion` rompe caché del `<img>`. La foto reemplaza la inicial en cabecera de ficha y en `credencial-imprimir` (círculo 80 px sobre el QR).
+- **HECHO** — Verificación: `mvn compile` + lint + 30/30 tests + build verdes; smoke real: PUT 200 con `tieneFoto:true`, GET `image/jpeg`, rechazo 400 a `text/plain`, DELETE 204, GET 404 tras borrar.
+- **HECHO** — Merge `feat/foto-trabajador` → `main` (`15cde72`), push y deploy manual a producción; verificado en frunexis.namp.cl (flag en listado, endpoint resolviendo).
