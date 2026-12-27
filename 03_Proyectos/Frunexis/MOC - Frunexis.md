@@ -15,7 +15,9 @@ Sistema de gestión agrícola: catálogo de especies/temporadas, trabajadores y 
 - **Quiero la tabla de sesiones** → `registro_actividades.md`
 - **Quiero ver el modelo RBAC** → sección "Acceso" del `README.md` del repo
 - **Quiero levantar el stack** → `backend: mvn spring-boot:run` (:8082) + `npm start` (:4202); login `nikolasmp92@gmail.com` / `niko9214` (convención unificada)
-- **Quiero el alcance y qué sigue** → [[FRU - Alcance y fases]] (roadmap + referencias de mercado, propuesta 2026-12-27 pendiente ratificación)
+- **Quiero el alcance y qué sigue** → [[FRU - Alcance y fases]] (roadmap + referencias de mercado; encaje resuelto por marca 2026-12-27)
+- **Quiero el modelo de negocio y a quién se vende** → [[FRU - Modelo de negocio]] (propuesta de valor, pricing, evaluación funcional)
+- **Quiero la marca oficial** → `marca/` (PNGs del logo + README de identidad; SVGs canónicos en el repo `public/icons/`)
 - **Quiero ver las tareas** → [[Desarrollo]] (kanban maestro)
 
 ## Dominios (v2, en `main` — verificado en código 2026-12-27)

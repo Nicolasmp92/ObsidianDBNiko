@@ -268,3 +268,10 @@ Ambos PDF regenerados: 3/3 páginas verificado visualmente. Snapshots actualizad
 - **DECISIÓN** — Encaje de Frunexis resuelto por la marca oficial: «plataforma integral» de 6 horizontes (RRHH, campo, packing, calidad, exportación, trazabilidad) = dominios ya implementados. Actualizado `FRU - Alcance y fases.md` (decisión #1 cerrada).
 - **HECHO** — PNGs oficiales del usuario ordenados en `03_Proyectos/Frunexis/marca/` con README de identidad; isomark vectorizado fielmente (SVG canónico) + wordmark + favicon.
 - **HECHO** — Login Frunexis: mark canónico + tira de 6 horizontes + sello NAMP; sidebar con el mismo asset. Merge a `main` (`78bbd3b`) y deploy manual a frunexis.namp.cl verificado en vivo (login SSR con horizontes, 3 SVG 200).
+
+## 2026-12-27 (3) — Frunexis: menú por horizontes + modelo de negocio
+
+- **HECHO** — Smoke API completo: 12/12 endpoints con datos; cadena de trazabilidad funciona. Gap: Proceso ausente de la cadena.
+- **HECHO** — Sidebar en orden de marca (RRHH→…→Exportación→Trazabilidad; Catálogo/Admin al final), deploy a producción (`2cf2aae`).
+- **HECHO** — `FRU - Modelo de negocio.md`: cliente productor-empacador chico, pricing sugerido por temporada con escalones, 5 decisiones abiertas.
+- **HECHO** — Regla nueva del vault: una línea de desarrollo por sesión salvo pedido expreso.
