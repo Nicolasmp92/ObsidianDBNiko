@@ -104,3 +104,9 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **DECISIÓN (usuario)** — La foto existía para la credencial: separarla en su propia card diluía el propósito. Se fusionó en una sola tarjeta «Credencial».
 - **HECHO** — El bloque izquierdo ahora replica en miniatura la tarjeta impresa (rótulo FRUNEXIS, avatar, nombre, RUT, QR, código) y la acción de foto vive como badge de cámara sobre el avatar (`workers.edit`); «Quitar foto» queda en la fila de acciones solo cuando existe foto. El copy invita a subir foto cuando falta («Sube una foto para que salga impresa»).
 - **HECHO** — lint + build verdes, detector Impeccable sin hallazgos, verificado visualmente en dark mode. Merge `fix/credencial-foto-unificada` → `main` (`33a6277`) y deploy del frontend a producción.
+
+## 2026-12-27 (6) — Seed: fichas personales completas de los 8 trabajadores demo
+
+- **HECHO** — `PLANTILLA_TRABAJADORES` ahora lleva ficha completa ficticia: género, estado civil, fecha de nacimiento, dirección, correo, teléfono y cuenta bancaria por trabajador (localidades del Valle Central, mails `*.ejemplo.cl`, CtaRut BancoEstado).
+- **HECHO** — `completarDatosPersonales()`: backfill que rellena campos nulos en trabajadores ya sembrados (busca por RUT; nunca pisa datos ingresados por el usuario) — necesario porque el seeder es idempotente y las BDs dev/prod ya tenían los 8 trabajadores con solo nombre+RUT. `findByRut` agregado al repo.
+- **HECHO** — Verificado en dev (ficha de María Pérez renderiza todos los campos) y en producción tras deploy del backend (`a19acff` en main): el backfill aplicó al arrancar.
