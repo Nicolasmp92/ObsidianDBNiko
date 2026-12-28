@@ -106,3 +106,12 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
   SCK con roles dinámicos del backend, 0.3.1).
 - Pendiente documentado: pesa integrada y etiquetado siguen fuera
   (fase B completa); `responsable` texto libre → fase D.
+
+### 2026-12-28 — Frunexis: ciclo calidad → producción 0.5.0
+
+- Ficha de lote /trazabilidad/lotes/:id con la cadena completa de 5
+  eslabones (cosecha → recepción → proceso → inspección → embarque)
+- Back: 409 lote con movimientos, retroceso honesto de etapa al borrar
+  inspección, rangos físicos, ?loteId=
+- Specs: back/calidad.md + front/calidad.md
+- Deploy: merge efd0a16, login 200 en frunexis.namp.cl
