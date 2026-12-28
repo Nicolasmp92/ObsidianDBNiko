@@ -56,3 +56,8 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 - Migración texto→`.btn-accion` icono: ver=ojo, editar=lápiz, eliminar=peligro en
   trabajadores + especies + temporadas + contratos + 4 tabs hoja de vida.
   `e03eed8` → producción. Regla en SCK: `lucideEye` para "ver", lupa para "buscar".
+
+### 2026-02-25 (3) — Piel .interruptor
+
+- Switch de estado como componente del sistema; migrados usuarios y especies.
+  `59d8031` → producción.

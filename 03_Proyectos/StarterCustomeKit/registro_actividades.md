@@ -33,3 +33,12 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 - Verificado lint + 32/32 tests + captura. Commit `6ad142a` (main).
 - Pendiente de sesión previa: 2 cards en Datos personales (Frunexis), remuneraciones
   fase D, eslabón Proceso, canales kiosco/geo.
+
+### 2026-02-25 (2) — Kit UI como sección del sidebar + nuevas pieles
+
+- Catálogo dividido en 5 páginas por categoría bajo la sección Kit UI del sidebar
+  (Controles, Navegación, Formularios, Feedback, Superficies); Items públicos y
+  admin absorbidos; Usuarios quedó a nivel principal.
+- Pieles nuevas: `.btn-accion` (acciones de fila por intención), `.tabs-carpeta`
+  (activa envuelve al panel), `.interruptor` (switch de estado), `lucideEye` para
+  acciones "ver". Todo portado a Frunexis (deployado) y KaiPetPoint.
