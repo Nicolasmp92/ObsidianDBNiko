@@ -23,3 +23,13 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-10-04 | Fix sesión SSR portado de KaiPetPoint (cookie SSR + auth + error int.) | `3abf342` 24/24 tests |
 | 2026-10-04 | Fix tooltip DomPortal (parentNode) portado de KaiPetPoint | `e949d54` + spec |
 | 2026-10-04 | Sistema de dialogos modales portado de KaiPetPoint (usuarios + items-admin a modal, confirms reemplazados) | `50891f6` en `feat/login-recordar` 25/25 |
+
+### 2026-02-25 — Catálogo vivo del kit (`/kit`)
+
+- Nueva ruta `/kit` con item "Kit UI" en el sidebar: referencia viva de todos los
+  componentes y pieles del kit (botones, chips, tabs, acordeón `.btn-colapso`,
+  formulario, `<app-dialogo>` + `confirmar()`, toasts, tarjetas, tooltip,
+  animaciones) — mapeados desde Frunexis/KPP/cabid.
+- Verificado lint + 32/32 tests + captura. Commit `6ad142a` (main).
+- Pendiente de sesión previa: 2 cards en Datos personales (Frunexis), remuneraciones
+  fase D, eslabón Proceso, canales kiosco/geo.
