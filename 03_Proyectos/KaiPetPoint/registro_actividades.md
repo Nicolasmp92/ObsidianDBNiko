@@ -48,3 +48,8 @@ proyecto: kaipetpoint
 | 2026-12-27 | Estandar SCK: piel .btn-colapso para chevron de colapso (responde a paleta + group-hover) — sidebar, turnos de caja, toggle calendario y detalle de venta | `2355784` en main; lint + 89/89 tests + build verdes |
 | 2026-12-27 | Sidebar: chevron de seccion como precursor a la izquierda (disclosure) | `5a6c09a` en main |
 | 2026-12-27 | Sidebar: linea desde centro del circulo + acento activo en seccion expandida | `076b6ec`+`df4ce8e` en main |
+
+### 2026-02-25 — Port de mejoras del kit SCK
+
+- `.btn-accion` + `.tabs-carpeta` + aire en guías verticales. 12 botones migrados
+  en 6 páginas. `3e0497a` (main). lint + 94/94 tests.

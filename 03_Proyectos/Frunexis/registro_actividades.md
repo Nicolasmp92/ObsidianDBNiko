@@ -45,3 +45,8 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 | 2026-12-28 | Login: firma NAMP sin hairline (flota sobre el fondo); SCK unificado a main (feat/login-recordar estaba desactualizada — mergeada y borrada, dev :4201 ahora sirve main) | Frunexis `2e84242`, SCK `a963681`, KPP `8efc7c2`; deploy frontend prod |
 | 2026-12-28 | Login Frunexis: horizontes como tiles 3x2 (divide-x apretaba rotulos largos); SCK: marca orbital igualada a la version canonica con cometas | Frunexis `a6548ac`, SCK `123500a`; deploy frontend prod |
 | 2026-12-28 | Login Frunexis: card a max-w-md (448px) alineada con la grilla de tiles | `13c7006` en main; deploy frontend prod |
+
+### 2026-02-25 — Port de mejoras del kit SCK + deploy
+
+- `.btn-accion` (acciones de fila por intención) + `.tabs-carpeta` + aire en guías
+  verticales. 15 botones migrados en 8 páginas. `b12fba8` → frontend en producción.
