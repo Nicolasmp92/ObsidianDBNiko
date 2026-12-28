@@ -37,7 +37,7 @@ completo. Estado por paquete de backend / feature de front:
 | Catálogo | `familias`, `especies`, `temporadas`, `especie_temporada` | ✅ maduro: activación por temporada, clonación de sets, solo-lectura en temporadas cerradas | — |
 | Campo | `cuarteles`, `labores` | ✅ maduro: ficha de cuartel con stats, formularios con skin, 409 en FK | responsable → trabajador es fase D |
 | Personal | `trabajadores`, `contratos`, `asistencias` | ✅ asistencia persistida: credencial QR revocable + marcación por escáner, dotación por contrato+temporada | **5 tabs sin persistencia**: disciplina, documentos, evaluaciones, notas, remuneraciones |
-| Packing | `recepciones`, `procesos` | ✅ implementado | **proceso no aparece como eslabón en `/lotes/{id}/cadena`**; sin pesa integrada; sin etiquetado |
+| Packing | `recepciones`, `procesos` | ✅ implementado | proceso ya es eslabón en `/lotes/{id}/cadena` (0.4.0); sin pesa integrada; sin etiquetado |
 | Trazabilidad | `lotes` | ✅ implementado | granularidad por auditar (¿lote? ¿bin? ¿pallet?) |
 | Calidad | `inspecciones` | ✅ implementado | ¿muestreo paramétrico por especie? ¿% exportable? |
 | Exportación | `embarques` | ✅ implementado | embarque simple; sin expediente documental |

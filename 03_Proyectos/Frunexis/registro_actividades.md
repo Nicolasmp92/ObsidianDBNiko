@@ -79,3 +79,30 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 - **Release 0.3.0** → producción (frunexis.namp.cl).
 - Pendiente documentado: `responsable`/`cuadrilla` texto libre → vínculo
   real a trabajadores es fase D (rendimiento por trabajador/labor/cuartel).
+
+## 2026-12-28 — Packing madurado: auditoría + ficha de recepción (0.4.0)
+
+- **Auditoría** (`desarrollo-aplicaciones`, OODA condensado rama A):
+  backend sólido (permisos `receptions.*`/`processes.*`, DTOs,
+  validación) con 5 hallazgos; frontend con déficit de madurez
+  (formularios ad-hoc, sin ficha, sin gates).
+- **Backend** (`9f93b25`): DELETE recepción con procesos → 409;
+  proceso como eslabón "Proceso packing" en `/lotes/{id}/cadena`
+  (gap documentado del MOC — cerrado); eliminar/recambiar proceso
+  recalcula recepción (procesada → recibida si queda sin procesos);
+  lote avanza recibido → procesado al primer proceso; validación
+  400 si clasificados > entrada; `procesos?recepcionId=`.
+- **Frontend**: ficha `/packing/recepciones/:id` (identidad + tabs
+  Resumen/Procesos + stats: procesos, kg neto, kg procesados,
+  % exportación); diálogos compartidos `recepcion-form`/`proceso-form`
+  con labels + `.input` + balance kg en vivo; gates de permisos;
+  ojo en filas; buscador en procesos; recepción enlaza a ficha.
+- **Smoke API local**: 400 suma kg, 409 con procesos, recepción
+  recibida tras borrar proceso, lote campo→recibido→procesado,
+  eslabón proceso en cadena, filtro `?recepcionId=` — todo verde.
+- **Specs**: `back/packing.md` + `front/packing.md` en el vault.
+- **Release 0.4.0** → producción (backend + frontend).
+- Bonus en el mismo deploy: modal de usuarios renovada (puerto de
+  SCK con roles dinámicos del backend, 0.3.1).
+- Pendiente documentado: pesa integrada y etiquetado siguen fuera
+  (fase B completa); `responsable` texto libre → fase D.
