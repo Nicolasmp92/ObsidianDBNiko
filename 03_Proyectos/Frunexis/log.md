@@ -118,3 +118,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO (front)** — Gates compuestos `editable() && permiso` (`species.*`, `species_families.*`, `seasons.*`): rol sin edición ve catálogo solo-lectura. Los 4 diálogos (familia, especie, clonar, temporada) migran a `.input` + labels reales + `.btn`; `vigente` de checkbox a `.interruptor` con hint; `alert()` ×3 → toasts. Catálogo NO recibe ficha (dato de referencia — el acordeón es su vista de lectura).
 - **HECHO** — Verificación: backend compila, lint limpio, 30/30 tests, verificado en pantalla (diálogo temporada con interruptor + gates aplicados). Specs `back/catalogo.md` + `front/catalogo.md` en vault.
 - **HECHO** — Merge `feat/maduracion-catalogo` → `main` (`7d39eaf`), deploy backend+frontend a producción. Incidencia: `docker compose up` lanzado desde `~/frunexis-src` (sin `.env`) dejó postgres unhealthy — corregido desplegando desde `/opt/frunexis` (dir real con `.env`); stack verificado healthy, front 302 + api 401.
+
+## 2026-12-28 (2) — Validaciones del diálogo de temporada + fix interruptor
+
+- **FIX** — El `.interruptor` de vigente iba en el `<button>` con translate manual; la piel espera `<span>` interno que se desliza con `.interruptor-activo`. Alineado al markup de usuarios (`5f73439`).
+- **HECHO (back)** — `TemporadasController.validar`: `vigente` exige temporada no-terminada (`fechaFin >= hoy`) y estado `activa` → 400 si no. Antes podía quedar vigente una temporada cerrada del pasado (estado inconsistente detectado en la BD de dev, saneado por API: T2324→cerrada, T2627→vigente).
+- **HECHO (front)** — "Temporada vigente" ahora es bloque propio con borde y explicación de impacto; mensajes por campo obligatorio, fin<inicio, error bloqueante si vigente terminó/no activa, aviso ámbar si aún no comienza; encender vigente alinea estado a activa. Estados del select explican cada opción.
+- **HECHO** — Merge `fix/validaciones-temporada` → `main` (`a6fec14`), deploy backend+frontend a producción.
