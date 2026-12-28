@@ -50,3 +50,9 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 
 - `.btn-accion` (acciones de fila por intención) + `.tabs-carpeta` + aire en guías
   verticales. 15 botones migrados en 8 páginas. `b12fba8` → frontend en producción.
+
+### 2026-02-25 (2) — Acciones de fila con iconos
+
+- Migración texto→`.btn-accion` icono: ver=ojo, editar=lápiz, eliminar=peligro en
+  trabajadores + especies + temporadas + contratos + 4 tabs hoja de vida.
+  `e03eed8` → producción. Regla en SCK: `lucideEye` para "ver", lupa para "buscar".
