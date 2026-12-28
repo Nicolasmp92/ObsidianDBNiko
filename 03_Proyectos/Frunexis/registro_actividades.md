@@ -61,3 +61,21 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 
 - Switch de estado como componente del sistema; migrados usuarios y especies.
   `59d8031` → producción.
+
+## 2026-12-28 — Campo madurado: auditoría + ficha de cuartel (0.3.0)
+
+- **Auditoría** (`auditoria-evidencia` + `desarrollo-aplicaciones`): veredicto
+  APTO_CON_OBSERVACIONES. Backend sólido (permisos, validación, DTOs);
+  hallazgos: DELETE cuartel con labores → FK 500, kgCosechados en
+  cualquier tipo, formularios con inputs ad-hoc sin labels, sin ficha.
+- **Backend** (`e52bc33`): DELETE cuartel con labores → 409 honesto
+  ("tiene N labores: desactívalo o elimina sus labores primero");
+  kgCosechados solo se persiste en cosecha. Smoke verificado en local.
+- **Frontend**: ficha `/campo/cuarteles/:id` — identidad + tabs
+  Resumen/Labores + stats (labores, kg, kg/ha, última labor); formularios
+  compartidos `cuartel-form`/`labor-form` (labels + .input + .interruptor);
+  gates `fields.*`/`field_tasks.*`; ojo "ver ficha" en filas.
+- **Specs**: `back/campo.md` + `front/campo.md` en el vault.
+- **Release 0.3.0** → producción (frunexis.namp.cl).
+- Pendiente documentado: `responsable`/`cuadrilla` texto libre → vínculo
+  real a trabajadores es fase D (rendimiento por trabajador/labor/cuartel).

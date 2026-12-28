@@ -35,7 +35,7 @@ completo. Estado por paquete de backend / feature de front:
 | Dominio | Entidades | Estado | Brecha conocida |
 |---|---|---|---|
 | Catálogo | `familias`, `especies`, `temporadas`, `especie_temporada` | ✅ maduro: activación por temporada, clonación de sets, solo-lectura en temporadas cerradas | — |
-| Campo | `cuarteles`, `labores` | ✅ implementado | madurez por auditar |
+| Campo | `cuarteles`, `labores` | ✅ maduro: ficha de cuartel con stats, formularios con skin, 409 en FK | responsable → trabajador es fase D |
 | Personal | `trabajadores`, `contratos`, `asistencias` | ✅ asistencia persistida: credencial QR revocable + marcación por escáner, dotación por contrato+temporada | **5 tabs sin persistencia**: disciplina, documentos, evaluaciones, notas, remuneraciones |
 | Packing | `recepciones`, `procesos` | ✅ implementado | **proceso no aparece como eslabón en `/lotes/{id}/cadena`**; sin pesa integrada; sin etiquetado |
 | Trazabilidad | `lotes` | ✅ implementado | granularidad por auditar (¿lote? ¿bin? ¿pallet?) |
