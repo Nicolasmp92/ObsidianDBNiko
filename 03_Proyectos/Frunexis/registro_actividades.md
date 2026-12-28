@@ -43,3 +43,4 @@ Tabla estructurada **append-only**. Una fila por actividad verificable; las fila
 - Backlog: remuneraciones (fase D RRHH), eslabon Proceso en cadena de trazabilidad, canales kiosco/geo para marcacion.
 | 2026-12-28 | Login: firma NAMP como footer fijo (hairline + marca orbital h-10, centrada) en Frunexis/SCK/KPP; cabid recibe el credito en el pie global del sitio; regla en frontend-standards | Frunexis `25ebe9b`, SCK `b4162f2`, KPP `e03a10f`, cabid `90bbc4e`; deploy frontend prod |
 | 2026-12-28 | Login: firma NAMP sin hairline (flota sobre el fondo); SCK unificado a main (feat/login-recordar estaba desactualizada — mergeada y borrada, dev :4201 ahora sirve main) | Frunexis `2e84242`, SCK `a963681`, KPP `8efc7c2`; deploy frontend prod |
+| 2026-12-28 | Login Frunexis: horizontes como tiles 3x2 (divide-x apretaba rotulos largos); SCK: marca orbital igualada a la version canonica con cometas | Frunexis `a6548ac`, SCK `123500a`; deploy frontend prod |
