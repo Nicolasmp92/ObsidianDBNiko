@@ -125,3 +125,9 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO (back)** — `TemporadasController.validar`: `vigente` exige temporada no-terminada (`fechaFin >= hoy`) y estado `activa` → 400 si no. Antes podía quedar vigente una temporada cerrada del pasado (estado inconsistente detectado en la BD de dev, saneado por API: T2324→cerrada, T2627→vigente).
 - **HECHO (front)** — "Temporada vigente" ahora es bloque propio con borde y explicación de impacto; mensajes por campo obligatorio, fin<inicio, error bloqueante si vigente terminó/no activa, aviso ámbar si aún no comienza; encender vigente alinea estado a activa. Estados del select explican cada opción.
 - **HECHO** — Merge `fix/validaciones-temporada` → `main` (`a6fec14`), deploy backend+frontend a producción.
+
+## 2026-12-28 (3) — Usuarios demo + icono en pill de rol
+
+- **HECHO (back)** — `DataSeeder.sembrarAcceso`: una cuenta demo por rol de negocio (administrador, encargado-personal, supervisor, jefe-packing, inspector-calidad, encargado-exportacion, consulta) + una inactiva, clave `demo1234`, idempotente por correo. Nuevo flag `frunexis.seed.demo` (`FRUNEXIS_SEED_DEMO`): true en dev, false explícito en docker-compose — producción nunca siembra cuentas con clave conocida.
+- **HECHO (front)** — La pill de rol de cada fila lleva el icono del rol (mismo de las tarjetas del diálogo); el mapa `iconoRol` cubre los 8 roles del seed.
+- **HECHO** — Merge `feat/usuarios-demo-e-iconos` → `main` (`9f161db`), deploy backend+frontend; verificado `FRUNEXIS_SEED_DEMO=false` en el contenedor de prod.
