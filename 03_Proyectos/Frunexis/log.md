@@ -131,3 +131,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **HECHO (back)** — `DataSeeder.sembrarAcceso`: una cuenta demo por rol de negocio (administrador, encargado-personal, supervisor, jefe-packing, inspector-calidad, encargado-exportacion, consulta) + una inactiva, clave `demo1234`, idempotente por correo. Nuevo flag `frunexis.seed.demo` (`FRUNEXIS_SEED_DEMO`): true en dev, false explícito en docker-compose — producción nunca siembra cuentas con clave conocida.
 - **HECHO (front)** — La pill de rol de cada fila lleva el icono del rol (mismo de las tarjetas del diálogo); el mapa `iconoRol` cubre los 8 roles del seed.
 - **HECHO** — Merge `feat/usuarios-demo-e-iconos` → `main` (`9f161db`), deploy backend+frontend; verificado `FRUNEXIS_SEED_DEMO=false` en el contenedor de prod.
+
+## 2026-12-28 (4) — Modal de permisos rediseñada: solo extras reales
+
+- **REDISEÑO** — Antes: ~74 chips indiferenciados incluyendo los que el rol ya cubre (marcarlos no cambiaba el acceso efectivo). Ahora: zona editable solo con permisos NO cubiertos por el rol, agrupados por categoría + buscador; los cubiertos van en un plegable read-only con check. Contexto (rol + conteo), título "Permisos extra de X", contador en Guardar, estado vacío para roles completos.
+- **HECHO** — Merge `feat/permisos-extra-modal` → `main` (`97eb341`), deploy frontend a producción. Verificado en vivo con supervisor (19 cubiertos → solo ~30 extras asignables).
