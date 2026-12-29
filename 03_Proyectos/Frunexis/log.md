@@ -241,3 +241,14 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **DEPLOY** — Corregido el destino: el stack de producción vive en `/opt/frunexis` (con `.env`), no en `~/frunexis-src` (espejo de fuentes). Correr `docker compose` en frunexis-src redeclara el proyecto `frunexis` sin env → postgres queda unhealthy y los contenedores en Created. Deploy correcto: tar de `src/`+`package.json` → `/opt/frunexis` + `frunexis-src`, luego `docker compose up -d --build frontend` en `/opt/frunexis`.
 - **VERIFICADO** — Playwright: selector 2024-2025 → vista salta y muestra banner ámbar + chip "Temporada cerrada — solo lectura"; "Cosecha" creada navega a su carpeta con formulario prefijado; móvil 360 exacto. Lint + 30/30 tests.
 - **HECHO** — Commit `60c64a9` a `main`, versión 0.7.2, deploy frontend a producción (front 302 / api 401 OK).
+
+## 2026-12-30 (4) — Seguridad: edición excepcional en temporada cerrada
+
+- **MODELO** — Nuevo paquete `seguridad`: `DesbloqueoTemporada` (temporada + usuario + motivo + `expiraEn` = +4h) y `AuditoriaEvento` (append-only: usuario, acción en clave punto, detalle). La fila del desbloqueo es en sí el registro del habilitamiento; cada mutación bajo él escribe su propio evento.
+- **PERMISO** — `seasons.override` nuevo en `acceso.json`, otorgado al rol `administrador` (super-admin lo toma por "*"; el seeder sincroniza roles existentes).
+- **API** — `POST /api/seguridad/desbloqueos` {temporadaId, clave, motivo}: valida la clave CONTRA LA CUENTA DEL USUARIO (no cualquiera), rechaza temporada vigente (409) y clave errada (422). `GET ...?temporadaId=` devuelve {activa, expiraEn} del usuario actual.
+- **GUARD** — `ContratosController.verificarEditable` ahora acepta el desbloqueo vigente; `auditarSiCerrada` registra `contrato.crear/editar/eliminar` con detalle en temporadas cerradas.
+- **FRONT** — Chip "Temporada cerrada — solo lectura" + botón "Habilitar edición" (visible solo con `seasons.override`) → diálogo con candado: explica la auditoría, pide contraseña + motivo opcional, muestra el error de clave inline. Al habilitar, el chip pasa a "Edición habilitada — hasta HH:mm" y la vista se vuelve editable. En ambos niveles del drill (carpetas y lista).
+- **VERIFICADO** — curl: clave errada 422 "La clave ingresada no coincide", correcta 201 con expiraEn; contrato creado en temporada cerrada (antes 409); psql confirma `temporada.desbloqueo` (con motivo) + `contrato.crear` en `auditoria_eventos`. Playwright: botón, diálogo, error inline, chip con hora de caducidad.
+- **HECHO** — Commit `34e6856` a `main`, versión 0.7.3, deploy front+backend a producción (`/api/seguridad/desbloqueos` 401 protegido en frunexis.namp.cl).
+- **RECORDATORIO DEPLOY** — el stack de producción es `/opt/frunexis` (con `.env`); `~/frunexis-src` es espejo de fuentes. El tar de deploy debe excluir `backend/target` (binarios bloqueados por mvn local) y `node_modules`/`dist`/`.angular`/`tmp_ux`.
