@@ -152,3 +152,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 
 - **FIX** — La pill activo/inactivo pasaba a una segunda línea flotante junto al ⋮. Ahora vive en la línea nombre+rol del bloque de identidad (`flex-wrap`, `sm:hidden`): rol largo envuelve entero a su línea (`max-w-full` + truncate interno), rol corto queda inline con el nombre. El ⋮ queda anclado a la derecha en primera línea; fila propia solo muestra identidad.
 - **HECHO** — Verificado a 360px con Playwright (sin scroll horizontal, menú abre). Commit `22d6c87` a `main`, deploy frontend a producción.
+
+## 2026-12-29 (4) — Fila de usuarios: esqueleto uniforme en móvil
+
+- **FIX (layout)** — Squint test: las filas no compartían esqueleto — `activo` saltaba de línea según el largo del rol y los badges envolvían casualmente (Andrés llegaba a 4 líneas). Ahora un `basis-full sm:hidden` fuerza salto determinista: `nombre + estado` / `rol` (línea propia completa) / `correo` — toda fila idéntica, `⋮` centrado a la derecha, sin líneas huérfanas.
+- **HECHO** — Verificado a 360px con Playwright + `impeccable detect` sin hallazgos, lint + 30/30 tests. Commit `a323e68` a `main`, deploy frontend a producción.
