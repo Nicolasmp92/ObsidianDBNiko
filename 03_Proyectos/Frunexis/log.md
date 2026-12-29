@@ -183,3 +183,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **ESPECIES** — Header de familia: sus 4 acciones (activar todas, + especie, editar, eliminar) colapsan en `⋮` móvil. Diálogos de familia y especie: el `<select>` de estado se reemplazó por el `.interruptor` del kit (role=switch, tamaño .input) — coherentes con las filas de la propia página.
 - **FAB** — z-40 → z-30: ya no queda sobre el backdrop del drawer móvil.
 - **HECHO** — Playwright 10 rutas a 360px: scrollWidth 360 en todas, menú lote verificado (Ver ficha/Editar/Eliminar). Lint + 30/30 tests. Commits `4456b0c` + `96d1596` (.gitignore para tmp_ux/capturas QA), deploy frontend a producción.
+
+## 2026-12-29 (9) — Panel poblado: endpoint agregado /api/reportes/resumen
+
+- **FEATURE** — `GET /api/reportes/resumen?temporadaId=` (nuevo paquete `reportes`) consolida en una llamada: lotes (total, kg, conteo por etapa), recepciones (total, kgNeto, rechazadas), procesos (kg entrada/exportación/segunda/desecho, en curso), inspecciones (por resultado, prom. defectos y Brix), embarques (kg, cajas, arribados) y personal (activos, contratos, marcaciones hoy, labores del período). Cada sección devuelve `null` sin el permiso `.view` del módulo — el front omite la tarjeta en vez de mostrar ceros falsos.
+- **FRONT** — `dashboard.page.ts` reconstruido: 4 KPIs del flujo kg (cosecha→recepción→exportación→embarque, con % de conversión) enlazando a cada módulo, chips de lotes por etapa y 5 fichas por módulo con link "Ver …". `httpResource` reactivo a la temporada seleccionada en el topbar — cambiar temporada recarga el resumen.
+- **VERIFICADO** — Endpoint probado con JWT real (temporada vigente: 7000 kg cosechados → 4780 recepcionados → 4100 exportación → 820 cajas), Playwright 360/1280 (scrollWidth exacto, grilla 2-col móvil), lint + 30/30 tests. Versión 0.7.0.
+- **HECHO** — Commit `65b63d6` a `main`, deploy front+backend a producción (endpoint nuevo — 401 protegido verificado en frunexis.namp.cl).
