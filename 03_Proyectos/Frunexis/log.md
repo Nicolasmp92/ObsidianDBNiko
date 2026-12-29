@@ -157,3 +157,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 
 - **FIX (layout)** — Squint test: las filas no compartían esqueleto — `activo` saltaba de línea según el largo del rol y los badges envolvían casualmente (Andrés llegaba a 4 líneas). Ahora un `basis-full sm:hidden` fuerza salto determinista: `nombre + estado` / `rol` (línea propia completa) / `correo` — toda fila idéntica, `⋮` centrado a la derecha, sin líneas huérfanas.
 - **HECHO** — Verificado a 360px con Playwright + `impeccable detect` sin hallazgos, lint + 30/30 tests. Commit `a323e68` a `main`, deploy frontend a producción.
+
+## 2026-12-29 (5) — Fila de usuarios: correo y rol intercambiados en móvil
+
+- **FIX** — Esqueleto móvil ahora `nombre + estado` / `correo` / `rol` (badge-footer): el bloque de identidad textual queda junto arriba y los atributos cierran la fila. Implementado con `order` + `basis-full` en el mismo flex-wrap, sin duplicar markup; desktop (`sm+`) intacto.
+- **HECHO** — Verificado a 360px y 1280px con Playwright, lint + 30/30 tests. Commit `a57feaa` a `main`, deploy frontend a producción.
