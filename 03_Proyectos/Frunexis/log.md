@@ -176,3 +176,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **FIX** — "1 contratos" → plural correcto en tarjetas de especie.
 - **REGISTRADO (abierto)** — Sistémico: filas de lista con botones inline truncan contenido a 360px en lotes ("L 4"), recepciones, procesos, inspecciones, embarques, trabajadores — recomendación: extender el patrón `⋮`+presencia de usuarios. Menor: header de familia saturado; FAB sobre backdrop del drawer.
 - **HECHO** — Commits `81a7402`+`9ed8cd2` (retira tmp_ux accidentalmente commiteado), deploy frontend a producción.
+
+## 2026-12-29 (8) — Cierre de abiertos de la auditoría: ⋮ sistémico + interruptores en especies
+
+- **SISTÉMICO RESUELTO** — Las 9 listas con acciones inline (trabajadores, recepciones, procesos, inspecciones, embarques, lotes, labores, cuarteles, temporadas) encapsulan sus botones en menú hamburguesa CDK bajo `sm`; desktop conserva los iconos. A 360px el contenido deja de aplastarse (lotes pasó de "L 4" a código completo).
+- **ESPECIES** — Header de familia: sus 4 acciones (activar todas, + especie, editar, eliminar) colapsan en `⋮` móvil. Diálogos de familia y especie: el `<select>` de estado se reemplazó por el `.interruptor` del kit (role=switch, tamaño .input) — coherentes con las filas de la propia página.
+- **FAB** — z-40 → z-30: ya no queda sobre el backdrop del drawer móvil.
+- **HECHO** — Playwright 10 rutas a 360px: scrollWidth 360 en todas, menú lote verificado (Ver ficha/Editar/Eliminar). Lint + 30/30 tests. Commits `4456b0c` + `96d1596` (.gitignore para tmp_ux/capturas QA), deploy frontend a producción.
