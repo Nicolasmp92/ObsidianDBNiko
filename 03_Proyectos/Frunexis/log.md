@@ -136,3 +136,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 
 - **REDISEÑO** — Antes: ~74 chips indiferenciados incluyendo los que el rol ya cubre (marcarlos no cambiaba el acceso efectivo). Ahora: zona editable solo con permisos NO cubiertos por el rol, agrupados por categoría + buscador; los cubiertos van en un plegable read-only con check. Contexto (rol + conteo), título "Permisos extra de X", contador en Guardar, estado vacío para roles completos.
 - **HECHO** — Merge `feat/permisos-extra-modal` → `main` (`97eb341`), deploy frontend a producción. Verificado en vivo con supervisor (19 cubiertos → solo ~30 extras asignables).
+
+## 2026-12-29 — Fila de usuarios responsiva
+
+- **FIX** — Al envolver, los controles de la fila de usuarios caían a la segunda línea pegados a la izquierda. Ahora `ms-auto` + `justify-end` los mantiene alineados al borde derecho; pill de permisos se oculta bajo `md` y etiqueta activo/inactivo bajo `sm` (el switch comunica el estado por color).
+- **HECHO** — Merge `fix/usuarios-responsivo` → `main` (`7dd3a7a`), deploy frontend a producción.
