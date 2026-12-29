@@ -19,3 +19,9 @@ Server: `ssh cabid` → 172.16.0.190 (cabid-uoh), app en `/opt/cabid/app` (copia
 - **RIESGO** — `cabid.cl` resuelve a 198.12.239.238 (sitio ANTIGUO); el nuevo está solo en la IP interna. Falta cutover DNS (o que la UOH apunte el dominio al server nuevo). Evento de prueba en prod con `urlExterna:"asdasd"` — limpiar desde admin.
 - **RIESGO** — Postgres local de este equipo tiene rol `cabid_user` con clave desconocida (no es `cabid_dev`). Resetear con `sudo -u postgres psql -c "ALTER USER cabid_user WITH PASSWORD 'cabid_dev';"` si se quiere backend local.
 - **PENDIENTE** — Borrar rama remota `feat/iconos-material` (ya mergeada). Tests de integración backend (H2/Testcontainers). Systemd ya existe; falta respaldo del dir uploads.
+
+## 2026-12-29 — Stack dev completo levantado
+
+- **RESUELTO** — La BD `cabid` nunca existió en el postgres nativo (PG18) de este equipo y la clave del superusuario `postgres` no está documentada. Workaround: contenedor docker `cabid-db` (postgres:18-alpine, `127.0.0.1:5440→5432`, `--restart unless-stopped`, claves dev estándar `cabid_user`/`cabid_dev`). Backend corre con `CABID_DB_URL=jdbc:postgresql://localhost:5440/cabid` + `SERVER_PORT=8083` (el :8080 lo ocupa iplacexlab-dspace). `proxy.conf.cjs` ahora soporta `CABID_API_URL` como los demás proyectos (commit `11a20d4`).
+- **OJO** — La BD docker parte vacía: schema por JPA/Flyway al arrancar; seed de usuarios si aplica. Si se quiere migrar al postgres nativo después: `docker exec cabid-db pg_dump -U cabid_user cabid > cabid.sql` + restore en la nativa cuando exista la clave del superusuario.
+- **STACK** — front :4200 → proxy → :8083 → pg docker :5440. Verificado login 400 (validación viva).
