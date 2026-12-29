@@ -205,3 +205,11 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **XLSX** — Hoja "Especies" segunda tras el Resumen: Especie / Lotes / Kg cosechados / Kg recepcionados / Kg exportación.
 - **VERIFICADO** — Temporada vigente: Cereza 4.800→4.780→4.100 kg, Mandarina 2.200 kg en campo. Playwright 360/1280 OK, lint + 30/30 tests.
 - **HECHO** — Commit `825a0a3` a `main`, deploy front+backend a producción.
+
+## 2026-12-29 (12) — Panel: ficha didáctica por especie + informe individual
+
+- **FEATURE** — `GET /api/reportes/especie/{id}?temporadaId=` (JSON) y `/api/reportes/especie.xlsx`: una especie concreta muestra sus KPIs (lotes, kg cosechado/recepcionado/exportado) y todas sus tablas de movimientos filtradas — y descarga `frunexis-<especie>-<temporada>.xlsx`.
+- **REFACTOR** — Las hojas de detalle pasan a `SeccionTabla` (titulo + columnas + filas) compartida entre el JSON por especie y el writer XLSX; `seccionesDetalle(auth, temporada, especieId)` aplica el mismo gating `.view` por sección. Finders `AndEspecie_Id` en 6 repositorios (inspecciones/embarques filtran vía `lote.especie`).
+- **FRONT** — Nueva ruta `/panel/especies/:especieId`: cabecera con volver al Panel + botón "Descargar informe", 4 KPIs, y cada sección como tabla genérica (scroll interno en móvil). Las filas de "Por especie" en el Panel enlazan a su ficha ("Sin especie" queda sin link).
+- **VERIFICADO** — Cereza: 4.800→4.780→4.100 kg con sus 6 tablas (1 movimiento cada una), xlsx de 7 hojas, Playwright 360/1280 OK. Lint + 30/30 tests.
+- **HECHO** — Commit `1b4a7d4` a `main`, deploy front+backend a producción.
