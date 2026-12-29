@@ -167,3 +167,12 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 
 - **REDISEÑO** — Diagnóstico: la fila era líneas apiladas + un ⋮ flotante; la pill `activo` competía con el nombre, el rol gastaba una pill a ancho completo y el avatar no comunicaba nada. Nueva disposición: **punto de presencia en el avatar** (verde/gris, `ring-surface`, + sr-only) reemplaza la pill de estado; **el rol pierde el chrome de pill** y pasa a icono del rol + texto `font-medium` (el icono conserva tinte `primary` en roles con poder); **`⋮` anclado arriba** (`self-start`) junto al nombre; avatar a `h-10`. Desktop intacto salvo el punto de presencia (lenguaje consistente).
 - **HECHO** — Verificado 360px/1280px con Playwright, `impeccable detect` limpio, lint + 30/30 tests. Commit `d08b991` a `main`, deploy frontend a producción.
+
+## 2026-12-29 (7) — Auditoría UX completa: 20 rutas × 2 viewports + sondas de interacción
+
+- **BARRIDO** — Playwright: 20 rutas autenticadas a 360px y 1280px, 0 errores de consola; 11/11 diálogos abren/cierran, tabs de fichas OK, buscadores filtran en vivo, topbar completo (drawer, temporada, notif, usuario). Registro en `front/usabilidad-2026-12-29.md` con 6 casos hipotéticos (inspector en terreno, jefe packing, admin, supervisor nocturno, catálogo, consulta).
+- **FIX** — `especies` desbordaba a 412px en móvil: grupos de facetas → `overflow-x-auto` (swipe interno). Botones `+` del header sin `aria-label` → label+tooltip.
+- **FIX** — Tema inalcanzable en móvil (toggle `sm:flex`, sin alternativa) → item "Tema" en menú de usuario (`sm:hidden`), verificado ciclando.
+- **FIX** — "1 contratos" → plural correcto en tarjetas de especie.
+- **REGISTRADO (abierto)** — Sistémico: filas de lista con botones inline truncan contenido a 360px en lotes ("L 4"), recepciones, procesos, inspecciones, embarques, trabajadores — recomendación: extender el patrón `⋮`+presencia de usuarios. Menor: header de familia saturado; FAB sobre backdrop del drawer.
+- **HECHO** — Commits `81a7402`+`9ed8cd2` (retira tmp_ux accidentalmente commiteado), deploy frontend a producción.
