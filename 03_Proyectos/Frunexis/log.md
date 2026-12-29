@@ -213,3 +213,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **FRONT** — Nueva ruta `/panel/especies/:especieId`: cabecera con volver al Panel + botón "Descargar informe", 4 KPIs, y cada sección como tabla genérica (scroll interno en móvil). Las filas de "Por especie" en el Panel enlazan a su ficha ("Sin especie" queda sin link).
 - **VERIFICADO** — Cereza: 4.800→4.780→4.100 kg con sus 6 tablas (1 movimiento cada una), xlsx de 7 hojas, Playwright 360/1280 OK. Lint + 30/30 tests.
 - **HECHO** — Commit `1b4a7d4` a `main`, deploy front+backend a producción.
+
+## 2026-12-29 (13) — Panel: iconos por módulo en KPIs y tarjetas
+
+- **STYLE** — KPIs del flujo kg con icono lucide a la derecha del rótulo (sprout/packageOpen/boxes/ship) y títulos de sección con icono + rótulo replicando el lenguaje del sidebar (waypoints, grape, boxes, packageOpen, microscope, ship, hardHat). En la ficha de especie, las tablas genéricas toman su icono de un mapa título→lucide.
+- **HECHO** — Lint + 30/30 tests, capturas 360/1280. Commit `e65c1e6` a `main`, deploy frontend a producción.
