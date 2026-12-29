@@ -162,3 +162,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 
 - **FIX** — Esqueleto móvil ahora `nombre + estado` / `correo` / `rol` (badge-footer): el bloque de identidad textual queda junto arriba y los atributos cierran la fila. Implementado con `order` + `basis-full` en el mismo flex-wrap, sin duplicar markup; desktop (`sm+`) intacto.
 - **HECHO** — Verificado a 360px y 1280px con Playwright, lint + 30/30 tests. Commit `a57feaa` a `main`, deploy frontend a producción.
+
+## 2026-12-29 (6) — Rediseño de la fila de usuarios en móvil (skills impeccable + frontend-design)
+
+- **REDISEÑO** — Diagnóstico: la fila era líneas apiladas + un ⋮ flotante; la pill `activo` competía con el nombre, el rol gastaba una pill a ancho completo y el avatar no comunicaba nada. Nueva disposición: **punto de presencia en el avatar** (verde/gris, `ring-surface`, + sr-only) reemplaza la pill de estado; **el rol pierde el chrome de pill** y pasa a icono del rol + texto `font-medium` (el icono conserva tinte `primary` en roles con poder); **`⋮` anclado arriba** (`self-start`) junto al nombre; avatar a `h-10`. Desktop intacto salvo el punto de presencia (lenguaje consistente).
+- **HECHO** — Verificado 360px/1280px con Playwright, `impeccable detect` limpio, lint + 30/30 tests. Commit `d08b991` a `main`, deploy frontend a producción.
