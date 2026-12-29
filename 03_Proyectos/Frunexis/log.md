@@ -218,3 +218,26 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 
 - **STYLE** — KPIs del flujo kg con icono lucide a la derecha del rótulo (sprout/packageOpen/boxes/ship) y títulos de sección con icono + rótulo replicando el lenguaje del sidebar (waypoints, grape, boxes, packageOpen, microscope, ship, hardHat). En la ficha de especie, las tablas genéricas toman su icono de un mapa título→lucide.
 - **HECHO** — Lint + 30/30 tests, capturas 360/1280. Commit `e65c1e6` a `main`, deploy frontend a producción.
+
+## 2026-12-30 (1) — Personal: nacionalidad/género como catálogos cerrados + ficha compacta
+
+- **FEATURE** — `src/app/features/personal/catalogos-personales.ts`: `NACIONALIDADES` (186 gentilicios, Chilena primero) alimenta un `<select>` — el input libre ensuciaba la reportería. `GENEROS` con opciones inclusivas (Femenino/Masculino/No binario/Otro-no declarado) + `etiquetaGenero()` para mostrar etiqueta en la ficha en vez del valor crudo.
+- **FIX** — Ficha de trabajador: los 9 campos de "Datos personales" pasan de dt/dd apilado (2 líneas por campo) a filas etiqueta–valor en una línea, grilla de 2 columnas en desktop.
+- **VERIFICADO** — Playwright: select con 185 opciones, género con las 5 opciones (Sin especificar + 4), ficha 360px scrollWidth 360. Lint + 30/30 tests.
+- **HECHO** — Commit `e4ae019` a `main`, versión 0.7.1.
+
+## 2026-12-30 (2) — Perfil: contraste del selector de paletas (3 repos)
+
+- **FIX** — El botón de paleta seleccionada pintaba `bg-primary-soft` (tinte claro del acento por `[attr.data-paleta]` propio) pero el texto heredaba el color del tema → blanco sobre rosa claro en modo oscuro. `[class.text-primary]` en la opción activa (mismo archivo, `perfil.page.ts`) en SCK, Frunexis y KaiPetPoint. cabid no tiene selector de acento.
+- **HECHO** — Commit `0df95c1` en Frunexis a `main`.
+
+## 2026-12-30 (3) — Contratos: agrupación por carpetas + banner de temporada no vigente
+
+- **REDISEÑO** — El nivel 2 del drill-down ya no agrupa por especie: agrupa por `carpeta`, campo libre que ya existía en `Contrato` — el usuario crea carpetas (por área, faena, cliente) con un campo "Nueva carpeta" en la grilla; "Sin carpeta" recoge los contratos sin agrupar (sentinela `CONTRATOS_SIN_CARPETA` en models.ts). Ruta `.../temporada/:temporadaId/carpeta/:carpeta`.
+- **LISTA** — `contratos-lista.page.ts`: la especie pasa a ser select opcional del formulario (ya no la fija la ruta); el campo carpeta se prefija desde la ruta y sugiere las carpetas existentes de la temporada vía `<datalist>`; cada fila muestra chip de especie.
+- **FIX** — Bug de temporada congelada: `temporadaId`/`especieId` se leían del `snapshot.paramMap` una sola vez — el router reutilizaba el componente y la vista mostraba la temporada anterior aunque el selector dijera otra. Ahora `toSignal(paramMap)` → ids computados reactivos en ambas páginas.
+- **BANNER GLOBAL** — `shell.component.ts`: cinta ámbar bajo el topbar cuando la temporada seleccionada no es la vigente — "Estás gestionando X — la vigente es Y · Volver a la vigente" (llama `temporada.seleccionar(vigente.id)`). Aparece en TODA la app, no solo contratos.
+- **TRAMPA** — `(ngSubmit)` sin `FormGroup`/`FormsModule` nunca dispara (ngSubmit es output de directivas de form, no evento DOM): el submit nativo recargaba la página. Reemplazado por `(click)` + `(keydown.enter)` directos — un solo campo no justifica FormsModule.
+- **DEPLOY** — Corregido el destino: el stack de producción vive en `/opt/frunexis` (con `.env`), no en `~/frunexis-src` (espejo de fuentes). Correr `docker compose` en frunexis-src redeclara el proyecto `frunexis` sin env → postgres queda unhealthy y los contenedores en Created. Deploy correcto: tar de `src/`+`package.json` → `/opt/frunexis` + `frunexis-src`, luego `docker compose up -d --build frontend` en `/opt/frunexis`.
+- **VERIFICADO** — Playwright: selector 2024-2025 → vista salta y muestra banner ámbar + chip "Temporada cerrada — solo lectura"; "Cosecha" creada navega a su carpeta con formulario prefijado; móvil 360 exacto. Lint + 30/30 tests.
+- **HECHO** — Commit `60c64a9` a `main`, versión 0.7.2, deploy frontend a producción (front 302 / api 401 OK).
