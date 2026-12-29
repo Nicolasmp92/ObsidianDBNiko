@@ -147,3 +147,8 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **FIX** — La píldora de rol (icono + nombre) pasa del grupo de controles al bloque de identidad: nombre + rol en una línea (`truncate` en nombre, pill `shrink-0`), correo debajo.
 - **FEAT** — En `<sm` las acciones de fila se encapsulan en un menú CDK (`cdkMenuTrigger` + `lucideEllipsisVertical` en `.btn-accion`): Editar / Permisos extra / Activar-Desactivar / hairline / Eliminar (danger). El estado queda como pill junto al botón; la fila propia solo muestra la pill (sin menú — autogestión por `/perfil`). En `sm+` se conservan los controles inline. Icono registrado en `provideIcons` raíz.
 - **HECHO** — Verificado a 360px con Playwright: sin scroll horizontal, menú abre y renderiza las 4 acciones. Lint + 30/30 tests. Commit `12f2f97` directo a `main`, deploy frontend a producción (front 302). Nota: `~/frunexis-src` en el VPS es copia plana (sin `.git`) — sync por scp + `docker cp` a `/opt/frunexis`.
+
+## 2026-12-29 (3) — Fila de usuarios: estado dentro de la identidad en móvil
+
+- **FIX** — La pill activo/inactivo pasaba a una segunda línea flotante junto al ⋮. Ahora vive en la línea nombre+rol del bloque de identidad (`flex-wrap`, `sm:hidden`): rol largo envuelve entero a su línea (`max-w-full` + truncate interno), rol corto queda inline con el nombre. El ⋮ queda anclado a la derecha en primera línea; fila propia solo muestra identidad.
+- **HECHO** — Verificado a 360px con Playwright (sin scroll horizontal, menú abre). Commit `22d6c87` a `main`, deploy frontend a producción.
