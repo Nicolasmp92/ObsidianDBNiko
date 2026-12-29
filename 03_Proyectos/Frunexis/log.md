@@ -190,3 +190,10 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **FRONT** — `dashboard.page.ts` reconstruido: 4 KPIs del flujo kg (cosecha→recepción→exportación→embarque, con % de conversión) enlazando a cada módulo, chips de lotes por etapa y 5 fichas por módulo con link "Ver …". `httpResource` reactivo a la temporada seleccionada en el topbar — cambiar temporada recarga el resumen.
 - **VERIFICADO** — Endpoint probado con JWT real (temporada vigente: 7000 kg cosechados → 4780 recepcionados → 4100 exportación → 820 cajas), Playwright 360/1280 (scrollWidth exacto, grilla 2-col móvil), lint + 30/30 tests. Versión 0.7.0.
 - **HECHO** — Commit `65b63d6` a `main`, deploy front+backend a producción (endpoint nuevo — 401 protegido verificado en frunexis.namp.cl).
+
+## 2026-12-29 (10) — Panel: descarga de informes Excel + impresión PDF
+
+- **FEATURE** — `GET /api/reportes/resumen.xlsx?temporadaId=` genera el informe de temporada con writer XLSX propio (`reportes/Xlsx.java`: zip OOXML, strings inline, negrita en encabezados — cero dependencias nuevas). Hoja Resumen con KPIs + hoja de detalle por módulo permitido (Lotes, Recepciones, Procesos, Inspecciones, Embarques, Trabajadores, Contratos, Labores) — mismas reglas `.view` que el JSON; finders por temporada añadidos a 5 repositorios.
+- **FRONT** — Botón "Descargar" en la cabecera del Panel (menú CDK): `Informe Excel (.xlsx)` (anchor directo — la cookie de sesión basta, `download` con nombre `frunexis-<temporada>.xlsx`) e `Imprimir / PDF` vía `window.print()` + bloque `@media print` en styles.css que oculta sidebar/topbar/FAB/overlays y evita cortes dentro de cada `section`.
+- **VERIFICADO** — Playwright: menú abre, descarga real produce `frunexis-temporada-2026-2027.xlsx` (9 hojas, XML OOXML válido en las 14 entradas del zip). Lint + 30/30 tests.
+- **HECHO** — Commit `478ca17` a `main`, deploy front+backend a producción (`xlsx` responde 401 protegido en frunexis.namp.cl).
