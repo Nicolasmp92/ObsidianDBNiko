@@ -197,3 +197,11 @@ La bitácora técnica autoritativa vive en el repo (`log.md` + `registro_activid
 - **FRONT** — Botón "Descargar" en la cabecera del Panel (menú CDK): `Informe Excel (.xlsx)` (anchor directo — la cookie de sesión basta, `download` con nombre `frunexis-<temporada>.xlsx`) e `Imprimir / PDF` vía `window.print()` + bloque `@media print` en styles.css que oculta sidebar/topbar/FAB/overlays y evita cortes dentro de cada `section`.
 - **VERIFICADO** — Playwright: menú abre, descarga real produce `frunexis-temporada-2026-2027.xlsx` (9 hojas, XML OOXML válido en las 14 entradas del zip). Lint + 30/30 tests.
 - **HECHO** — Commit `478ca17` a `main`, deploy front+backend a producción (`xlsx` responde 401 protegido en frunexis.namp.cl).
+
+## 2026-12-29 (11) — Panel/informe: desglose por especie
+
+- **FEATURE** — Nueva sección `especies` en `/api/reportes/resumen`: por cada especie, lotes y kg en los tres tramos del flujo (cosechado → recepcionado → exportación). Queries `group by especie` en Lote/Recepcion/Proceso con `left join` para no perder filas cuya especie fue eliminada del catálogo ("Sin especie"). Gateada por `species.view`.
+- **FRONT** — Tabla "Por especie" en el Panel entre las etapas y las fichas de módulo (scroll horizontal interno en móvil).
+- **XLSX** — Hoja "Especies" segunda tras el Resumen: Especie / Lotes / Kg cosechados / Kg recepcionados / Kg exportación.
+- **VERIFICADO** — Temporada vigente: Cereza 4.800→4.780→4.100 kg, Mandarina 2.200 kg en campo. Playwright 360/1280 OK, lint + 30/30 tests.
+- **HECHO** — Commit `825a0a3` a `main`, deploy front+backend a producción.
