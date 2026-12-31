@@ -53,3 +53,12 @@ proyecto: kaipetpoint
 
 - `.btn-accion` + `.tabs-carpeta` + aire en guías verticales. 12 botones migrados
   en 6 páginas. `3e0497a` (main). lint + 94/94 tests.
+
+### 2026-12-30 — Inicialización local en equipo ferlu
+
+| Fecha | Actividad | Evidencia |
+|---|---|---|
+| 2026-12-30 | Actualización de monorepo a v0.10.0, npm ci y arranque persistente en PostgreSQL 14.24 sin borrar datos; respaldo previo y migración V18 | `577e247`; health up/db up; front/login/sesión 200; 43 ventas conservadas; Maven test código 0, lint, 94/94 tests front y build correctos. Detalle y punto de retomada en `log.md`, entrada 2026-12-30. |
+| 2026-12-30 | Vaciado local confirmado por usuario; sucursal root y propietario Nicolas Muñoz con rol root, respaldo previo y reinicio | `backend/target/pre-reset-root-20261230.dump`; login/me/panel root/miembros HTTP 200; una sucursal, un usuario, cero ventas y catálogo. Detalle en `log.md`, entrada «Vaciado local autorizado y sucursal root». Producción intacta. |
+| 2026-12-30 | Carga de seis productos de prueba con stock en root mediante API de importación | SKU TEST-001 a TEST-006; seis altas, cero errores; GET catálogo y seis entradas de inventario verificados. Sin ventas ni impresiones del agente; detalle en log.md. |
+| 2026-12-31 | Corrección del diagnóstico Web Serial, promoción prod/demo y cierre con punto de retomada USB | `915bb16`, PR kaipetpoint#1, main `b929bd9`; lint, 99/99 tests y build. Ambas instancias health/db up, flags false/true; imágenes frontend/backend y hashes JS/CSS idénticos. Hardware: impresión BT lenta, pendiente comparar USB-B sin desconectar cajón. Detalle completo y alertas de dependencias en log.md. |
