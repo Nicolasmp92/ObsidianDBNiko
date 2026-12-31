@@ -2,7 +2,7 @@
 tipo: proyecto
 proyecto: kaipetpoint
 estado: activo
-actualizado: 2026-10-04
+actualizado: 2026-12-31
 tags: [pos, tienda, mascotas, patitas, inventario, ventas, angular, spring-boot]
 ---
 # 🐾 MOC — KaiPetPoint
@@ -13,6 +13,7 @@ Punto de venta e inventario para tiendas — primera instancia: **Patitas** (ali
 
 - **Quiero ver qué se hizo y cuándo** → `log.md` de esta carpeta (resumen) + `log.md` del repo (detalle)
 - **Quiero la tabla de sesiones** → `registro_actividades.md`
+- **Estado local verificado (ferlu, 2026-12-31)** → `C:\Users\ferlu\Desktop\Desarrollo\kaipetpoint`, `main`/`origin/main` en `b929bd9` (PR #1: diagnóstico real del fallo serie), v0.10.0. PostgreSQL 14.24 persistente :5432, esquema V18. Una sucursal `root`, un usuario `Nicolas Muñoz` (`nikolasmp92@gmail.com`, rol `root`), seis productos de prueba `TEST-001`–`TEST-006`, una venta y una caja abierta (venta y apertura realizadas por el usuario). El rol del usuario administra todas las sucursales; el nombre root no crea jerarquía. Front `http://127.0.0.1:4204/`; API :8084. Desde Git Bash: en la raíz `npm start -- --host 127.0.0.1`; en `backend/`, `~/tools/apache-maven-3.9.9/bin/mvn spring-boot:run -Dspring-boot.run.arguments=--server.address=127.0.0.1`. Backend/frontend no tienen inicio automático con Windows. Próximo paso: usuario consigue cable USB-A a USB-B para probar XP-K260L sin desconectar el cajón; la impresora tiene USB-B y Ethernet libres, confirmados por foto. Bluetooth COM4 ya imprime pero lento; Web Serial falla al abrir el puerto. Evidencia y respaldo en `log.md`.
 - **Quiero levantar el stack** → `backend: mvn spring-boot:run` (:8084) + `npm start` (:4204); login `nikolasmp92@gmail.com` / `niko9214`
 - **Levantar en compu pega (Windows, sin Postgres)** → `cd backend && SPRING_FLYWAY_ENABLED=false SPRING_JPA_HIBERNATE_DDL_AUTO=update KAIPETPOINT_DB_URL="jdbc:h2:mem:kaipetpoint;DB_CLOSE_DELAY=-1" KAIPETPOINT_DB_USER=sa KAIPETPOINT_DB_PASSWORD= ~/tools/apache-maven-3.9.9/bin/mvn spring-boot:run` (H2 en memoria + seed; sin el flag Flyway falla — migraciones son SQL PostgreSQL). Front: `npm start` en la raíz (:4204, proxy `/api`→:8084 vía `proxy.conf.cjs`)
 - **Quiero ver las tareas** → [[Desarrollo]] (kanban maestro)
